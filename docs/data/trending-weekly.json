@@ -8,9 +8,9 @@
       "url": "https://github.com/backnotprop/plannotator",
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
       "language": "TypeScript",
-      "stars_total": 16116,
-      "stars_period": 1222,
-      "forks": 1424,
+      "stars_total": 16279,
+      "stars_period": 1177,
+      "forks": 1391,
       "contributors": [
         "https://avatars.githubusercontent.com/u/7244317?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -26,9 +26,9 @@
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars_total": 15417,
-      "stars_period": 2622,
-      "forks": 1847,
+      "stars_total": 15935,
+      "stars_period": 2668,
+      "forks": 1838,
       "contributors": [
         "https://avatars.githubusercontent.com/u/43076783?s=40&v=4",
         "https://avatars.githubusercontent.com/u/4570265?s=40&v=4",
@@ -44,9 +44,9 @@
       "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
       "description": "Keep your coding agent up to date with the latest web best practices",
       "language": "TypeScript",
-      "stars_total": 12309,
-      "stars_period": 1487,
-      "forks": 805,
+      "stars_total": 12469,
+      "stars_period": 1420,
+      "forks": 783,
       "contributors": [
         "https://avatars.githubusercontent.com/u/39191?s=40&v=4",
         "https://avatars.githubusercontent.com/u/1120896?s=40&v=4",
@@ -62,9 +62,9 @@
       "url": "https://github.com/n8n-io/nod",
       "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
       "language": "TypeScript",
-      "stars_total": 6077,
-      "stars_period": 2504,
-      "forks": 886,
+      "stars_total": 6388,
+      "stars_period": 2709,
+      "forks": 930,
       "contributors": [
         "https://avatars.githubusercontent.com/u/11021461?s=40&v=4",
         "https://avatars.githubusercontent.com/u/16818300?s=40&v=4",
@@ -80,9 +80,9 @@
       "url": "https://github.com/alibaba/open-code-review",
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
-      "stars_total": 57800,
-      "stars_period": 1761,
-      "forks": 4670,
+      "stars_total": 57979,
+      "stars_period": 1678,
+      "forks": 4630,
       "contributors": [
         "https://avatars.githubusercontent.com/u/254839944?s=40&v=4",
         "https://avatars.githubusercontent.com/u/149216116?s=40&v=4",
@@ -96,11 +96,11 @@
       "rank": 6,
       "name": "mvanhorn/last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
-      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars_total": 79169,
-      "stars_period": 4939,
-      "forks": 7163,
+      "stars_total": 79920,
+      "stars_period": 4684,
+      "forks": 7339,
       "contributors": [
         "https://avatars.githubusercontent.com/u/455140?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -108,7 +108,7 @@
         "https://avatars.githubusercontent.com/u/158724?s=40&v=4",
         "https://avatars.githubusercontent.com/in/29110?s=40&v=4"
       ],
-      "description_zh": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary"
+      "description_zh": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources."
     },
     {
       "rank": 7,
@@ -116,9 +116,9 @@
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "description": "Chrome DevTools for coding agents",
       "language": "TypeScript",
-      "stars_total": 60147,
-      "stars_period": 969,
-      "forks": 4849,
+      "stars_total": 60289,
+      "stars_period": 922,
+      "forks": 4851,
       "contributors": [
         "https://avatars.githubusercontent.com/u/399150?s=40&v=4",
         "https://avatars.githubusercontent.com/in/29110?s=40&v=4",
@@ -134,15 +134,15 @@
       "url": "https://github.com/tradermonty/claude-trading-skills",
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "language": "Python",
-      "stars_total": 9431,
-      "stars_period": 1116,
-      "forks": 1551,
+      "stars_total": 9580,
+      "stars_period": 1076,
+      "forks": 1529,
       "contributors": [
         "https://avatars.githubusercontent.com/u/205491838?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
         "https://avatars.githubusercontent.com/u/141511080?s=40&v=4",
         "https://avatars.githubusercontent.com/in/29110?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/271589886?s=40&v=4"
+        "https://avatars.githubusercontent.com/u/84220930?s=40&v=4"
       ],
       "description_zh": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development."
     },
@@ -152,9 +152,9 @@
       "url": "https://github.com/ag-ui-protocol/ag-ui",
       "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
       "language": "TypeScript",
-      "stars_total": 22433,
-      "stars_period": 883,
-      "forks": 2116,
+      "stars_total": 22533,
+      "stars_period": 808,
+      "forks": 2071,
       "contributors": [
         "https://avatars.githubusercontent.com/u/11162004?s=40&v=4",
         "https://avatars.githubusercontent.com/u/215433208?s=40&v=4",
@@ -170,9 +170,9 @@
       "url": "https://github.com/meta/astryx",
       "description": "An open source design system that's fully customizable and agent ready",
       "language": "TypeScript",
-      "stars_total": 34362,
-      "stars_period": 1529,
-      "forks": 2677,
+      "stars_total": 34587,
+      "stars_period": 1429,
+      "forks": 2694,
       "contributors": [
         "https://avatars.githubusercontent.com/in/15368?s=40&v=4",
         "https://avatars.githubusercontent.com/u/2781099?s=40&v=4",
@@ -188,8 +188,8 @@
       "url": "https://github.com/pookjw/HermesEnabler",
       "description": "Enable Hermès Watch Faces on any Apple Watch devices",
       "language": "Objective-C",
-      "stars_total": 2738,
-      "stars_period": 253,
+      "stars_total": 2767,
+      "stars_period": 251,
       "forks": 217,
       "contributors": [
         "https://avatars.githubusercontent.com/u/11896738?s=40&v=4",
@@ -206,9 +206,9 @@
       "url": "https://github.com/we-promise/sure",
       "description": "The personal finance app for everyone (by everyone)",
       "language": "Ruby",
-      "stars_total": 18758,
-      "stars_period": 1015,
-      "forks": 1609,
+      "stars_total": 18902,
+      "stars_period": 945,
+      "forks": 1606,
       "contributors": [
         "https://avatars.githubusercontent.com/u/187772?s=40&v=4",
         "https://avatars.githubusercontent.com/in/29110?s=40&v=4",
@@ -224,9 +224,9 @@
       "url": "https://github.com/obsidianmd/obsidian-skills",
       "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
       "language": "Shell",
-      "stars_total": 55714,
-      "stars_period": 1935,
-      "forks": 3947,
+      "stars_total": 55972,
+      "stars_period": 2082,
+      "forks": 3956,
       "contributors": [
         "https://avatars.githubusercontent.com/u/10565871?s=40&v=4",
         "https://avatars.githubusercontent.com/u/25070796?s=40&v=4",
@@ -242,9 +242,9 @@
       "url": "https://github.com/dream-num/univer",
       "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
       "language": "TypeScript",
-      "stars_total": 32367,
-      "stars_period": 826,
-      "forks": 2857,
+      "stars_total": 32452,
+      "stars_period": 731,
+      "forks": 2851,
       "contributors": [
         "https://avatars.githubusercontent.com/u/14025786?s=40&v=4",
         "https://avatars.githubusercontent.com/u/68851825?s=40&v=4",
@@ -258,11 +258,11 @@
       "rank": 15,
       "name": "kajisho5/ffmpeg-skill",
       "url": "https://github.com/kajisho5/ffmpeg-skill",
-      "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+      "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars_total": 13503,
-      "stars_period": 2804,
-      "forks": 1078,
+      "stars_total": 13858,
+      "stars_period": 2675,
+      "forks": 1091,
       "contributors": [
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
         "https://avatars.githubusercontent.com/u/20648875?s=40&v=4",
@@ -270,8 +270,8 @@
         "https://avatars.githubusercontent.com/in/1236702?s=40&v=4",
         "https://avatars.githubusercontent.com/u/128294874?s=40&v=4"
       ],
-      "description_zh": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys."
+      "description_zh": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys."
     }
   ],
-  "generated_at": 1796200902
+  "generated_at": 1796296381
 }
