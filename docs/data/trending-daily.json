@@ -1,141 +1,16 @@
 {
   "period": "daily",
-  "count": 11,
+  "count": 14,
   "items": [
     {
       "rank": 1,
-      "name": "mattpocock/skills",
-      "url": "https://github.com/mattpocock/skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "language": "Shell",
-      "stars_total": 339802,
-      "stars_period": 694,
-      "forks": 28765,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/28293365?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/15368?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/39256258?s=40&v=4"
-      ],
-      "description_zh": "Skills for Real Engineers. Straight from my .agents directory."
-    },
-    {
-      "rank": 2,
-      "name": "bitcoin/bitcoin",
-      "url": "https://github.com/bitcoin/bitcoin",
-      "description": "Bitcoin Core integration/staging tree",
-      "language": "C++",
-      "stars_total": 91114,
-      "stars_period": 49,
-      "forks": 39563,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/126646?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/863730?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/3782274?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/548488?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/32963518?s=40&v=4"
-      ],
-      "description_zh": "Bitcoin Core integration/staging tree"
-    },
-    {
-      "rank": 3,
-      "name": "thesysdev/openui",
-      "url": "https://github.com/thesysdev/openui",
-      "description": "The Open Standard for Generative UI",
-      "language": "TypeScript",
-      "stars_total": 17454,
-      "stars_period": 231,
-      "forks": 1229,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/173032156?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/55152006?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/173031316?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/27266434?s=40&v=4"
-      ],
-      "description_zh": "The Open Standard for Generative UI"
-    },
-    {
-      "rank": 4,
-      "name": "andrewyng/openworker",
-      "url": "https://github.com/andrewyng/openworker",
-      "description": "",
-      "language": "Python",
-      "stars_total": 20542,
-      "stars_period": 297,
-      "forks": 2991,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/1796239?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/41356850?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/13429181?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/147244828?s=40&v=4"
-      ],
-      "description_zh": ""
-    },
-    {
-      "rank": 5,
-      "name": "Universidade-Livre/ciencia-da-computacao",
-      "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
-      "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
-      "language": null,
-      "stars_total": 21359,
-      "stars_period": 59,
-      "forks": 1765,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/30880723?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/22747307?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/50463866?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/6178379?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/58952984?s=40&v=4"
-      ],
-      "description_zh": "🎓 Um caminho para a educação autodidata em Ciência da Computação!"
-    },
-    {
-      "rank": 6,
-      "name": "ravindu644/Droidspaces-OSS",
-      "url": "https://github.com/ravindu644/Droidspaces-OSS",
-      "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
-      "language": "Kotlin",
-      "stars_total": 3193,
-      "stars_period": 135,
-      "forks": 396,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/126038496?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/1607653?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/82716291?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/447101?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/63958697?s=40&v=4"
-      ],
-      "description_zh": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty"
-    },
-    {
-      "rank": 7,
-      "name": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "language": "Python",
-      "stars_total": 7325,
-      "stars_period": 28,
-      "forks": 1482,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/31537001?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/89574102?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/654229?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/29110?s=40&v=4"
-      ],
-      "description_zh": "Autonomous Hacking Agent for Red Team"
-    },
-    {
-      "rank": 8,
       "name": "Infisical/infisical",
       "url": "https://github.com/Infisical/infisical",
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "language": "TypeScript",
-      "stars_total": 31497,
-      "stars_period": 66,
-      "forks": 2610,
+      "stars_total": 31761,
+      "stars_period": 513,
+      "forks": 2666,
       "contributors": [
         "https://avatars.githubusercontent.com/u/62331820?s=40&v=4",
         "https://avatars.githubusercontent.com/u/9300960?s=40&v=4",
@@ -146,14 +21,121 @@
       "description_zh": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents."
     },
     {
-      "rank": 9,
+      "rank": 2,
+      "name": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "language": "Python",
+      "stars_total": 24377,
+      "stars_period": 75,
+      "forks": 2310,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/64250138?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/6842433?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/308763019?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/15368?s=40&v=4"
+      ],
+      "description_zh": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar"
+    },
+    {
+      "rank": 3,
+      "name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "stars_total": 81063,
+      "stars_period": 175,
+      "forks": 7623,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/23090290?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/68672?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/107991372?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/118994073?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/115670425?s=40&v=4"
+      ],
+      "description_zh": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
+    },
+    {
+      "rank": 4,
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars_total": 340220,
+      "stars_period": 1117,
+      "forks": 28830,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/28293365?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/15368?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/39256258?s=40&v=4"
+      ],
+      "description_zh": "Skills for Real Engineers. Straight from my .agents directory."
+    },
+    {
+      "rank": 5,
+      "name": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "stars_total": 91231,
+      "stars_period": 309,
+      "forks": 39606,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/126646?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/863730?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/3782274?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/548488?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/32963518?s=40&v=4"
+      ],
+      "description_zh": "Bitcoin Core integration/staging tree"
+    },
+    {
+      "rank": 6,
+      "name": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
+      "stars_total": 51714,
+      "stars_period": 787,
+      "forks": 5947,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/86886444?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/960088?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/65780686?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/69450118?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/91573380?s=40&v=4"
+      ],
+      "description_zh": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware."
+    },
+    {
+      "rank": 7,
+      "name": "ggml-org/llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "description": "LLM inference in C/C++",
+      "language": "C++",
+      "stars_total": 137500,
+      "stars_period": 169,
+      "forks": 26606,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/1991296?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/7702203?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/1629204?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/18492268?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/2141330?s=40&v=4"
+      ],
+      "description_zh": "LLM inference in C/C++"
+    },
+    {
+      "rank": 8,
       "name": "cursor/plugins",
       "url": "https://github.com/cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "stars_total": 21731,
-      "stars_period": 279,
-      "forks": 2666,
+      "stars_total": 21834,
+      "stars_period": 276,
+      "forks": 2707,
       "contributors": [
         "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
         "https://avatars.githubusercontent.com/u/1390709?s=40&v=4",
@@ -164,14 +146,68 @@
       "description_zh": "Cursor plugin specification and official plugins"
     },
     {
+      "rank": 9,
+      "name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars_total": 17916,
+      "stars_period": 969,
+      "forks": 1283,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/173032156?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/55152006?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/173031316?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/27266434?s=40&v=4"
+      ],
+      "description_zh": "The Open Standard for Generative UI"
+    },
+    {
       "rank": 10,
+      "name": "Alishahryar1/free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "language": "Python",
+      "stars_total": 77037,
+      "stars_period": 388,
+      "forks": 12002,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/20476625?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/29110?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/49880456?s=40&v=4"
+      ],
+      "description_zh": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)"
+    },
+    {
+      "rank": 11,
+      "name": "figma/mcp-server-guide",
+      "url": "https://github.com/figma/mcp-server-guide",
+      "description": "A guide on how to use the Figma MCP server",
+      "language": "Python",
+      "stars_total": 2330,
+      "stars_period": 36,
+      "forks": 252,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/111350777?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/234063059?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/123996369?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/126205200?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+      ],
+      "description_zh": "A guide on how to use the Figma MCP server"
+    },
+    {
+      "rank": 12,
       "name": "ChromeDevTools/chrome-devtools-mcp",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "description": "Chrome DevTools for coding agents",
       "language": "TypeScript",
-      "stars_total": 60703,
-      "stars_period": 158,
-      "forks": 4947,
+      "stars_total": 60876,
+      "stars_period": 346,
+      "forks": 4983,
       "contributors": [
         "https://avatars.githubusercontent.com/u/399150?s=40&v=4",
         "https://avatars.githubusercontent.com/in/29110?s=40&v=4",
@@ -182,23 +218,41 @@
       "description_zh": "Chrome DevTools for coding agents"
     },
     {
-      "rank": 11,
-      "name": "TauricResearch/TradingAgents",
-      "url": "https://github.com/TauricResearch/TradingAgents",
-      "description": "TradingAgents: Towards Agentic Finance Research",
-      "language": "TypeScript",
-      "stars_total": 125301,
-      "stars_period": 215,
-      "forks": 23962,
+      "rank": 13,
+      "name": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": null,
+      "stars_total": 134380,
+      "stars_period": 1682,
+      "forks": 14739,
       "contributors": [
-        "https://avatars.githubusercontent.com/u/48253104?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/68405458?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/91041827?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/15189961?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+        "https://avatars.githubusercontent.com/u/18739364?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/1110414?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/24356000?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/33016192?s=40&v=4"
       ],
-      "description_zh": "TradingAgents: Towards Agentic Finance Research"
+      "description_zh": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI."
+    },
+    {
+      "rank": 14,
+      "name": "ArnasDon/wacrm",
+      "url": "https://github.com/ArnasDon/wacrm",
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "language": "TypeScript",
+      "stars_total": 3160,
+      "stars_period": 156,
+      "forks": 7292,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/61235555?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/29110?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/53806989?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/68306729?s=40&v=4"
+      ],
+      "description_zh": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it."
     }
   ],
-  "generated_at": 1796455108
+  "generated_at": 1796489966
 }
