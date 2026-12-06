@@ -1,6 +1,6 @@
 {
   "period": "daily",
-  "count": 12,
+  "count": 13,
   "items": [
     {
       "rank": 1,
@@ -8,9 +8,9 @@
       "url": "https://github.com/Niko1221/Strata",
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
-      "stars_total": 53213,
+      "stars_total": 53710,
       "stars_period": 1171,
-      "forks": 6118,
+      "forks": 6197,
       "contributors": [
         "https://avatars.githubusercontent.com/u/86886444?s=40&v=4",
         "https://avatars.githubusercontent.com/u/960088?s=40&v=4",
@@ -26,9 +26,9 @@
       "url": "https://github.com/bitcoin/bitcoin",
       "description": "Bitcoin Core integration/staging tree",
       "language": "C++",
-      "stars_total": 91551,
+      "stars_total": 91672,
       "stars_period": 276,
-      "forks": 39682,
+      "forks": 39717,
       "contributors": [
         "https://avatars.githubusercontent.com/u/126646?s=40&v=4",
         "https://avatars.githubusercontent.com/u/863730?s=40&v=4",
@@ -44,9 +44,9 @@
       "url": "https://github.com/andrewyng/openworker",
       "description": "",
       "language": "Python",
-      "stars_total": 21214,
+      "stars_total": 21320,
       "stars_period": 498,
-      "forks": 3076,
+      "forks": 3120,
       "contributors": [
         "https://avatars.githubusercontent.com/u/1796239?s=40&v=4",
         "https://avatars.githubusercontent.com/u/41356850?s=40&v=4",
@@ -62,9 +62,9 @@
       "url": "https://github.com/jundot/omlx",
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "language": "Python",
-      "stars_total": 24665,
+      "stars_total": 24741,
       "stars_period": 307,
-      "forks": 2376,
+      "forks": 2422,
       "contributors": [
         "https://avatars.githubusercontent.com/u/64250138?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -76,13 +76,31 @@
     },
     {
       "rank": 5,
+      "name": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "stars_total": 3382,
+      "stars_period": 304,
+      "forks": 609,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/778141?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/1180939?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/38882457?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/306474620?s=40&v=4"
+      ],
+      "description_zh": "Local inference engine optimized for NVIDIA Blackwell"
+    },
+    {
+      "rank": 6,
       "name": "Infisical/infisical",
       "url": "https://github.com/Infisical/infisical",
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "language": "TypeScript",
-      "stars_total": 32406,
+      "stars_total": 32552,
       "stars_period": 702,
-      "forks": 2751,
+      "forks": 2792,
       "contributors": [
         "https://avatars.githubusercontent.com/u/62331820?s=40&v=4",
         "https://avatars.githubusercontent.com/u/9300960?s=40&v=4",
@@ -93,14 +111,14 @@
       "description_zh": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents."
     },
     {
-      "rank": 6,
+      "rank": 7,
       "name": "ChromeDevTools/chrome-devtools-mcp",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "description": "Chrome DevTools for coding agents",
       "language": "TypeScript",
-      "stars_total": 61246,
+      "stars_total": 61321,
       "stars_period": 405,
-      "forks": 5063,
+      "forks": 5094,
       "contributors": [
         "https://avatars.githubusercontent.com/u/399150?s=40&v=4",
         "https://avatars.githubusercontent.com/in/29110?s=40&v=4",
@@ -111,14 +129,14 @@
       "description_zh": "Chrome DevTools for coding agents"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "name": "debpalash/VoiceStudio",
       "url": "https://github.com/debpalash/VoiceStudio",
       "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
       "language": "Python",
-      "stars_total": 124136,
+      "stars_total": 124479,
       "stars_period": 736,
-      "forks": 13914,
+      "forks": 13980,
       "contributors": [
         "https://avatars.githubusercontent.com/u/4178343?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -129,14 +147,14 @@
       "description_zh": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages."
     },
     {
-      "rank": 8,
+      "rank": 9,
       "name": "RinDig/icm-architect",
       "url": "https://github.com/RinDig/icm-architect",
       "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "language": "Python",
-      "stars_total": 6932,
+      "stars_total": 7223,
       "stars_period": 2810,
-      "forks": 585,
+      "forks": 633,
       "contributors": [
         "https://avatars.githubusercontent.com/u/173111614?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -145,14 +163,14 @@
       "description_zh": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "name": "unslothai/unsloth",
       "url": "https://github.com/unslothai/unsloth",
       "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "language": "Python",
-      "stars_total": 81535,
+      "stars_total": 81641,
       "stars_period": 476,
-      "forks": 7693,
+      "forks": 7729,
       "contributors": [
         "https://avatars.githubusercontent.com/u/23090290?s=40&v=4",
         "https://avatars.githubusercontent.com/in/68672?s=40&v=4",
@@ -163,14 +181,14 @@
       "description_zh": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
     },
     {
-      "rank": 10,
+      "rank": 11,
       "name": "thesysdev/openui",
       "url": "https://github.com/thesysdev/openui",
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
-      "stars_total": 18961,
+      "stars_total": 19230,
       "stars_period": 1055,
-      "forks": 1373,
+      "forks": 1421,
       "contributors": [
         "https://avatars.githubusercontent.com/u/173032156?s=40&v=4",
         "https://avatars.githubusercontent.com/u/55152006?s=40&v=4",
@@ -181,14 +199,14 @@
       "description_zh": "The Open Standard for Generative UI"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "name": "ArnasDon/wacrm",
       "url": "https://github.com/ArnasDon/wacrm",
       "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
       "language": "TypeScript",
-      "stars_total": 3481,
+      "stars_total": 3563,
       "stars_period": 357,
-      "forks": 7407,
+      "forks": 7459,
       "contributors": [
         "https://avatars.githubusercontent.com/u/61235555?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -199,14 +217,14 @@
       "description_zh": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it."
     },
     {
-      "rank": 12,
+      "rank": 13,
       "name": "BitterSecurity/Decepticon",
       "url": "https://github.com/BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars_total": 7587,
+      "stars_total": 7767,
       "stars_period": 73,
-      "forks": 1516,
+      "forks": 1561,
       "contributors": [
         "https://avatars.githubusercontent.com/u/31537001?s=40&v=4",
         "https://avatars.githubusercontent.com/u/89574102?s=40&v=4",
@@ -217,5 +235,5 @@
       "description_zh": "Autonomous Hacking Agent for Red Team"
     }
   ],
-  "generated_at": 1796576237
+  "generated_at": 1796598758
 }
