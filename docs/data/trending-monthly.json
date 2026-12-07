@@ -1,6 +1,6 @@
 {
   "period": "monthly",
-  "count": 17,
+  "count": 18,
   "items": [
     {
       "rank": 1,
@@ -8,9 +8,9 @@
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars_total": 36037,
+      "stars_total": 36285,
       "stars_period": 30664,
-      "forks": 3551,
+      "forks": 3497,
       "contributors": [
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
         "https://avatars.githubusercontent.com/u/49252733?s=40&v=4",
@@ -22,31 +22,13 @@
     },
     {
       "rank": 2,
-      "name": "backnotprop/plannotator",
-      "url": "https://github.com/backnotprop/plannotator",
-      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
-      "language": "TypeScript",
-      "stars_total": 16769,
-      "stars_period": 6904,
-      "forks": 1441,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/7244317?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/47457359?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/110197373?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/1078682?s=40&v=4"
-      ],
-      "description_zh": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click."
-    },
-    {
-      "rank": 3,
       "name": "google-labs-code/stitch-skills",
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars_total": 17046,
+      "stars_total": 17174,
       "stars_period": 8309,
-      "forks": 1945,
+      "forks": 1875,
       "contributors": [
         "https://avatars.githubusercontent.com/u/43076783?s=40&v=4",
         "https://avatars.githubusercontent.com/u/4570265?s=40&v=4",
@@ -57,14 +39,32 @@
       "description_zh": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor."
     },
     {
+      "rank": 3,
+      "name": "backnotprop/plannotator",
+      "url": "https://github.com/backnotprop/plannotator",
+      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+      "language": "TypeScript",
+      "stars_total": 16850,
+      "stars_period": 6904,
+      "forks": 1426,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/7244317?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/47457359?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/110197373?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/1078682?s=40&v=4"
+      ],
+      "description_zh": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click."
+    },
+    {
       "rank": 4,
       "name": "anthropics/skills",
       "url": "https://github.com/anthropics/skills",
       "description": "Public repository for Agent Skills",
       "language": "Python",
-      "stars_total": 205263,
+      "stars_total": 205497,
       "stars_period": 17647,
-      "forks": 24060,
+      "forks": 24081,
       "contributors": [
         "https://avatars.githubusercontent.com/u/122662504?s=40&v=4",
         "https://avatars.githubusercontent.com/u/84525?s=40&v=4",
@@ -80,9 +80,9 @@
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars_total": 81598,
+      "stars_total": 81890,
       "stars_period": 14858,
-      "forks": 7586,
+      "forks": 7536,
       "contributors": [
         "https://avatars.githubusercontent.com/u/455140?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -98,9 +98,9 @@
       "url": "https://github.com/HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
       "language": "Python",
-      "stars_total": 71586,
+      "stars_total": 71741,
       "stars_period": 13363,
-      "forks": 6740,
+      "forks": 6684,
       "contributors": [
         "https://avatars.githubusercontent.com/u/43330997?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -116,9 +116,9 @@
       "url": "https://github.com/p-e-w/heretic",
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
-      "stars_total": 46134,
+      "stars_total": 46262,
       "stars_period": 6385,
-      "forks": 9017,
+      "forks": 9123,
       "contributors": [
         "https://avatars.githubusercontent.com/u/2702526?s=40&v=4",
         "https://avatars.githubusercontent.com/in/29110?s=40&v=4",
@@ -130,31 +130,13 @@
     },
     {
       "rank": 8,
-      "name": "pingdotgg/t3code",
-      "url": "https://github.com/pingdotgg/t3code",
-      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "language": "TypeScript",
-      "stars_total": 91559,
-      "stars_period": 42374,
-      "forks": 15730,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/51714798?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/254055478?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/6751787?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/4596216?s=40&v=4"
-      ],
-      "description_zh": "The best way to control Claude Code, Codex and more from any computer or phone"
-    },
-    {
-      "rank": 9,
       "name": "kajisho5/ffmpeg-skill",
       "url": "https://github.com/kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars_total": 14830,
+      "stars_total": 14983,
       "stars_period": 10064,
-      "forks": 1146,
+      "forks": 1154,
       "contributors": [
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
         "https://avatars.githubusercontent.com/u/20648875?s=40&v=4",
@@ -165,14 +147,32 @@
       "description_zh": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys."
     },
     {
+      "rank": 9,
+      "name": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "language": "TypeScript",
+      "stars_total": 92282,
+      "stars_period": 42374,
+      "forks": 15822,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/51714798?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/254055478?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/6751787?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/4596216?s=40&v=4"
+      ],
+      "description_zh": "The best way to control Claude Code, Codex and more from any computer or phone"
+    },
+    {
       "rank": 10,
       "name": "tradermonty/claude-trading-skills",
       "url": "https://github.com/tradermonty/claude-trading-skills",
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "language": "Python",
-      "stars_total": 10108,
+      "stars_total": 10164,
       "stars_period": 6372,
-      "forks": 1559,
+      "forks": 1549,
       "contributors": [
         "https://avatars.githubusercontent.com/u/205491838?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -184,85 +184,13 @@
     },
     {
       "rank": 11,
-      "name": "milind-soni/OpenMausBot",
-      "url": "https://github.com/milind-soni/OpenMausBot",
-      "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
-      "language": "TypeScript",
-      "stars_total": 31095,
-      "stars_period": 16838,
-      "forks": 4424,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/46266943?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/146627237?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/255997030?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/331326017?s=40&v=4"
-      ],
-      "description_zh": "Open-source Grok Bot alternative with a virtual machine that bots can use"
-    },
-    {
-      "rank": 12,
-      "name": "ZhuLinsen/daily_stock_analysis",
-      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-      "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
-      "language": "Python",
-      "stars_total": 76499,
-      "stars_period": 9048,
-      "forks": 59668,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/42829555?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/176381099?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/56824280?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/30621586?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/36181736?s=40&v=4"
-      ],
-      "description_zh": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs."
-    },
-    {
-      "rank": 13,
-      "name": "obra/superpowers",
-      "url": "https://github.com/obra/superpowers",
-      "description": "An agentic skills framework & software development methodology that works.",
-      "language": "Shell",
-      "stars_total": 334088,
-      "stars_period": 24444,
-      "forks": 29944,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/45416?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/5742859?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/69736?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/19286898?s=40&v=4"
-      ],
-      "description_zh": "An agentic skills framework & software development methodology that works."
-    },
-    {
-      "rank": 14,
-      "name": "sherlock-project/sherlock",
-      "url": "https://github.com/sherlock-project/sherlock",
-      "description": "Hunt down social media accounts by username across social networks",
-      "language": "Python",
-      "stars_total": 121710,
-      "stars_period": 24249,
-      "forks": 13776,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/27065646?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/1666888?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/33327613?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/15307244?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/13371865?s=40&v=4"
-      ],
-      "description_zh": "Hunt down social media accounts by username across social networks"
-    },
-    {
-      "rank": 15,
       "name": "obsidianmd/obsidian-skills",
       "url": "https://github.com/obsidianmd/obsidian-skills",
       "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
       "language": "Shell",
-      "stars_total": 56906,
+      "stars_total": 57074,
       "stars_period": 5952,
-      "forks": 4010,
+      "forks": 4016,
       "contributors": [
         "https://avatars.githubusercontent.com/u/10565871?s=40&v=4",
         "https://avatars.githubusercontent.com/u/25070796?s=40&v=4",
@@ -273,14 +201,68 @@
       "description_zh": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas."
     },
     {
-      "rank": 16,
+      "rank": 12,
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars_total": 334404,
+      "stars_period": 24444,
+      "forks": 29939,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/45416?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/5742859?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/69736?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/19286898?s=40&v=4"
+      ],
+      "description_zh": "An agentic skills framework & software development methodology that works."
+    },
+    {
+      "rank": 13,
+      "name": "milind-soni/OpenMausBot",
+      "url": "https://github.com/milind-soni/OpenMausBot",
+      "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
+      "language": "TypeScript",
+      "stars_total": 31199,
+      "stars_period": 16838,
+      "forks": 4441,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/46266943?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/146627237?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/255997030?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/331326017?s=40&v=4"
+      ],
+      "description_zh": "Open-source Grok Bot alternative with a virtual machine that bots can use"
+    },
+    {
+      "rank": 14,
+      "name": "ZhuLinsen/daily_stock_analysis",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "language": "Python",
+      "stars_total": 76626,
+      "stars_period": 9048,
+      "forks": 59705,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/42829555?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/176381099?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/56824280?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/30621586?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/36181736?s=40&v=4"
+      ],
+      "description_zh": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs."
+    },
+    {
+      "rank": 15,
       "name": "LadybirdBrowser/ladybird",
       "url": "https://github.com/LadybirdBrowser/ladybird",
       "description": "Truly independent web browser",
       "language": "Rust",
-      "stars_total": 70823,
+      "stars_total": 70924,
       "stars_period": 4100,
-      "forks": 3425,
+      "forks": 3427,
       "contributors": [
         "https://avatars.githubusercontent.com/u/5954907?s=40&v=4",
         "https://avatars.githubusercontent.com/u/5600524?s=40&v=4",
@@ -291,14 +273,32 @@
       "description_zh": "Truly independent web browser"
     },
     {
+      "rank": 16,
+      "name": "jingyaogong/minimind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "language": "Python",
+      "stars_total": 75935,
+      "stars_period": 11134,
+      "forks": 10018,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/62287848?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/124225682?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/142557582?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/70605804?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/16349082?s=40&v=4"
+      ],
+      "description_zh": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours."
+    },
+    {
       "rank": 17,
       "name": "Nutlope/hallmark",
       "url": "https://github.com/Nutlope/hallmark",
       "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
       "language": "CSS",
-      "stars_total": 67960,
+      "stars_total": 68246,
       "stars_period": 18721,
-      "forks": 3801,
+      "forks": 3819,
       "contributors": [
         "https://avatars.githubusercontent.com/u/154055839?s=40&v=4",
         "https://avatars.githubusercontent.com/u/63742054?s=40&v=4",
@@ -307,7 +307,25 @@
         "https://avatars.githubusercontent.com/u/293371022?s=40&v=4"
       ],
       "description_zh": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex."
+    },
+    {
+      "rank": 18,
+      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "stars_total": 160476,
+      "stars_period": 14285,
+      "forks": 16876,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/3197896?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/6857382?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/127024890?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/231322256?s=40&v=4"
+      ],
+      "description_zh": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
     }
   ],
-  "generated_at": 1796629370
+  "generated_at": 1796679635
 }
