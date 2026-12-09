@@ -1,16 +1,34 @@
 {
   "period": "weekly",
-  "count": 15,
+  "count": 18,
   "items": [
     {
       "rank": 1,
+      "name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars_total": 22023,
+      "stars_period": 5688,
+      "forks": 1724,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/173032156?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/55152006?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/173031316?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/27266434?s=40&v=4"
+      ],
+      "description_zh": "The Open Standard for Generative UI"
+    },
+    {
+      "rank": 2,
       "name": "VoltAgent/awesome-design-md",
       "url": "https://github.com/VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": null,
-      "stars_total": 137681,
+      "stars_total": 138069,
       "stars_period": 7273,
-      "forks": 15037,
+      "forks": 15074,
       "contributors": [
         "https://avatars.githubusercontent.com/u/18739364?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -21,40 +39,22 @@
       "description_zh": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI."
     },
     {
-      "rank": 2,
-      "name": "anthropics/formal-math",
-      "url": "https://github.com/anthropics/formal-math",
-      "description": "",
-      "language": "Lean",
-      "stars_total": 2330,
-      "stars_period": 804,
-      "forks": 290,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/254779305?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/235390021?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/294419551?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/1425057?s=40&v=4"
-      ],
-      "description_zh": ""
-    },
-    {
       "rank": 3,
-      "name": "p-e-w/heretic",
-      "url": "https://github.com/p-e-w/heretic",
-      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-      "language": "Python",
-      "stars_total": 46470,
-      "stars_period": 1942,
-      "forks": 9269,
+      "name": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "stars_total": 14583,
+      "stars_period": 3172,
+      "forks": 1232,
       "contributors": [
-        "https://avatars.githubusercontent.com/u/2702526?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/29110?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/175500353?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/1325515?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/133602907?s=40&v=4"
+        "https://avatars.githubusercontent.com/u/28166244?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/32600629?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/15368?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/224122452?s=40&v=4"
       ],
-      "description_zh": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more"
+      "description_zh": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU."
     },
     {
       "rank": 4,
@@ -62,9 +62,9 @@
       "url": "https://github.com/jesdga95/basalt",
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
-      "stars_total": 4700,
+      "stars_total": 5053,
       "stars_period": 1879,
-      "forks": 933,
+      "forks": 976,
       "contributors": [
         "https://avatars.githubusercontent.com/u/778141?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -76,31 +76,13 @@
     },
     {
       "rank": 5,
-      "name": "stablyai/orca",
-      "url": "https://github.com/stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "language": "TypeScript",
-      "stars_total": 167192,
-      "stars_period": 17137,
-      "forks": 10758,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/4138956?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/79079362?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/6427696?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/293788423?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/73622457?s=40&v=4"
-      ],
-      "description_zh": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
-    },
-    {
-      "rank": 6,
       "name": "andrewyng/openworker",
       "url": "https://github.com/andrewyng/openworker",
       "description": "",
       "language": "Python",
-      "stars_total": 22280,
+      "stars_total": 22502,
       "stars_period": 2300,
-      "forks": 3291,
+      "forks": 3320,
       "contributors": [
         "https://avatars.githubusercontent.com/u/1796239?s=40&v=4",
         "https://avatars.githubusercontent.com/u/41356850?s=40&v=4",
@@ -111,50 +93,50 @@
       "description_zh": ""
     },
     {
-      "rank": 7,
-      "name": "magnitudedev/magnitude",
-      "url": "https://github.com/magnitudedev/magnitude",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "language": "Rust",
-      "stars_total": 13484,
-      "stars_period": 3172,
-      "forks": 1140,
+      "rank": 6,
+      "name": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
+      "stars_total": 58735,
+      "stars_period": 8036,
+      "forks": 6797,
       "contributors": [
-        "https://avatars.githubusercontent.com/u/28166244?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/32600629?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/15368?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/224122452?s=40&v=4"
+        "https://avatars.githubusercontent.com/u/86886444?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/77289967?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/960088?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/65780686?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/69450118?s=40&v=4"
       ],
-      "description_zh": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU."
+      "description_zh": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware."
+    },
+    {
+      "rank": 7,
+      "name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "stars_total": 169172,
+      "stars_period": 17137,
+      "forks": 10860,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/4138956?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/79079362?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/6427696?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/293788423?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/73622457?s=40&v=4"
+      ],
+      "description_zh": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
     },
     {
       "rank": 8,
-      "name": "bitcoin/bitcoin",
-      "url": "https://github.com/bitcoin/bitcoin",
-      "description": "Bitcoin Core integration/staging tree",
-      "language": "C++",
-      "stars_total": 92233,
-      "stars_period": 1486,
-      "forks": 39856,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/126646?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/863730?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/3782274?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/548488?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/32963518?s=40&v=4"
-      ],
-      "description_zh": "Bitcoin Core integration/staging tree"
-    },
-    {
-      "rank": 9,
       "name": "jundot/omlx",
       "url": "https://github.com/jundot/omlx",
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "language": "Python",
-      "stars_total": 25187,
+      "stars_total": 25268,
       "stars_period": 1007,
-      "forks": 2602,
+      "forks": 2613,
       "contributors": [
         "https://avatars.githubusercontent.com/u/64250138?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -165,68 +147,68 @@
       "description_zh": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar"
     },
     {
-      "rank": 10,
-      "name": "mvanhorn/last30days-skill",
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "language": "Python",
-      "stars_total": 82494,
-      "stars_period": 3692,
-      "forks": 7498,
+      "rank": 9,
+      "name": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "stars_total": 92267,
+      "stars_period": 1486,
+      "forks": 39863,
       "contributors": [
-        "https://avatars.githubusercontent.com/u/455140?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/517103?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/158724?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/29110?s=40&v=4"
+        "https://avatars.githubusercontent.com/u/126646?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/863730?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/3782274?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/548488?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/32963518?s=40&v=4"
       ],
-      "description_zh": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources."
+      "description_zh": "Bitcoin Core integration/staging tree"
+    },
+    {
+      "rank": 10,
+      "name": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "stars_total": 33494,
+      "stars_period": 2408,
+      "forks": 2920,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/62331820?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/9300960?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/31166322?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/78768277?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/65645666?s=40&v=4"
+      ],
+      "description_zh": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents."
     },
     {
       "rank": 11,
-      "name": "kunkundi/crossdesk",
-      "url": "https://github.com/kunkundi/crossdesk",
-      "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
-      "language": "C++",
-      "stars_total": 12846,
-      "stars_period": 2514,
-      "forks": 1409,
+      "name": "anthropics/formal-math",
+      "url": "https://github.com/anthropics/formal-math",
+      "description": "",
+      "language": "Lean",
+      "stars_total": 2367,
+      "stars_period": 804,
+      "forks": 292,
       "contributors": [
-        "https://avatars.githubusercontent.com/u/29698109?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/29601158?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/108178985?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/20720673?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/137127498?s=40&v=4"
+        "https://avatars.githubusercontent.com/u/254779305?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/235390021?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/294419551?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/1425057?s=40&v=4"
       ],
-      "description_zh": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。"
+      "description_zh": ""
     },
     {
       "rank": 12,
-      "name": "zhouxiaoka/autoclip",
-      "url": "https://github.com/zhouxiaoka/autoclip",
-      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-      "language": "Python",
-      "stars_total": 23442,
-      "stars_period": 3360,
-      "forks": 3028,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/78066887?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/267193182?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/100739943?s=40&v=4"
-      ],
-      "description_zh": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。"
-    },
-    {
-      "rank": 13,
       "name": "cursor/plugins",
       "url": "https://github.com/cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "stars_total": 22601,
+      "stars_total": 22735,
       "stars_period": 1782,
-      "forks": 2661,
+      "forks": 2667,
       "contributors": [
         "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
         "https://avatars.githubusercontent.com/u/1390709?s=40&v=4",
@@ -237,41 +219,113 @@
       "description_zh": "Cursor plugin specification and official plugins"
     },
     {
-      "rank": 14,
-      "name": "cathrynlavery/diagram-design",
-      "url": "https://github.com/cathrynlavery/diagram-design",
-      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-      "language": "HTML",
-      "stars_total": 80879,
-      "stars_period": 3943,
-      "forks": 5557,
+      "rank": 13,
+      "name": "ArnasDon/wacrm",
+      "url": "https://github.com/ArnasDon/wacrm",
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "language": "TypeScript",
+      "stars_total": 4064,
+      "stars_period": 1051,
+      "forks": 7734,
       "contributors": [
-        "https://avatars.githubusercontent.com/u/50469282?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/15368?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/47457359?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/455140?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+        "https://avatars.githubusercontent.com/u/61235555?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/29110?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/53806989?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/68306729?s=40&v=4"
       ],
-      "description_zh": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop."
+      "description_zh": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it."
+    },
+    {
+      "rank": 14,
+      "name": "tt-a1i/archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "language": "JavaScript",
+      "stars_total": 106807,
+      "stars_period": 4283,
+      "forks": 7395,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/53142663?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/198414770?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/811515?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/55621390?s=40&v=4"
+      ],
+      "description_zh": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more."
     },
     {
       "rank": 15,
-      "name": "Infisical/infisical",
-      "url": "https://github.com/Infisical/infisical",
-      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "language": "TypeScript",
-      "stars_total": 33416,
-      "stars_period": 2408,
-      "forks": 2912,
+      "name": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "language": "Python",
+      "stars_total": 82783,
+      "stars_period": 3692,
+      "forks": 7515,
       "contributors": [
-        "https://avatars.githubusercontent.com/u/62331820?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/9300960?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/31166322?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/78768277?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/65645666?s=40&v=4"
+        "https://avatars.githubusercontent.com/u/455140?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/517103?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/158724?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/29110?s=40&v=4"
       ],
-      "description_zh": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents."
+      "description_zh": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources."
+    },
+    {
+      "rank": 16,
+      "name": "figma/mcp-server-guide",
+      "url": "https://github.com/figma/mcp-server-guide",
+      "description": "A guide on how to use the Figma MCP server",
+      "language": "Python",
+      "stars_total": 2522,
+      "stars_period": 256,
+      "forks": 297,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/111350777?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/234063059?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/123996369?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/126205200?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+      ],
+      "description_zh": "A guide on how to use the Figma MCP server"
+    },
+    {
+      "rank": 17,
+      "name": "Asymptote-Labs/agent-beacon",
+      "url": "https://github.com/Asymptote-Labs/agent-beacon",
+      "description": "The cross-harness, self-improving memory layer for AI agents. Join our community:https://discord.com/invite/zdNChS2fBu",
+      "language": "Go",
+      "stars_total": 4333,
+      "stars_period": 604,
+      "forks": 395,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/13512741?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/21977216?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/337744697?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/199161495?s=40&v=4"
+      ],
+      "description_zh": "The cross-harness, self-improving memory layer for AI agents. Join our community:https://discord.com/invite/zdNChS2fBu"
+    },
+    {
+      "rank": 18,
+      "name": "kunkundi/crossdesk",
+      "url": "https://github.com/kunkundi/crossdesk",
+      "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+      "language": "C++",
+      "stars_total": 13057,
+      "stars_period": 2514,
+      "forks": 1433,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/29698109?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/29601158?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/108178985?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/20720673?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/137127498?s=40&v=4"
+      ],
+      "description_zh": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。"
     }
   ],
-  "generated_at": 1796794095
+  "generated_at": 1796848290
 }
