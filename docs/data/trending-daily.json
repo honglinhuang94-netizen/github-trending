@@ -8,9 +8,9 @@
       "url": "https://github.com/mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars_total": 37974,
-      "stars_period": 1274,
-      "forks": 2762,
+      "stars_total": 38698,
+      "stars_period": 1067,
+      "forks": 2761,
       "contributors": [
         "https://avatars.githubusercontent.com/u/6067714?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -22,155 +22,13 @@
     },
     {
       "rank": 2,
-      "name": "zed-industries/gpui",
-      "url": "https://github.com/zed-industries/gpui",
-      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-      "language": "Rust",
-      "stars_total": 6043,
-      "stars_period": 649,
-      "forks": 591,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/3757771?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/56899983?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/27514983?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/2690773?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/94272?s=40&v=4"
-      ],
-      "description_zh": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀"
-    },
-    {
-      "rank": 3,
-      "name": "langbot-app/LangBot",
-      "url": "https://github.com/langbot-app/LangBot",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "language": "Python",
-      "stars_total": 23967,
-      "stars_period": 927,
-      "forks": 2554,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/45992437?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/60681390?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/280515704?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/185672915?s=40&v=4"
-      ],
-      "description_zh": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica"
-    },
-    {
-      "rank": 4,
-      "name": "BaaRai/ARTEX",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "language": "Go",
-      "stars_total": 39321,
-      "stars_period": 1090,
-      "forks": 14385,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/130491490?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/53844290?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/184964491?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/26845888?s=40&v=4"
-      ],
-      "description_zh": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0."
-    },
-    {
-      "rank": 5,
-      "name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
-      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
-      "description": "",
-      "language": "Lua",
-      "stars_total": 2201,
-      "stars_period": 108,
-      "forks": 913,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/1209372?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/31035929?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/33464174?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/7105377?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/15368?s=40&v=4"
-      ],
-      "description_zh": ""
-    },
-    {
-      "rank": 6,
-      "name": "cloudflare/security-audit-skill",
-      "url": "https://github.com/cloudflare/security-audit-skill",
-      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "language": "JavaScript",
-      "stars_total": 86336,
-      "stars_period": 1416,
-      "forks": 6271,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/9935415?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/59650384?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/228360615?s=40&v=4"
-      ],
-      "description_zh": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings"
-    },
-    {
-      "rank": 7,
-      "name": "koala73/worldmonitor",
-      "url": "https://github.com/koala73/worldmonitor",
-      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "language": "TypeScript",
-      "stars_total": 93580,
-      "stars_period": 607,
-      "forks": 14896,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/996596?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/811515?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/5787993?s=40&v=4"
-      ],
-      "description_zh": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
-    },
-    {
-      "rank": 8,
-      "name": "CopilotKit/OpenBot",
-      "url": "https://github.com/CopilotKit/OpenBot",
-      "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
-      "language": "TypeScript",
-      "stars_total": 15551,
-      "stars_period": 229,
-      "forks": 2242,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/1574202?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/27702539?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/5299031?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/15368?s=40&v=4"
-      ],
-      "description_zh": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool."
-    },
-    {
-      "rank": 9,
-      "name": "NousResearch/hermes-agent",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "description": "The agent that grows with you",
-      "language": "Python",
-      "stars_total": 271159,
-      "stars_period": 342,
-      "forks": 62202,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/127238744?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/82637225?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/770929?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/446070?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/196404565?s=40&v=4"
-      ],
-      "description_zh": "The agent that grows with you"
-    },
-    {
-      "rank": 10,
       "name": "DietrichGebert/ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
-      "stars_total": 210696,
-      "stars_period": 1109,
-      "forks": 12620,
+      "stars_total": 211576,
+      "stars_period": 1323,
+      "forks": 12700,
       "contributors": [
         "https://avatars.githubusercontent.com/u/137048761?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -181,32 +39,30 @@
       "description_zh": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote."
     },
     {
-      "rank": 11,
-      "name": "weave-os/router",
-      "url": "https://github.com/weave-os/router",
-      "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
-      "language": "Go",
-      "stars_total": 6320,
-      "stars_period": 293,
-      "forks": 509,
+      "rank": 3,
+      "name": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "language": "JavaScript",
+      "stars_total": 86813,
+      "stars_period": 835,
+      "forks": 6309,
       "contributors": [
-        "https://avatars.githubusercontent.com/u/56594084?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/811515?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/115834029?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/316744942?s=40&v=4"
+        "https://avatars.githubusercontent.com/u/9935415?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/59650384?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/228360615?s=40&v=4"
       ],
-      "description_zh": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change."
+      "description_zh": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings"
     },
     {
-      "rank": 12,
+      "rank": 4,
       "name": "twobirdsfly/Hentai-Park",
       "url": "https://github.com/twobirdsfly/Hentai-Park",
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
-      "stars_total": 9939,
-      "stars_period": 1618,
-      "forks": 1260,
+      "stars_total": 11371,
+      "stars_period": 1651,
+      "forks": 1434,
       "contributors": [
         "https://avatars.githubusercontent.com/u/96719161?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -215,7 +71,150 @@
         "https://avatars.githubusercontent.com/u/980101?s=40&v=4"
       ],
       "description_zh": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls"
+    },
+    {
+      "rank": 5,
+      "name": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "stars_total": 93964,
+      "stars_period": 606,
+      "forks": 14880,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/996596?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/811515?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/5787993?s=40&v=4"
+      ],
+      "description_zh": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
+    },
+    {
+      "rank": 6,
+      "name": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "language": "TypeScript",
+      "stars_total": 53233,
+      "stars_period": 78,
+      "forks": 6362,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/178829317?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/252853768?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/182007681?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/244620289?s=40&v=4"
+      ],
+      "description_zh": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production."
+    },
+    {
+      "rank": 7,
+      "name": "AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "language": "Rust",
+      "stars_total": 40081,
+      "stars_period": 193,
+      "forks": 2702,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/1235925?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/29110?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/261414774?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/15368?s=40&v=4"
+      ],
+      "description_zh": "Hundreds of models & providers. One command to find what runs on your hardware."
+    },
+    {
+      "rank": 8,
+      "name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars_total": 271508,
+      "stars_period": 579,
+      "forks": 62331,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/127238744?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/82637225?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/770929?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/446070?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/196404565?s=40&v=4"
+      ],
+      "description_zh": "The agent that grows with you"
+    },
+    {
+      "rank": 9,
+      "name": "shiyu-coder/Kronos",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "language": "Python",
+      "stars_total": 48976,
+      "stars_period": 65,
+      "forks": 8139,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/65760973?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/54936491?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/18326516?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/1777564?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/129808685?s=40&v=4"
+      ],
+      "description_zh": "Kronos: A Foundation Model for the Language of Financial Markets"
+    },
+    {
+      "rank": 10,
+      "name": "MervinPraison/PraisonAI",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "language": "Python",
+      "stars_total": 10209,
+      "stars_period": 27,
+      "forks": 1845,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/454862?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/15368?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/1236702?s=40&v=4"
+      ],
+      "description_zh": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline."
+    },
+    {
+      "rank": 11,
+      "name": "antoniaci/blackbird",
+      "url": "https://github.com/antoniaci/blackbird",
+      "description": "An OSINT tool to search for accounts by username and email in social networks.",
+      "language": "Python",
+      "stars_total": 10691,
+      "stars_period": 61,
+      "forks": 1617,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/57546870?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/38829000?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/70030251?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/187134241?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/24978532?s=40&v=4"
+      ],
+      "description_zh": "An OSINT tool to search for accounts by username and email in social networks."
+    },
+    {
+      "rank": 12,
+      "name": "abhinavxd/libredesk",
+      "url": "https://github.com/abhinavxd/libredesk",
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "language": "Go",
+      "stars_total": 3993,
+      "stars_period": 247,
+      "forks": 485,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/48166553?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/29110?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/95222913?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/671734?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/34947108?s=40&v=4"
+      ],
+      "description_zh": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot."
     }
   ],
-  "generated_at": 1797129747
+  "generated_at": 1797182463
 }
