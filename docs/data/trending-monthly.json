@@ -1,6 +1,6 @@
 {
   "period": "monthly",
-  "count": 17,
+  "count": 16,
   "items": [
     {
       "rank": 1,
@@ -8,9 +8,9 @@
       "url": "https://github.com/BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
-      "stars_total": 40715,
-      "stars_period": 37476,
-      "forks": 14851,
+      "stars_total": 41809,
+      "stars_period": 38397,
+      "forks": 15050,
       "contributors": [
         "https://avatars.githubusercontent.com/u/130491490?s=40&v=4",
         "https://avatars.githubusercontent.com/u/53844290?s=40&v=4",
@@ -26,9 +26,9 @@
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars_total": 38219,
-      "stars_period": 32751,
-      "forks": 3571,
+      "stars_total": 38479,
+      "stars_period": 32907,
+      "forks": 3590,
       "contributors": [
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
         "https://avatars.githubusercontent.com/u/49252733?s=40&v=4",
@@ -40,31 +40,13 @@
     },
     {
       "rank": 3,
-      "name": "google-labs-code/stitch-skills",
-      "url": "https://github.com/google-labs-code/stitch-skills",
-      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "language": "TypeScript",
-      "stars_total": 18029,
-      "stars_period": 9345,
-      "forks": 1823,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/43076783?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/4570265?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/47457359?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/201552351?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/4770?s=40&v=4"
-      ],
-      "description_zh": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor."
-    },
-    {
-      "rank": 4,
       "name": "p-e-w/heretic",
       "url": "https://github.com/p-e-w/heretic",
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
-      "stars_total": 47056,
-      "stars_period": 6723,
-      "forks": 9776,
+      "stars_total": 47175,
+      "stars_period": 6743,
+      "forks": 9855,
       "contributors": [
         "https://avatars.githubusercontent.com/u/2702526?s=40&v=4",
         "https://avatars.githubusercontent.com/in/29110?s=40&v=4",
@@ -75,14 +57,32 @@
       "description_zh": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more"
     },
     {
+      "rank": 4,
+      "name": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "language": "TypeScript",
+      "stars_total": 18117,
+      "stars_period": 9400,
+      "forks": 1832,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/43076783?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/4570265?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/47457359?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/201552351?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/4770?s=40&v=4"
+      ],
+      "description_zh": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor."
+    },
+    {
       "rank": 5,
       "name": "mvanhorn/last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars_total": 84237,
-      "stars_period": 16915,
-      "forks": 7620,
+      "stars_total": 84514,
+      "stars_period": 17116,
+      "forks": 7663,
       "contributors": [
         "https://avatars.githubusercontent.com/u/455140?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -94,13 +94,31 @@
     },
     {
       "rank": 6,
+      "name": "EL4CTEO/blender-skills",
+      "url": "https://github.com/EL4CTEO/blender-skills",
+      "description": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
+      "language": "Python",
+      "stars_total": 6047,
+      "stars_period": 4891,
+      "forks": 569,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/215285446?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/33443311?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/105694977?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/127124202?s=40&v=4"
+      ],
+      "description_zh": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA."
+    },
+    {
+      "rank": 7,
       "name": "HKUDS/CLI-Anything",
       "url": "https://github.com/HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
       "language": "Python",
-      "stars_total": 73362,
-      "stars_period": 14691,
-      "forks": 6766,
+      "stars_total": 73623,
+      "stars_period": 15006,
+      "forks": 6783,
       "contributors": [
         "https://avatars.githubusercontent.com/u/43330997?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -111,32 +129,14 @@
       "description_zh": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/"
     },
     {
-      "rank": 7,
-      "name": "backnotprop/plannotator",
-      "url": "https://github.com/backnotprop/plannotator",
-      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
-      "language": "TypeScript",
-      "stars_total": 17365,
-      "stars_period": 7153,
-      "forks": 1411,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/7244317?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/127651222?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/47457359?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/808808?s=40&v=4"
-      ],
-      "description_zh": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click."
-    },
-    {
       "rank": 8,
       "name": "pingdotgg/t3code",
       "url": "https://github.com/pingdotgg/t3code",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
-      "stars_total": 99706,
-      "stars_period": 40460,
-      "forks": 16837,
+      "stars_total": 100887,
+      "stars_period": 40791,
+      "forks": 16989,
       "contributors": [
         "https://avatars.githubusercontent.com/u/51714798?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -152,9 +152,9 @@
       "url": "https://github.com/kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars_total": 16556,
-      "stars_period": 11037,
-      "forks": 1268,
+      "stars_total": 16785,
+      "stars_period": 11181,
+      "forks": 1286,
       "contributors": [
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
         "https://avatars.githubusercontent.com/u/20648875?s=40&v=4",
@@ -166,31 +166,13 @@
     },
     {
       "rank": 10,
-      "name": "anthropics/skills",
-      "url": "https://github.com/anthropics/skills",
-      "description": "Public repository for Agent Skills",
-      "language": "Python",
-      "stars_total": 207857,
-      "stars_period": 14288,
-      "forks": 24347,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/122662504?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/84525?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/286490957?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/27286675?s=40&v=4"
-      ],
-      "description_zh": "Public repository for Agent Skills"
-    },
-    {
-      "rank": 11,
       "name": "cursor/plugins",
       "url": "https://github.com/cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "stars_total": 24243,
-      "stars_period": 7838,
-      "forks": 2822,
+      "stars_total": 24934,
+      "stars_period": 8361,
+      "forks": 2896,
       "contributors": [
         "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
         "https://avatars.githubusercontent.com/u/1390709?s=40&v=4",
@@ -201,32 +183,32 @@
       "description_zh": "Cursor plugin specification and official plugins"
     },
     {
-      "rank": 12,
-      "name": "jingyaogong/minimind",
-      "url": "https://github.com/jingyaogong/minimind",
-      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "rank": 11,
+      "name": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "description": "Public repository for Agent Skills",
       "language": "Python",
-      "stars_total": 76864,
-      "stars_period": 11869,
-      "forks": 10030,
+      "stars_total": 208161,
+      "stars_period": 14166,
+      "forks": 24380,
       "contributors": [
-        "https://avatars.githubusercontent.com/u/62287848?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/124225682?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/142557582?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/70605804?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/16349082?s=40&v=4"
+        "https://avatars.githubusercontent.com/u/122662504?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/84525?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/286490957?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/27286675?s=40&v=4"
       ],
-      "description_zh": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours."
+      "description_zh": "Public repository for Agent Skills"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "name": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars_total": 337482,
-      "stars_period": 24211,
-      "forks": 30139,
+      "stars_total": 337954,
+      "stars_period": 24353,
+      "forks": 30186,
       "contributors": [
         "https://avatars.githubusercontent.com/u/45416?s=40&v=4",
         "https://avatars.githubusercontent.com/u/5742859?s=40&v=4",
@@ -237,32 +219,32 @@
       "description_zh": "An agentic skills framework & software development methodology that works."
     },
     {
-      "rank": 14,
-      "name": "tradermonty/claude-trading-skills",
-      "url": "https://github.com/tradermonty/claude-trading-skills",
-      "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+      "rank": 13,
+      "name": "jingyaogong/minimind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
-      "stars_total": 10932,
-      "stars_period": 7007,
-      "forks": 1593,
+      "stars_total": 76987,
+      "stars_period": 11989,
+      "forks": 10038,
       "contributors": [
-        "https://avatars.githubusercontent.com/u/205491838?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/141511080?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/29110?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/271589886?s=40&v=4"
+        "https://avatars.githubusercontent.com/u/62287848?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/124225682?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/142557582?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/67947949?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/70605804?s=40&v=4"
       ],
-      "description_zh": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development."
+      "description_zh": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours."
     },
     {
-      "rank": 15,
+      "rank": 14,
       "name": "arjun988/blender-skills",
       "url": "https://github.com/arjun988/blender-skills",
       "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
       "language": "TypeScript",
-      "stars_total": 7569,
-      "stars_period": 4691,
-      "forks": 653,
+      "stars_total": 7876,
+      "stars_period": 4896,
+      "forks": 670,
       "contributors": [
         "https://avatars.githubusercontent.com/u/95240136?s=40&v=4",
         "https://avatars.githubusercontent.com/u/226583145?s=40&v=4"
@@ -270,41 +252,41 @@
       "description_zh": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export."
     },
     {
-      "rank": 16,
-      "name": "obsidianmd/obsidian-skills",
-      "url": "https://github.com/obsidianmd/obsidian-skills",
-      "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
-      "language": "Shell",
-      "stars_total": 58691,
-      "stars_period": 6484,
-      "forks": 4086,
+      "rank": 15,
+      "name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "stars_total": 183641,
+      "stars_period": 58260,
+      "forks": 11824,
       "contributors": [
-        "https://avatars.githubusercontent.com/u/10565871?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/25070796?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/54458?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/12980454?s=40&v=4"
+        "https://avatars.githubusercontent.com/u/4138956?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/79079362?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/6427696?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/293788423?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/73622457?s=40&v=4"
       ],
-      "description_zh": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas."
+      "description_zh": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
     },
     {
-      "rank": 17,
+      "rank": 16,
       "name": "LadybirdBrowser/ladybird",
       "url": "https://github.com/LadybirdBrowser/ladybird",
       "description": "Truly independent web browser",
       "language": "Rust",
-      "stars_total": 71647,
-      "stars_period": 4770,
-      "forks": 3466,
+      "stars_total": 71755,
+      "stars_period": 4881,
+      "forks": 3468,
       "contributors": [
         "https://avatars.githubusercontent.com/u/5954907?s=40&v=4",
         "https://avatars.githubusercontent.com/u/5600524?s=40&v=4",
         "https://avatars.githubusercontent.com/u/45686940?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/222642?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/35911232?s=40&v=4"
+        "https://avatars.githubusercontent.com/u/35911232?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/222642?s=40&v=4"
       ],
       "description_zh": "Truly independent web browser"
     }
   ],
-  "generated_at": 1797233920
+  "generated_at": 1797310362
 }

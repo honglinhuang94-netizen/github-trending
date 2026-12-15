@@ -1,16 +1,34 @@
 {
   "period": "daily",
-  "count": 12,
+  "count": 13,
   "items": [
     {
       "rank": 1,
+      "name": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "language": "TypeScript",
+      "stars_total": 104820,
+      "stars_period": 1514,
+      "forks": 9964,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/229591595?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/337856?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/7664106?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/165517112?s=40&v=4"
+      ],
+      "description_zh": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
+    },
+    {
+      "rank": 2,
       "name": "mksglu/context-mode",
       "url": "https://github.com/mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars_total": 39569,
-      "stars_period": 1059,
-      "forks": 2809,
+      "stars_total": 40506,
+      "stars_period": 1527,
+      "forks": 2679,
       "contributors": [
         "https://avatars.githubusercontent.com/u/6067714?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -21,84 +39,122 @@
       "description_zh": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
     },
     {
-      "rank": 2,
-      "name": "DietrichGebert/ponytail",
-      "url": "https://github.com/DietrichGebert/ponytail",
-      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "language": "JavaScript",
-      "stars_total": 212509,
-      "stars_period": 1316,
-      "forks": 12834,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/137048761?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/2910651?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/169168095?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/91044156?s=40&v=4"
-      ],
-      "description_zh": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote."
-    },
-    {
       "rank": 3,
-      "name": "cloudflare/security-audit-skill",
-      "url": "https://github.com/cloudflare/security-audit-skill",
-      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "language": "JavaScript",
-      "stars_total": 87283,
-      "stars_period": 820,
-      "forks": 6419,
+      "name": "abhinavxd/libredesk",
+      "url": "https://github.com/abhinavxd/libredesk",
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "language": "Go",
+      "stars_total": 5089,
+      "stars_period": 768,
+      "forks": 703,
       "contributors": [
-        "https://avatars.githubusercontent.com/u/9935415?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/59650384?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/228360615?s=40&v=4"
+        "https://avatars.githubusercontent.com/u/48166553?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/29110?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/95222913?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/671734?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/34947108?s=40&v=4"
       ],
-      "description_zh": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings"
+      "description_zh": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot."
     },
     {
       "rank": 4,
+      "name": "horizon-rust/horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "language": "Rust",
+      "stars_total": 13139,
+      "stars_period": 85,
+      "forks": 2522,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/136255825?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/87152661?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/54669067?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/267193182?s=40&v=4"
+      ],
+      "description_zh": "Minecraft 26.3 rewritten in Rust."
+    },
+    {
+      "rank": 5,
+      "name": "openai/skills",
+      "url": "https://github.com/openai/skills",
+      "description": "Skills Catalog for Codex",
+      "language": "Python",
+      "stars_total": 29962,
+      "stars_period": 95,
+      "forks": 2235,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/200841172?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/235382312?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/250380837?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/173195103?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/32676955?s=40&v=4"
+      ],
+      "description_zh": "Skills Catalog for Codex"
+    },
+    {
+      "rank": 6,
+      "name": "Alishahryar1/free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "language": "Python",
+      "stars_total": 80143,
+      "stars_period": 496,
+      "forks": 12463,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/20476625?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/29110?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/49880456?s=40&v=4"
+      ],
+      "description_zh": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)"
+    },
+    {
+      "rank": 7,
       "name": "twobirdsfly/Hentai-Park",
       "url": "https://github.com/twobirdsfly/Hentai-Park",
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
-      "stars_total": 13097,
-      "stars_period": 1646,
-      "forks": 1682,
+      "stars_total": 15574,
+      "stars_period": 3377,
+      "forks": 1822,
       "contributors": [
         "https://avatars.githubusercontent.com/u/96719161?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/160712409?s=40&v=4",
         "https://avatars.githubusercontent.com/u/241889220?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/3462704?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/980101?s=40&v=4"
+        "https://avatars.githubusercontent.com/u/3462704?s=40&v=4"
       ],
       "description_zh": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls"
     },
     {
-      "rank": 5,
-      "name": "koala73/worldmonitor",
-      "url": "https://github.com/koala73/worldmonitor",
-      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "language": "TypeScript",
-      "stars_total": 94474,
-      "stars_period": 604,
-      "forks": 14990,
+      "rank": 8,
+      "name": "AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "language": "Rust",
+      "stars_total": 40850,
+      "stars_period": 547,
+      "forks": 2940,
       "contributors": [
-        "https://avatars.githubusercontent.com/u/996596?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/811515?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/1235925?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/5787993?s=40&v=4"
+        "https://avatars.githubusercontent.com/in/29110?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/15368?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/261414774?s=40&v=4"
       ],
-      "description_zh": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
+      "description_zh": "Hundreds of models & providers. One command to find what runs on your hardware."
     },
     {
-      "rank": 6,
+      "rank": 9,
       "name": "KeygraphHQ/shannon",
       "url": "https://github.com/KeygraphHQ/shannon",
       "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "language": "TypeScript",
-      "stars_total": 53646,
-      "stars_period": 83,
-      "forks": 6483,
+      "stars_total": 54183,
+      "stars_period": 673,
+      "forks": 6638,
       "contributors": [
         "https://avatars.githubusercontent.com/u/178829317?s=40&v=4",
         "https://avatars.githubusercontent.com/u/252853768?s=40&v=4",
@@ -109,32 +165,14 @@
       "description_zh": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production."
     },
     {
-      "rank": 7,
-      "name": "AlexsJones/llmfit",
-      "url": "https://github.com/AlexsJones/llmfit",
-      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
-      "language": "Rust",
-      "stars_total": 40393,
-      "stars_period": 202,
-      "forks": 2800,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/1235925?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/29110?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/261414774?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/15368?s=40&v=4"
-      ],
-      "description_zh": "Hundreds of models & providers. One command to find what runs on your hardware."
-    },
-    {
-      "rank": 8,
+      "rank": 10,
       "name": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "language": "Python",
-      "stars_total": 271873,
-      "stars_period": 576,
-      "forks": 62484,
+      "stars_total": 272406,
+      "stars_period": 671,
+      "forks": 62461,
       "contributors": [
         "https://avatars.githubusercontent.com/u/127238744?s=40&v=4",
         "https://avatars.githubusercontent.com/u/82637225?s=40&v=4",
@@ -145,76 +183,59 @@
       "description_zh": "The agent that grows with you"
     },
     {
-      "rank": 9,
-      "name": "shiyu-coder/Kronos",
-      "url": "https://github.com/shiyu-coder/Kronos",
-      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
-      "language": "Python",
-      "stars_total": 49182,
-      "stars_period": 67,
-      "forks": 8234,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/65760973?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/54936491?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/18326516?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/1777564?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/129808685?s=40&v=4"
-      ],
-      "description_zh": "Kronos: A Foundation Model for the Language of Financial Markets"
-    },
-    {
-      "rank": 10,
-      "name": "MervinPraison/PraisonAI",
-      "url": "https://github.com/MervinPraison/PraisonAI",
-      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
-      "language": "Python",
-      "stars_total": 10416,
-      "stars_period": 31,
-      "forks": 1937,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/454862?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/15368?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/1236702?s=40&v=4"
-      ],
-      "description_zh": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline."
-    },
-    {
       "rank": 11,
-      "name": "antoniaci/blackbird",
-      "url": "https://github.com/antoniaci/blackbird",
-      "description": "An OSINT tool to search for accounts by username and email in social networks.",
-      "language": "Python",
-      "stars_total": 11060,
-      "stars_period": 67,
-      "forks": 1701,
+      "name": "qbittorrent/qBittorrent",
+      "url": "https://github.com/qbittorrent/qBittorrent",
+      "description": "qBittorrent BitTorrent client",
+      "language": "C++",
+      "stars_total": 42667,
+      "stars_period": 45,
+      "forks": 5164,
       "contributors": [
-        "https://avatars.githubusercontent.com/u/57546870?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/38829000?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/70030251?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/187134241?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/24978532?s=40&v=4"
+        "https://avatars.githubusercontent.com/u/9395168?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/273315?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/5063477?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/8296030?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/394621?s=40&v=4"
       ],
-      "description_zh": "An OSINT tool to search for accounts by username and email in social networks."
+      "description_zh": "qBittorrent BitTorrent client"
     },
     {
       "rank": 12,
-      "name": "abhinavxd/libredesk",
-      "url": "https://github.com/abhinavxd/libredesk",
-      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
-      "language": "Go",
-      "stars_total": 4429,
-      "stars_period": 134,
-      "forks": 577,
+      "name": "openai/openai-cookbook",
+      "url": "https://github.com/openai/openai-cookbook",
+      "description": "Examples and guides for using the OpenAI API",
+      "language": "Jupyter Notebook",
+      "stars_total": 78209,
+      "stars_period": 61,
+      "forks": 13260,
       "contributors": [
-        "https://avatars.githubusercontent.com/u/48166553?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/29110?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/95222913?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/671734?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/34947108?s=40&v=4"
+        "https://avatars.githubusercontent.com/u/95656834?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/8716950?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/119888926?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/35577566?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/269039836?s=40&v=4"
       ],
-      "description_zh": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot."
+      "description_zh": "Examples and guides for using the OpenAI API"
+    },
+    {
+      "rank": 13,
+      "name": "Genymobile/scrcpy",
+      "url": "https://github.com/Genymobile/scrcpy",
+      "description": "Display and control your Android device",
+      "language": "C",
+      "stars_total": 157938,
+      "stars_period": 174,
+      "forks": 14520,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/543275?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/1330321?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/5494432?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/639467?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/209740551?s=40&v=4"
+      ],
+      "description_zh": "Display and control your Android device"
     }
   ],
-  "generated_at": 1797233913
+  "generated_at": 1797310355
 }
