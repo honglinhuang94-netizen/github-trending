@@ -1,6 +1,6 @@
 {
   "period": "daily",
-  "count": 12,
+  "count": 11,
   "items": [
     {
       "rank": 1,
@@ -8,9 +8,9 @@
       "url": "https://github.com/openai/plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "stars_total": 10588,
-      "stars_period": 620,
-      "forks": 1295,
+      "stars_total": 10941,
+      "stars_period": 1238,
+      "forks": 1321,
       "contributors": [
         "https://avatars.githubusercontent.com/u/239646192?s=40&v=4",
         "https://avatars.githubusercontent.com/u/264544061?s=40&v=4",
@@ -22,49 +22,30 @@
     },
     {
       "rank": 2,
-      "name": "danieldaeschle/rusty-teams",
-      "url": "https://github.com/danieldaeschle/rusty-teams",
-      "description": "A fast, native Microsoft Teams chat client.",
-      "language": "Rust",
-      "stars_total": 2821,
-      "stars_period": 825,
-      "forks": 303,
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars_total": 350523,
+      "stars_period": 1341,
+      "forks": 29719,
       "contributors": [
-        "https://avatars.githubusercontent.com/u/30751516?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/28293365?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/5613114?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/264106285?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/5001801?s=40&v=4"
+        "https://avatars.githubusercontent.com/in/15368?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/39256258?s=40&v=4"
       ],
-      "description_zh": "A fast, native Microsoft Teams chat client."
+      "description_zh": "Skills for Real Engineers. Straight from my .agents directory."
     },
     {
       "rank": 3,
-      "name": "heygen-com/hyperframes",
-      "url": "https://github.com/heygen-com/hyperframes",
-      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "language": "TypeScript",
-      "stars_total": 109255,
-      "stars_period": 2118,
-      "forks": 10177,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/229591595?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/7664106?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/337856?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/165517112?s=40&v=4"
-      ],
-      "description_zh": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
-    },
-    {
-      "rank": 4,
       "name": "shanraisshan/claude-code-best-practice",
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
-      "stars_total": 71790,
-      "stars_period": 753,
-      "forks": 7058,
+      "stars_total": 72167,
+      "stars_period": 1270,
+      "forks": 7085,
       "contributors": [
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
         "https://avatars.githubusercontent.com/u/11731897?s=40&v=4",
@@ -75,117 +56,85 @@
       "description_zh": "from vibe coding to agentic engineering - practice makes claude perfect"
     },
     {
-      "rank": 5,
-      "name": "mattpocock/skills",
-      "url": "https://github.com/mattpocock/skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "language": "Shell",
-      "stars_total": 350129,
-      "stars_period": 1313,
-      "forks": 29695,
+      "rank": 4,
+      "name": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "stars_total": 5786,
+      "stars_period": 242,
+      "forks": 632,
       "contributors": [
-        "https://avatars.githubusercontent.com/u/28293365?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/15368?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/39256258?s=40&v=4"
+        "https://avatars.githubusercontent.com/u/32632186?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/109308?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/3638972?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/956858?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/5748289?s=40&v=4"
       ],
-      "description_zh": "Skills for Real Engineers. Straight from my .agents directory."
+      "description_zh": "Skills for the Gemini API, SDK and model/agent interactions"
+    },
+    {
+      "rank": 5,
+      "name": "danieldaeschle/rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "language": "Rust",
+      "stars_total": 2956,
+      "stars_period": 669,
+      "forks": 317,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/30751516?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/5613114?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/264106285?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/5001801?s=40&v=4"
+      ],
+      "description_zh": "A fast, native Microsoft Teams chat client."
     },
     {
       "rank": 6,
-      "name": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "language": "Python",
-      "stars_total": 18451,
-      "stars_period": 2614,
-      "forks": 3161,
+      "name": "gofiber/fiber",
+      "url": "https://github.com/gofiber/fiber",
+      "description": "⚡️ Express inspired web framework written in Go",
+      "language": "Go",
+      "stars_total": 40886,
+      "stars_period": 388,
+      "forks": 2246,
       "contributors": [
-        "https://avatars.githubusercontent.com/u/31537001?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/89574102?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/7063188?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/25108519?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/835733?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/654229?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/29110?s=40&v=4"
+        "https://avatars.githubusercontent.com/in/15368?s=40&v=4"
       ],
-      "description_zh": "Autonomous Hacking Agent for Red Team"
+      "description_zh": "⚡️ Express inspired web framework written in Go"
     },
     {
       "rank": 7,
-      "name": "Zaneris/passenger",
-      "url": "https://github.com/Zaneris/passenger",
-      "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
-      "language": "C#",
-      "stars_total": 2013,
-      "stars_period": 523,
-      "forks": 144,
+      "name": "commaai/openpilot",
+      "url": "https://github.com/commaai/openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "language": "Python",
+      "stars_total": 65107,
+      "stars_period": 264,
+      "forks": 11561,
       "contributors": [
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/1270698?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/42281341?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/163598847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/49873540?s=40&v=4"
+        "https://avatars.githubusercontent.com/u/8762862?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/25857203?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/27770?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/1314752?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/6804392?s=40&v=4"
       ],
-      "description_zh": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents."
+      "description_zh": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars."
     },
     {
       "rank": 8,
-      "name": "horizon-rust/horizon",
-      "url": "https://github.com/horizon-rust/horizon",
-      "description": "Minecraft 26.3 rewritten in Rust.",
-      "language": "Rust",
-      "stars_total": 15026,
-      "stars_period": 1040,
-      "forks": 2520,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/136255825?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/87152661?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/54669067?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/86072227?s=40&v=4"
-      ],
-      "description_zh": "Minecraft 26.3 rewritten in Rust."
-    },
-    {
-      "rank": 9,
-      "name": "jamwithai/production-agentic-rag-course",
-      "url": "https://github.com/jamwithai/production-agentic-rag-course",
-      "description": "",
-      "language": "Python",
-      "stars_total": 11096,
-      "stars_period": 173,
-      "forks": 2371,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/62331655?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/141399769?s=40&v=4"
-      ],
-      "description_zh": ""
-    },
-    {
-      "rank": 10,
-      "name": "vllm-project/vllm-ascend",
-      "url": "https://github.com/vllm-project/vllm-ascend",
-      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
-      "language": "Python",
-      "stars_total": 3436,
-      "stars_period": 6,
-      "forks": 3061,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/10891919?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/59153331?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/166481948?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/52243582?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/121143079?s=40&v=4"
-      ],
-      "description_zh": "Community maintained hardware plugin for vLLM on Huawei Ascend"
-    },
-    {
-      "rank": 11,
       "name": "aquasecurity/trivy",
       "url": "https://github.com/aquasecurity/trivy",
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "language": "Go",
-      "stars_total": 40634,
-      "stars_period": 48,
+      "stars_total": 40719,
+      "stars_period": 366,
       "forks": 1077,
       "contributors": [
         "https://avatars.githubusercontent.com/u/2253692?s=40&v=4",
@@ -197,23 +146,59 @@
       "description_zh": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more"
     },
     {
-      "rank": 12,
-      "name": "gofiber/fiber",
-      "url": "https://github.com/gofiber/fiber",
-      "description": "⚡️ Express inspired web framework written in Go",
-      "language": "Go",
-      "stars_total": 40811,
-      "stars_period": 33,
-      "forks": 2243,
+      "rank": 9,
+      "name": "Zaneris/passenger",
+      "url": "https://github.com/Zaneris/passenger",
+      "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+      "language": "C#",
+      "stars_total": 2086,
+      "stars_period": 388,
+      "forks": 148,
       "contributors": [
-        "https://avatars.githubusercontent.com/u/7063188?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/25108519?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/835733?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/15368?s=40&v=4"
+        "https://avatars.githubusercontent.com/u/1270698?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/42281341?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/163598847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/49873540?s=40&v=4"
       ],
-      "description_zh": "⚡️ Express inspired web framework written in Go"
+      "description_zh": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use."
+    },
+    {
+      "rank": 10,
+      "name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars_total": 18803,
+      "stars_period": 1432,
+      "forks": 3208,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/31537001?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/89574102?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/654229?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/29110?s=40&v=4"
+      ],
+      "description_zh": "Autonomous Hacking Agent for Red Team"
+    },
+    {
+      "rank": 11,
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars_total": 339587,
+      "stars_period": 576,
+      "forks": 30237,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/45416?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/5742859?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/69736?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/19286898?s=40&v=4"
+      ],
+      "description_zh": "An agentic skills framework & software development methodology that works."
     }
   ],
-  "generated_at": 1797499978
+  "generated_at": 1797524693
 }
