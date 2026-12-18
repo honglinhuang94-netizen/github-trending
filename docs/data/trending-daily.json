@@ -1,16 +1,50 @@
 {
   "period": "daily",
-  "count": 11,
+  "count": 13,
   "items": [
     {
       "rank": 1,
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars_total": 351657,
+      "stars_period": 1242,
+      "forks": 29818,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/28293365?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/15368?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/39256258?s=40&v=4"
+      ],
+      "description_zh": "Skills for Real Engineers. Straight from my .agents directory."
+    },
+    {
+      "rank": 2,
+      "name": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "stars_total": 3497,
+      "stars_period": 768,
+      "forks": 247,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/219127460?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/4458383?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/49838847?s=40&v=4"
+      ],
+      "description_zh": "Cinematic launch films and motion design from code, directed by your coding agent."
+    },
+    {
+      "rank": 3,
       "name": "openai/plugins",
       "url": "https://github.com/openai/plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "stars_total": 11644,
-      "stars_period": 1248,
-      "forks": 1361,
+      "stars_total": 11838,
+      "stars_period": 1117,
+      "forks": 1396,
       "contributors": [
         "https://avatars.githubusercontent.com/u/239646192?s=40&v=4",
         "https://avatars.githubusercontent.com/u/264544061?s=40&v=4",
@@ -21,49 +55,32 @@
       "description_zh": "OpenAI Plugins"
     },
     {
-      "rank": 2,
-      "name": "mattpocock/skills",
-      "url": "https://github.com/mattpocock/skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "language": "Shell",
-      "stars_total": 351255,
-      "stars_period": 1347,
-      "forks": 29777,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/28293365?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/15368?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/39256258?s=40&v=4"
-      ],
-      "description_zh": "Skills for Real Engineers. Straight from my .agents directory."
-    },
-    {
-      "rank": 3,
-      "name": "shanraisshan/claude-code-best-practice",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "language": "HTML",
-      "stars_total": 72882,
-      "stars_period": 1265,
-      "forks": 7119,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/11731897?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/1236702?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/1303131?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/192189596?s=40&v=4"
-      ],
-      "description_zh": "from vibe coding to agentic engineering - practice makes claude perfect"
-    },
-    {
       "rank": 4,
+      "name": "php/php-src",
+      "url": "https://github.com/php/php-src",
+      "description": "The PHP Interpreter",
+      "language": "C",
+      "stars_total": 41952,
+      "stars_period": 17,
+      "forks": 8563,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/2510034?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/216080?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/22016?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/2306138?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/158724?s=40&v=4"
+      ],
+      "description_zh": "The PHP Interpreter"
+    },
+    {
+      "rank": 5,
       "name": "google-gemini/gemini-skills",
       "url": "https://github.com/google-gemini/gemini-skills",
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
-      "stars_total": 6220,
-      "stars_period": 265,
-      "forks": 660,
+      "stars_total": 6399,
+      "stars_period": 711,
+      "forks": 668,
       "contributors": [
         "https://avatars.githubusercontent.com/u/32632186?s=40&v=4",
         "https://avatars.githubusercontent.com/u/109308?s=40&v=4",
@@ -74,50 +91,14 @@
       "description_zh": "Skills for the Gemini API, SDK and model/agent interactions"
     },
     {
-      "rank": 5,
-      "name": "danieldaeschle/rusty-teams",
-      "url": "https://github.com/danieldaeschle/rusty-teams",
-      "description": "A fast, native Microsoft Teams chat client.",
-      "language": "Rust",
-      "stars_total": 3146,
-      "stars_period": 670,
-      "forks": 335,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/30751516?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/5613114?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/264106285?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/5001801?s=40&v=4"
-      ],
-      "description_zh": "A fast, native Microsoft Teams chat client."
-    },
-    {
       "rank": 6,
-      "name": "gofiber/fiber",
-      "url": "https://github.com/gofiber/fiber",
-      "description": "⚡️ Express inspired web framework written in Go",
-      "language": "Go",
-      "stars_total": 41049,
-      "stars_period": 385,
-      "forks": 2253,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/7063188?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/25108519?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/835733?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/15368?s=40&v=4"
-      ],
-      "description_zh": "⚡️ Express inspired web framework written in Go"
-    },
-    {
-      "rank": 7,
       "name": "commaai/openpilot",
       "url": "https://github.com/commaai/openpilot",
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "language": "Python",
-      "stars_total": 65542,
-      "stars_period": 218,
-      "forks": 11594,
+      "stars_total": 65675,
+      "stars_period": 715,
+      "forks": 11606,
       "contributors": [
         "https://avatars.githubusercontent.com/u/8762862?s=40&v=4",
         "https://avatars.githubusercontent.com/u/25857203?s=40&v=4",
@@ -128,14 +109,86 @@
       "description_zh": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars."
     },
     {
+      "rank": 7,
+      "name": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars_total": 73187,
+      "stars_period": 1179,
+      "forks": 7128,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/11731897?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/1236702?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/1303131?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/192189596?s=40&v=4"
+      ],
+      "description_zh": "from vibe coding to agentic engineering - practice makes claude perfect"
+    },
+    {
       "rank": 8,
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars_total": 340200,
+      "stars_period": 715,
+      "forks": 30288,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/45416?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/5742859?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/69736?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/19286898?s=40&v=4"
+      ],
+      "description_zh": "An agentic skills framework & software development methodology that works."
+    },
+    {
+      "rank": 9,
+      "name": "unitycatalog/unitycatalog",
+      "url": "https://github.com/unitycatalog/unitycatalog",
+      "description": "Open, Multi-modal Catalog for Data & AI",
+      "language": "Java",
+      "stars_total": 3837,
+      "stars_period": 137,
+      "forks": 745,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/132314663?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/271375718?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/39283302?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/31230953?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/663212?s=40&v=4"
+      ],
+      "description_zh": "Open, Multi-modal Catalog for Data & AI"
+    },
+    {
+      "rank": 10,
+      "name": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "stars_total": 10327,
+      "stars_period": 16,
+      "forks": 878,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/61503739?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/63365510?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/811515?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/16167972?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/199161495?s=40&v=4"
+      ],
+      "description_zh": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
+    },
+    {
+      "rank": 11,
       "name": "aquasecurity/trivy",
       "url": "https://github.com/aquasecurity/trivy",
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "language": "Go",
-      "stars_total": 40923,
-      "stars_period": 369,
-      "forks": 1083,
+      "stars_total": 41008,
+      "stars_period": 320,
+      "forks": 1085,
       "contributors": [
         "https://avatars.githubusercontent.com/u/2253692?s=40&v=4",
         "https://avatars.githubusercontent.com/u/91113035?s=40&v=4",
@@ -146,59 +199,41 @@
       "description_zh": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more"
     },
     {
-      "rank": 9,
-      "name": "Zaneris/passenger",
-      "url": "https://github.com/Zaneris/passenger",
-      "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
-      "language": "C#",
-      "stars_total": 2238,
-      "stars_period": 386,
-      "forks": 155,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/1270698?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/42281341?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/163598847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/49873540?s=40&v=4"
-      ],
-      "description_zh": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use."
-    },
-    {
-      "rank": 10,
-      "name": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
+      "rank": 12,
+      "name": "vllm-project/vllm-ascend",
+      "url": "https://github.com/vllm-project/vllm-ascend",
+      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
       "language": "Python",
-      "stars_total": 19484,
-      "stars_period": 1419,
-      "forks": 3281,
+      "stars_total": 3476,
+      "stars_period": 136,
+      "forks": 3079,
       "contributors": [
-        "https://avatars.githubusercontent.com/u/31537001?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/89574102?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/654229?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/29110?s=40&v=4"
+        "https://avatars.githubusercontent.com/u/10891919?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/59153331?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/166481948?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/52243582?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/121143079?s=40&v=4"
       ],
-      "description_zh": "Autonomous Hacking Agent for Red Team"
+      "description_zh": "Community maintained hardware plugin for vLLM on Huawei Ascend"
     },
     {
-      "rank": 11,
-      "name": "obra/superpowers",
-      "url": "https://github.com/obra/superpowers",
-      "description": "An agentic skills framework & software development methodology that works.",
-      "language": "Shell",
-      "stars_total": 340001,
-      "stars_period": 571,
-      "forks": 30270,
+      "rank": 13,
+      "name": "NVIDIA/physicsnemo",
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "language": "Python",
+      "stars_total": 3708,
+      "stars_period": 37,
+      "forks": 887,
       "contributors": [
-        "https://avatars.githubusercontent.com/u/45416?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/5742859?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/69736?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/19286898?s=40&v=4"
+        "https://avatars.githubusercontent.com/u/6295985?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/71059996?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/6619961?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/20804484?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/84199758?s=40&v=4"
       ],
-      "description_zh": "An agentic skills framework & software development methodology that works."
+      "description_zh": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models"
     }
   ],
-  "generated_at": 1797580720
+  "generated_at": 1797605697
 }
