@@ -1,6 +1,6 @@
 {
   "period": "daily",
-  "count": 13,
+  "count": 14,
   "items": [
     {
       "rank": 1,
@@ -8,9 +8,9 @@
       "url": "https://github.com/google/GNM",
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "language": "Python",
-      "stars_total": 3931,
+      "stars_total": 4150,
       "stars_period": 1241,
-      "forks": 371,
+      "forks": 382,
       "contributors": [
         "https://avatars.githubusercontent.com/u/1136795?s=40&v=4",
         "https://avatars.githubusercontent.com/u/5279482?s=40&v=4",
@@ -26,9 +26,9 @@
       "url": "https://github.com/HiveForensics-AI/knolo-core",
       "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
       "language": "JavaScript",
-      "stars_total": 711,
+      "stars_total": 776,
       "stars_period": 326,
-      "forks": 304,
+      "forks": 313,
       "contributors": [
         "https://avatars.githubusercontent.com/u/48400442?s=40&v=4",
         "https://avatars.githubusercontent.com/u/55617089?s=40&v=4",
@@ -44,9 +44,9 @@
       "url": "https://github.com/Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
-      "stars_total": 6542,
+      "stars_total": 6788,
       "stars_period": 1368,
-      "forks": 430,
+      "forks": 450,
       "contributors": [
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
         "https://avatars.githubusercontent.com/u/219127460?s=40&v=4",
@@ -61,9 +61,9 @@
       "url": "https://github.com/ag-ui-protocol/ag-ui",
       "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
       "language": "TypeScript",
-      "stars_total": 23253,
+      "stars_total": 23316,
       "stars_period": 91,
-      "forks": 2059,
+      "forks": 2062,
       "contributors": [
         "https://avatars.githubusercontent.com/u/11162004?s=40&v=4",
         "https://avatars.githubusercontent.com/u/215433208?s=40&v=4",
@@ -79,9 +79,9 @@
       "url": "https://github.com/1jehuang/jcode",
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "language": "Rust",
-      "stars_total": 22973,
+      "stars_total": 23037,
       "stars_period": 180,
-      "forks": 2722,
+      "forks": 2727,
       "contributors": [
         "https://avatars.githubusercontent.com/u/94247773?s=40&v=4",
         "https://avatars.githubusercontent.com/in/15368?s=40&v=4",
@@ -97,7 +97,7 @@
       "url": "https://github.com/antirez/ds4",
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "language": "C",
-      "stars_total": 25004,
+      "stars_total": 25040,
       "stars_period": 202,
       "forks": 2458,
       "contributors": [
@@ -115,9 +115,9 @@
       "url": "https://github.com/sickn33/agentic-awesome-skills",
       "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
-      "stars_total": 52645,
+      "stars_total": 52734,
       "stars_period": 613,
-      "forks": 7639,
+      "forks": 7645,
       "contributors": [
         "https://avatars.githubusercontent.com/u/184072420?s=40&v=4",
         "https://avatars.githubusercontent.com/in/15368?s=40&v=4",
@@ -133,9 +133,9 @@
       "url": "https://github.com/google-research/harness2",
       "description": "",
       "language": "Python",
-      "stars_total": 30767,
+      "stars_total": 30869,
       "stars_period": 357,
-      "forks": 3068,
+      "forks": 3076,
       "contributors": [
         "https://avatars.githubusercontent.com/u/63894509?s=40&v=4",
         "https://avatars.githubusercontent.com/u/47457359?s=40&v=4",
@@ -151,9 +151,9 @@
       "url": "https://github.com/SnailSploit/Claude-Red",
       "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
       "language": "Python",
-      "stars_total": 12846,
+      "stars_total": 12931,
       "stars_period": 191,
-      "forks": 1837,
+      "forks": 1840,
       "contributors": [
         "https://avatars.githubusercontent.com/u/95986478?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -169,9 +169,9 @@
       "url": "https://github.com/fastrepl/anarlog",
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
-      "stars_total": 11568,
+      "stars_total": 11734,
       "stars_period": 532,
-      "forks": 923,
+      "forks": 939,
       "contributors": [
         "https://avatars.githubusercontent.com/u/61503739?s=40&v=4",
         "https://avatars.githubusercontent.com/u/63365510?s=40&v=4",
@@ -187,9 +187,9 @@
       "url": "https://github.com/immich-app/immich",
       "description": "High performance self-hosted photo and video management solution.",
       "language": "TypeScript",
-      "stars_total": 122830,
+      "stars_total": 122933,
       "stars_period": 684,
-      "forks": 7975,
+      "forks": 7979,
       "contributors": [
         "https://avatars.githubusercontent.com/u/27055614?s=40&v=4",
         "https://avatars.githubusercontent.com/u/4334196?s=40&v=4",
@@ -205,9 +205,9 @@
       "url": "https://github.com/openhackai/OpenHack",
       "description": "The #1 Open Source Pentest Harness",
       "language": "TypeScript",
-      "stars_total": 2719,
+      "stars_total": 2883,
       "stars_period": 512,
-      "forks": 514,
+      "forks": 536,
       "contributors": [
         "https://avatars.githubusercontent.com/u/5569219?s=40&v=4",
         "https://avatars.githubusercontent.com/u/88406357?s=40&v=4",
@@ -217,13 +217,31 @@
     },
     {
       "rank": 13,
+      "name": "ZigZagBoi1/V14.00-v14.23-Research",
+      "url": "https://github.com/ZigZagBoi1/V14.00-v14.23-Research",
+      "description": "Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.",
+      "language": "Assembly",
+      "stars_total": 923,
+      "stars_period": 42,
+      "forks": 177,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/225966405?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/66926735?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/268842018?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/62601652?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+      ],
+      "description_zh": "Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own."
+    },
+    {
+      "rank": 14,
       "name": "debpalash/VoiceStudio",
       "url": "https://github.com/debpalash/VoiceStudio",
       "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
       "language": "Python",
-      "stars_total": 131161,
+      "stars_total": 131418,
       "stars_period": 656,
-      "forks": 14790,
+      "forks": 14807,
       "contributors": [
         "https://avatars.githubusercontent.com/u/4178343?s=40&v=4",
         "https://avatars.githubusercontent.com/u/270455167?s=40&v=4",
@@ -234,5 +252,5 @@
       "description_zh": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages."
     }
   ],
-  "generated_at": 1797793999
+  "generated_at": 1797808718
 }
