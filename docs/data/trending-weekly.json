@@ -1,6 +1,6 @@
 {
   "period": "weekly",
-  "count": 15,
+  "count": 13,
   "items": [
     {
       "rank": 1,
@@ -8,9 +8,9 @@
       "url": "https://github.com/BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars_total": 21227,
+      "stars_total": 21539,
       "stars_period": 9491,
-      "forks": 3573,
+      "forks": 3620,
       "contributors": [
         "https://avatars.githubusercontent.com/u/31537001?s=40&v=4",
         "https://avatars.githubusercontent.com/u/89574102?s=40&v=4",
@@ -22,13 +22,30 @@
     },
     {
       "rank": 2,
+      "name": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "stars_total": 8174,
+      "stars_period": 4287,
+      "forks": 528,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/219127460?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/4458383?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/49838847?s=40&v=4"
+      ],
+      "description_zh": "Cinematic launch films and motion design from code, directed by your coding agent."
+    },
+    {
+      "rank": 3,
       "name": "openai/plugins",
       "url": "https://github.com/openai/plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "stars_total": 12484,
+      "stars_total": 12567,
       "stars_period": 3746,
-      "forks": 1462,
+      "forks": 1472,
       "contributors": [
         "https://avatars.githubusercontent.com/u/239646192?s=40&v=4",
         "https://avatars.githubusercontent.com/u/264544061?s=40&v=4",
@@ -39,14 +56,14 @@
       "description_zh": "OpenAI Plugins"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "name": "shanraisshan/claude-code-best-practice",
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
-      "stars_total": 74518,
+      "stars_total": 74665,
       "stars_period": 4495,
-      "forks": 7218,
+      "forks": 7228,
       "contributors": [
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
         "https://avatars.githubusercontent.com/u/11731897?s=40&v=4",
@@ -57,14 +74,14 @@
       "description_zh": "from vibe coding to agentic engineering - practice makes claude perfect"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "name": "twobirdsfly/Hentai-Park",
       "url": "https://github.com/twobirdsfly/Hentai-Park",
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
-      "stars_total": 21818,
+      "stars_total": 23142,
       "stars_period": 10070,
-      "forks": 2175,
+      "forks": 2289,
       "contributors": [
         "https://avatars.githubusercontent.com/u/96719161?s=40&v=4",
         "https://avatars.githubusercontent.com/u/160712409?s=40&v=4",
@@ -75,14 +92,14 @@
       "description_zh": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "name": "Ray-lea/Argus",
       "url": "https://github.com/Ray-lea/Argus",
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
-      "stars_total": 29664,
+      "stars_total": 30521,
       "stars_period": 11319,
-      "forks": 992,
+      "forks": 1016,
       "contributors": [
         "https://avatars.githubusercontent.com/u/101520596?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -93,67 +110,14 @@
       "description_zh": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit."
     },
     {
-      "rank": 6,
-      "name": "Leonxlnx/cinetic",
-      "url": "https://github.com/Leonxlnx/cinetic",
-      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "language": "TypeScript",
-      "stars_total": 7282,
-      "stars_period": 4287,
-      "forks": 478,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/219127460?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/4458383?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/49838847?s=40&v=4"
-      ],
-      "description_zh": "Cinematic launch films and motion design from code, directed by your coding agent."
-    },
-    {
       "rank": 7,
-      "name": "mksglu/context-mode",
-      "url": "https://github.com/mksglu/context-mode",
-      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "language": "JavaScript",
-      "stars_total": 43344,
-      "stars_period": 4725,
-      "forks": 2855,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/6067714?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/15368?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/380338?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/2910651?s=40&v=4"
-      ],
-      "description_zh": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
-    },
-    {
-      "rank": 8,
-      "name": "abhinavxd/libredesk",
-      "url": "https://github.com/abhinavxd/libredesk",
-      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
-      "language": "Go",
-      "stars_total": 5629,
-      "stars_period": 1662,
-      "forks": 521,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/48166553?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/29110?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/95222913?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/671734?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/34947108?s=40&v=4"
-      ],
-      "description_zh": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot."
-    },
-    {
-      "rank": 9,
       "name": "google-gemini/gemini-skills",
       "url": "https://github.com/google-gemini/gemini-skills",
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
-      "stars_total": 7487,
+      "stars_total": 7553,
       "stars_period": 2090,
-      "forks": 742,
+      "forks": 748,
       "contributors": [
         "https://avatars.githubusercontent.com/u/32632186?s=40&v=4",
         "https://avatars.githubusercontent.com/u/109308?s=40&v=4",
@@ -164,14 +128,47 @@
       "description_zh": "Skills for the Gemini API, SDK and model/agent interactions"
     },
     {
+      "rank": 8,
+      "name": "deepseek-ai/3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "language": "C++",
+      "stars_total": 11411,
+      "stars_period": 419,
+      "forks": 1256,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/5056899?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/91060732?s=40&v=4"
+      ],
+      "description_zh": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads."
+    },
+    {
+      "rank": 9,
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars_total": 354377,
+      "stars_period": 7773,
+      "forks": 30037,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/28293365?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/15368?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/39256258?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/181307769?s=40&v=4"
+      ],
+      "description_zh": "Skills for Real Engineers. Straight from my .agents directory."
+    },
+    {
       "rank": 10,
       "name": "magnitudedev/magnitude",
       "url": "https://github.com/magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
-      "stars_total": 23477,
+      "stars_total": 23665,
       "stars_period": 4510,
-      "forks": 1977,
+      "forks": 1991,
       "contributors": [
         "https://avatars.githubusercontent.com/u/28166244?s=40&v=4",
         "https://avatars.githubusercontent.com/u/32600629?s=40&v=4",
@@ -187,9 +184,9 @@
       "url": "https://github.com/NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "language": "Python",
-      "stars_total": 274947,
+      "stars_total": 275089,
       "stars_period": 3706,
-      "forks": 62854,
+      "forks": 62897,
       "contributors": [
         "https://avatars.githubusercontent.com/u/127238744?s=40&v=4",
         "https://avatars.githubusercontent.com/u/82637225?s=40&v=4",
@@ -201,76 +198,40 @@
     },
     {
       "rank": 12,
-      "name": "langbot-app/LangBot",
-      "url": "https://github.com/langbot-app/LangBot",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "language": "Python",
-      "stars_total": 26394,
-      "stars_period": 1952,
-      "forks": 2470,
+      "name": "horizon-rust/horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "language": "Rust",
+      "stars_total": 15517,
+      "stars_period": 3324,
+      "forks": 2609,
       "contributors": [
-        "https://avatars.githubusercontent.com/u/45992437?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/60681390?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/280515704?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/185672915?s=40&v=4"
+        "https://avatars.githubusercontent.com/u/136255825?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/87152661?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/54669067?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/86072227?s=40&v=4"
       ],
-      "description_zh": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica"
+      "description_zh": "Minecraft 26.3 rewritten in Rust."
     },
     {
       "rank": 13,
-      "name": "shiyu-coder/Kronos",
-      "url": "https://github.com/shiyu-coder/Kronos",
-      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
-      "language": "Python",
-      "stars_total": 50419,
-      "stars_period": 1507,
-      "forks": 8272,
+      "name": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "stars_total": 12245,
+      "stars_period": 1326,
+      "forks": 955,
       "contributors": [
-        "https://avatars.githubusercontent.com/u/65760973?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/54936491?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/18326516?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/1777564?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/129808685?s=40&v=4"
+        "https://avatars.githubusercontent.com/u/61503739?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/63365510?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/811515?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/16167972?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/199161495?s=40&v=4"
       ],
-      "description_zh": "Kronos: A Foundation Model for the Language of Financial Markets"
-    },
-    {
-      "rank": 14,
-      "name": "mattpocock/skills",
-      "url": "https://github.com/mattpocock/skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "language": "Shell",
-      "stars_total": 353994,
-      "stars_period": 7773,
-      "forks": 30004,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/28293365?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/15368?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/39256258?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/181307769?s=40&v=4"
-      ],
-      "description_zh": "Skills for Real Engineers. Straight from my .agents directory."
-    },
-    {
-      "rank": 15,
-      "name": "stablyai/orca",
-      "url": "https://github.com/stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "language": "TypeScript",
-      "stars_total": 199750,
-      "stars_period": 19558,
-      "forks": 12938,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/4138956?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/79079362?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/6427696?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/73622457?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/293788423?s=40&v=4"
-      ],
-      "description_zh": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
+      "description_zh": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
     }
   ],
-  "generated_at": 1797829662
+  "generated_at": 1797864678
 }
