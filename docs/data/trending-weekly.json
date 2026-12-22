@@ -1,34 +1,16 @@
 {
   "period": "weekly",
-  "count": 13,
+  "count": 16,
   "items": [
     {
       "rank": 1,
-      "name": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "language": "Python",
-      "stars_total": 21999,
-      "stars_period": 8514,
-      "forks": 3706,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/31537001?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/89574102?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/654229?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/29110?s=40&v=4"
-      ],
-      "description_zh": "Autonomous Hacking Agent for Red Team"
-    },
-    {
-      "rank": 2,
       "name": "Leonxlnx/cinetic",
       "url": "https://github.com/Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
-      "stars_total": 9174,
+      "stars_total": 9761,
       "stars_period": 6203,
-      "forks": 589,
+      "forks": 610,
       "contributors": [
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
         "https://avatars.githubusercontent.com/u/219127460?s=40&v=4",
@@ -38,14 +20,14 @@
       "description_zh": "Cinematic launch films and motion design from code, directed by your coding agent."
     },
     {
-      "rank": 3,
+      "rank": 2,
       "name": "openai/plugins",
       "url": "https://github.com/openai/plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "stars_total": 12645,
+      "stars_total": 12708,
       "stars_period": 3891,
-      "forks": 1482,
+      "forks": 1486,
       "contributors": [
         "https://avatars.githubusercontent.com/u/239646192?s=40&v=4",
         "https://avatars.githubusercontent.com/u/264544061?s=40&v=4",
@@ -56,14 +38,14 @@
       "description_zh": "OpenAI Plugins"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "name": "shanraisshan/claude-code-best-practice",
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
-      "stars_total": 74884,
+      "stars_total": 74983,
       "stars_period": 4857,
-      "forks": 7247,
+      "forks": 7257,
       "contributors": [
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
         "https://avatars.githubusercontent.com/u/11731897?s=40&v=4",
@@ -74,32 +56,66 @@
       "description_zh": "from vibe coding to agentic engineering - practice makes claude perfect"
     },
     {
-      "rank": 5,
-      "name": "twobirdsfly/Hentai-Park",
-      "url": "https://github.com/twobirdsfly/Hentai-Park",
-      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "language": "TypeScript",
-      "stars_total": 23781,
-      "stars_period": 9060,
-      "forks": 2333,
+      "rank": 4,
+      "name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars_total": 22233,
+      "stars_period": 8514,
+      "forks": 3752,
       "contributors": [
-        "https://avatars.githubusercontent.com/u/96719161?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/160712409?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/71435948?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/266496692?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/3462704?s=40&v=4"
+        "https://avatars.githubusercontent.com/u/31537001?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/89574102?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/654229?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/29110?s=40&v=4"
       ],
-      "description_zh": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls"
+      "description_zh": "Autonomous Hacking Agent for Red Team"
+    },
+    {
+      "rank": 5,
+      "name": "deepseek-ai/3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "language": "C++",
+      "stars_total": 11885,
+      "stars_period": 830,
+      "forks": 1277,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/5056899?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/25190284?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/91060732?s=40&v=4"
+      ],
+      "description_zh": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads."
     },
     {
       "rank": 6,
+      "name": "danieldaeschle/rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "language": "Rust",
+      "stars_total": 3691,
+      "stars_period": 2750,
+      "forks": 401,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/30751516?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/5613114?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/264106285?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/5001801?s=40&v=4"
+      ],
+      "description_zh": "A fast, native Microsoft Teams chat client."
+    },
+    {
+      "rank": 7,
       "name": "Ray-lea/Argus",
       "url": "https://github.com/Ray-lea/Argus",
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
-      "stars_total": 31371,
+      "stars_total": 32124,
       "stars_period": 11237,
-      "forks": 1043,
+      "forks": 1067,
       "contributors": [
         "https://avatars.githubusercontent.com/u/101520596?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -110,14 +126,14 @@
       "description_zh": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit."
     },
     {
-      "rank": 7,
+      "rank": 8,
       "name": "google-gemini/gemini-skills",
       "url": "https://github.com/google-gemini/gemini-skills",
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
-      "stars_total": 7635,
+      "stars_total": 7687,
       "stars_period": 2247,
-      "forks": 755,
+      "forks": 765,
       "contributors": [
         "https://avatars.githubusercontent.com/u/32632186?s=40&v=4",
         "https://avatars.githubusercontent.com/u/109308?s=40&v=4",
@@ -128,30 +144,50 @@
       "description_zh": "Skills for the Gemini API, SDK and model/agent interactions"
     },
     {
-      "rank": 8,
-      "name": "deepseek-ai/3FS",
-      "url": "https://github.com/deepseek-ai/3FS",
-      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "language": "C++",
-      "stars_total": 11703,
-      "stars_period": 830,
-      "forks": 1269,
+      "rank": 9,
+      "name": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "language": "TypeScript",
+      "stars_total": 24135,
+      "stars_period": 9060,
+      "forks": 2362,
       "contributors": [
-        "https://avatars.githubusercontent.com/u/5056899?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/25190284?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/91060732?s=40&v=4"
+        "https://avatars.githubusercontent.com/u/96719161?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/160712409?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/71435948?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/266496692?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/3462704?s=40&v=4"
       ],
-      "description_zh": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads."
+      "description_zh": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls"
     },
     {
-      "rank": 9,
+      "rank": 10,
+      "name": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "stars_total": 12899,
+      "stars_period": 2079,
+      "forks": 988,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/61503739?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/63365510?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/811515?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/16167972?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/199161495?s=40&v=4"
+      ],
+      "description_zh": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
+    },
+    {
+      "rank": 11,
       "name": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "stars_total": 354773,
+      "stars_total": 355057,
       "stars_period": 7815,
-      "forks": 30038,
+      "forks": 30060,
       "contributors": [
         "https://avatars.githubusercontent.com/u/28293365?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -162,50 +198,50 @@
       "description_zh": "Skills for Real Engineers. Straight from my .agents directory."
     },
     {
-      "rank": 10,
-      "name": "magnitudedev/magnitude",
-      "url": "https://github.com/magnitudedev/magnitude",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "language": "Rust",
-      "stars_total": 23939,
-      "stars_period": 4335,
-      "forks": 2003,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/28166244?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/32600629?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/15368?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/173187461?s=40&v=4"
-      ],
-      "description_zh": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU."
-    },
-    {
-      "rank": 11,
-      "name": "NousResearch/hermes-agent",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "description": "The agent that grows with you",
-      "language": "Python",
-      "stars_total": 275254,
-      "stars_period": 3412,
-      "forks": 62963,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/127238744?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/82637225?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/770929?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/446070?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/196404565?s=40&v=4"
-      ],
-      "description_zh": "The agent that grows with you"
-    },
-    {
       "rank": 12,
+      "name": "commaai/openpilot",
+      "url": "https://github.com/commaai/openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "language": "Python",
+      "stars_total": 66501,
+      "stars_period": 2104,
+      "forks": 11685,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/8762862?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/25857203?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/27770?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/1314752?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/6804392?s=40&v=4"
+      ],
+      "description_zh": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars."
+    },
+    {
+      "rank": 13,
+      "name": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "language": "Python",
+      "stars_total": 53957,
+      "stars_period": 1921,
+      "forks": 7747,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/184072420?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/15368?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/188885273?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/84014263?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+      ],
+      "description_zh": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins."
+    },
+    {
+      "rank": 14,
       "name": "horizon-rust/horizon",
       "url": "https://github.com/horizon-rust/horizon",
       "description": "Minecraft 26.3 rewritten in Rust.",
       "language": "Rust",
-      "stars_total": 15612,
+      "stars_total": 15662,
       "stars_period": 3261,
-      "forks": 2623,
+      "forks": 2626,
       "contributors": [
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
         "https://avatars.githubusercontent.com/u/136255825?s=40&v=4",
@@ -216,23 +252,37 @@
       "description_zh": "Minecraft 26.3 rewritten in Rust."
     },
     {
-      "rank": 13,
-      "name": "fastrepl/anarlog",
-      "url": "https://github.com/fastrepl/anarlog",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "language": "Rust",
-      "stars_total": 12664,
-      "stars_period": 2079,
-      "forks": 977,
+      "rank": 15,
+      "name": "0x4m4/hexstrike-ai",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "language": "Python",
+      "stars_total": 16318,
+      "stars_period": 1794,
+      "forks": 3348,
       "contributors": [
-        "https://avatars.githubusercontent.com/u/61503739?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/63365510?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/811515?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/16167972?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/199161495?s=40&v=4"
+        "https://avatars.githubusercontent.com/u/127080303?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/24130283?s=40&v=4"
       ],
-      "description_zh": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
+      "description_zh": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities."
+    },
+    {
+      "rank": 16,
+      "name": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "language": "Python",
+      "stars_total": 42063,
+      "stars_period": 1452,
+      "forks": 6727,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/127300695?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/2840631?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/40085740?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+      ],
+      "description_zh": "\"Vibe-Trading: Your Personal Trading Agent\""
     }
   ],
-  "generated_at": 1797911170
+  "generated_at": 1797938209
 }
