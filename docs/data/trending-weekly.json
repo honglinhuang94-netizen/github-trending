@@ -1,6 +1,6 @@
 {
   "period": "weekly",
-  "count": 14,
+  "count": 15,
   "items": [
     {
       "rank": 1,
@@ -8,9 +8,9 @@
       "url": "https://github.com/Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
-      "stars_total": 11973,
+      "stars_total": 12201,
       "stars_period": 9219,
-      "forks": 741,
+      "forks": 763,
       "contributors": [
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
         "https://avatars.githubusercontent.com/u/219127460?s=40&v=4",
@@ -21,49 +21,13 @@
     },
     {
       "rank": 2,
-      "name": "openai/plugins",
-      "url": "https://github.com/openai/plugins",
-      "description": "OpenAI Plugins",
-      "language": "JavaScript",
-      "stars_total": 13007,
-      "stars_period": 3459,
-      "forks": 1510,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/239646192?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/264544061?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/24821844?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/250380837?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/235382312?s=40&v=4"
-      ],
-      "description_zh": "OpenAI Plugins"
-    },
-    {
-      "rank": 3,
-      "name": "shanraisshan/claude-code-best-practice",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "language": "HTML",
-      "stars_total": 75560,
-      "stars_period": 4733,
-      "forks": 7310,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/11731897?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/1236702?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/1303131?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/192189596?s=40&v=4"
-      ],
-      "description_zh": "from vibe coding to agentic engineering - practice makes claude perfect"
-    },
-    {
-      "rank": 4,
       "name": "deepseek-ai/3FS",
       "url": "https://github.com/deepseek-ai/3FS",
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
-      "stars_total": 12629,
+      "stars_total": 12673,
       "stars_period": 1847,
-      "forks": 1324,
+      "forks": 1329,
       "contributors": [
         "https://avatars.githubusercontent.com/u/5056899?s=40&v=4",
         "https://avatars.githubusercontent.com/u/7477599?s=40&v=4",
@@ -74,14 +38,14 @@
       "description_zh": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads."
     },
     {
-      "rank": 5,
+      "rank": 3,
       "name": "fastrepl/anarlog",
       "url": "https://github.com/fastrepl/anarlog",
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
-      "stars_total": 13886,
+      "stars_total": 14030,
       "stars_period": 3416,
-      "forks": 1039,
+      "forks": 1046,
       "contributors": [
         "https://avatars.githubusercontent.com/u/61503739?s=40&v=4",
         "https://avatars.githubusercontent.com/u/63365510?s=40&v=4",
@@ -92,14 +56,50 @@
       "description_zh": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
     },
     {
+      "rank": 4,
+      "name": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars_total": 75632,
+      "stars_period": 4733,
+      "forks": 7319,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/11731897?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/1236702?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/1303131?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/192189596?s=40&v=4"
+      ],
+      "description_zh": "from vibe coding to agentic engineering - practice makes claude perfect"
+    },
+    {
+      "rank": 5,
+      "name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars_total": 9648,
+      "stars_period": 2748,
+      "forks": 907,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/92564081?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/38157959?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/101206178?s=40&v=4"
+      ],
+      "description_zh": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
+    },
+    {
       "rank": 6,
       "name": "google-gemini/gemini-skills",
       "url": "https://github.com/google-gemini/gemini-skills",
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
-      "stars_total": 7971,
+      "stars_total": 8017,
       "stars_period": 2498,
-      "forks": 788,
+      "forks": 793,
       "contributors": [
         "https://avatars.githubusercontent.com/u/32632186?s=40&v=4",
         "https://avatars.githubusercontent.com/u/109308?s=40&v=4",
@@ -111,21 +111,21 @@
     },
     {
       "rank": 7,
-      "name": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "language": "Python",
-      "stars_total": 23352,
-      "stars_period": 5794,
-      "forks": 3966,
+      "name": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars_total": 13047,
+      "stars_period": 3459,
+      "forks": 1517,
       "contributors": [
-        "https://avatars.githubusercontent.com/u/31537001?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/89574102?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/654229?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/29110?s=40&v=4"
+        "https://avatars.githubusercontent.com/u/239646192?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/264544061?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/24821844?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/250380837?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/235382312?s=40&v=4"
       ],
-      "description_zh": "Autonomous Hacking Agent for Red Team"
+      "description_zh": "OpenAI Plugins"
     },
     {
       "rank": 8,
@@ -133,9 +133,9 @@
       "url": "https://github.com/Ray-lea/Argus",
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
-      "stars_total": 35405,
+      "stars_total": 35922,
       "stars_period": 11651,
-      "forks": 1154,
+      "forks": 1170,
       "contributors": [
         "https://avatars.githubusercontent.com/u/101520596?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -147,31 +147,81 @@
     },
     {
       "rank": 9,
-      "name": "kalil0321/reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "name": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
-      "stars_total": 9165,
-      "stars_period": 2748,
-      "forks": 882,
+      "stars_total": 43351,
+      "stars_period": 2785,
+      "forks": 6823,
       "contributors": [
-        "https://avatars.githubusercontent.com/u/92564081?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/38157959?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/101206178?s=40&v=4"
+        "https://avatars.githubusercontent.com/u/127300695?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/2840631?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/40085740?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
       ],
-      "description_zh": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
+      "description_zh": "\"Vibe-Trading: Your Personal Trading Agent\""
     },
     {
       "rank": 10,
+      "name": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "language": "Python",
+      "stars_total": 54869,
+      "stars_period": 2983,
+      "forks": 7842,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/184072420?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/15368?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/188885273?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/84014263?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+      ],
+      "description_zh": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins."
+    },
+    {
+      "rank": 11,
+      "name": "0x4m4/hexstrike-ai",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "language": "Python",
+      "stars_total": 16681,
+      "stars_period": 2008,
+      "forks": 3387,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/127080303?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/24130283?s=40&v=4"
+      ],
+      "description_zh": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities."
+    },
+    {
+      "rank": 12,
+      "name": "anomalyco/rune",
+      "url": "https://github.com/anomalyco/rune",
+      "description": "Rune: Native UI framework",
+      "language": "Rust",
+      "stars_total": 14407,
+      "stars_period": 3396,
+      "forks": 654,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/10430890?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/7587245?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/5497873?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/826656?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/335157?s=40&v=4"
+      ],
+      "description_zh": "Rune: Native UI framework"
+    },
+    {
+      "rank": 13,
       "name": "commaai/openpilot",
       "url": "https://github.com/commaai/openpilot",
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "language": "Python",
-      "stars_total": 66700,
+      "stars_total": 66729,
       "stars_period": 1937,
-      "forks": 11703,
+      "forks": 11704,
       "contributors": [
         "https://avatars.githubusercontent.com/u/8762862?s=40&v=4",
         "https://avatars.githubusercontent.com/u/25857203?s=40&v=4",
@@ -182,73 +232,41 @@
       "description_zh": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars."
     },
     {
-      "rank": 11,
-      "name": "HKUDS/Vibe-Trading",
-      "url": "https://github.com/HKUDS/Vibe-Trading",
-      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "language": "Python",
-      "stars_total": 43270,
-      "stars_period": 2785,
-      "forks": 6811,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/127300695?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/2840631?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/40085740?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
-      ],
-      "description_zh": "\"Vibe-Trading: Your Personal Trading Agent\""
-    },
-    {
-      "rank": 12,
-      "name": "sickn33/agentic-awesome-skills",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "description": "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "language": "Python",
-      "stars_total": 54810,
-      "stars_period": 2983,
-      "forks": 7831,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/184072420?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/15368?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/188885273?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/84014263?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
-      ],
-      "description_zh": "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins."
-    },
-    {
-      "rank": 13,
-      "name": "0x4m4/hexstrike-ai",
-      "url": "https://github.com/0x4m4/hexstrike-ai",
-      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
-      "language": "Python",
-      "stars_total": 16622,
-      "stars_period": 2008,
-      "forks": 3380,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/127080303?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/24130283?s=40&v=4"
-      ],
-      "description_zh": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities."
-    },
-    {
       "rank": 14,
-      "name": "mattpocock/skills",
-      "url": "https://github.com/mattpocock/skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "language": "Shell",
-      "stars_total": 356549,
-      "stars_period": 7195,
-      "forks": 30195,
+      "name": "immich-app/immich",
+      "url": "https://github.com/immich-app/immich",
+      "description": "High performance self-hosted photo and video management solution.",
+      "language": "TypeScript",
+      "stars_total": 123849,
+      "stars_period": 2189,
+      "forks": 8067,
       "contributors": [
-        "https://avatars.githubusercontent.com/u/28293365?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/15368?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/86834?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/39256258?s=40&v=4"
+        "https://avatars.githubusercontent.com/u/27055614?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/4334196?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/2740?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/36593685?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/101130780?s=40&v=4"
       ],
-      "description_zh": "Skills for Real Engineers. Straight from my .agents directory."
+      "description_zh": "High performance self-hosted photo and video management solution."
+    },
+    {
+      "rank": 15,
+      "name": "NVIDIA/garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "description": "the LLM vulnerability scanner",
+      "language": "Python",
+      "stars_total": 12981,
+      "stars_period": 2364,
+      "forks": 1919,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/121934?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/7873740?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/15368?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/38949950?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/43585941?s=40&v=4"
+      ],
+      "description_zh": "the LLM vulnerability scanner"
     }
   ],
-  "generated_at": 1798106548
+  "generated_at": 1798133843
 }
