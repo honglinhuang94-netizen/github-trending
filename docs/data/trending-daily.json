@@ -1,24 +1,23 @@
 {
   "period": "daily",
-  "count": 19,
+  "count": 14,
   "items": [
     {
       "rank": 1,
-      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "language": "Python",
-      "stars_total": 170947,
-      "stars_period": 1251,
-      "forks": 17790,
+      "name": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "language": "Dart",
+      "stars_total": 77255,
+      "stars_period": 2386,
+      "forks": 3206,
       "contributors": [
+        "https://avatars.githubusercontent.com/u/268149062?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/3197896?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/6857382?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/127024890?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/45848842?s=40&v=4"
+        "https://avatars.githubusercontent.com/u/58619976?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/94176676?s=40&v=4"
       ],
-      "description_zh": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
+      "description_zh": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。"
     },
     {
       "rank": 2,
@@ -26,9 +25,9 @@
       "url": "https://github.com/google-gemini/demolab",
       "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "language": "JavaScript",
-      "stars_total": 9744,
-      "stars_period": 560,
-      "forks": 610,
+      "stars_total": 10000,
+      "stars_period": 882,
+      "forks": 628,
       "contributors": [
         "https://avatars.githubusercontent.com/u/352363009?s=40&v=4",
         "https://avatars.githubusercontent.com/u/32632186?s=40&v=4",
@@ -38,139 +37,13 @@
     },
     {
       "rank": 3,
-      "name": "google/skills",
-      "url": "https://github.com/google/skills",
-      "description": "Agent Skills for Google products and technologies",
-      "language": "Python",
-      "stars_total": 27623,
-      "stars_period": 267,
-      "forks": 2279,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/277152880?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/13262395?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/1068280?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/52255361?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/2510012?s=40&v=4"
-      ],
-      "description_zh": "Agent Skills for Google products and technologies"
-    },
-    {
-      "rank": 4,
-      "name": "NVIDIA/NOCA",
-      "url": "https://github.com/NVIDIA/NOCA",
-      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-      "language": "Python",
-      "stars_total": 12701,
-      "stars_period": 1669,
-      "forks": 1084,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/145064993?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/75244191?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/185442770?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/266802867?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/173739430?s=40&v=4"
-      ],
-      "description_zh": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines."
-    },
-    {
-      "rank": 5,
-      "name": "earendil-works/pi",
-      "url": "https://github.com/earendil-works/pi",
-      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-      "language": "TypeScript",
-      "stars_total": 129594,
-      "stars_period": 422,
-      "forks": 16836,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/514052?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/7396?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/69443?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/351026?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/140309543?s=40&v=4"
-      ],
-      "description_zh": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI"
-    },
-    {
-      "rank": 6,
-      "name": "stablyai/orca",
-      "url": "https://github.com/stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "language": "TypeScript",
-      "stars_total": 212395,
-      "stars_period": 3035,
-      "forks": 13792,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/4138956?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/79079362?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/6427696?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/73622457?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/293788423?s=40&v=4"
-      ],
-      "description_zh": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
-    },
-    {
-      "rank": 7,
-      "name": "kalil0321/reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "language": "Python",
-      "stars_total": 10685,
-      "stars_period": 986,
-      "forks": 994,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/92564081?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/38157959?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/101206178?s=40&v=4"
-      ],
-      "description_zh": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
-    },
-    {
-      "rank": 8,
-      "name": "f/prompts.chat",
-      "url": "https://github.com/f/prompts.chat",
-      "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-      "language": "MDX",
-      "stars_total": 181441,
-      "stars_period": 127,
-      "forks": 22947,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/196477?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/99514353?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/2871319?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/37421564?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/408479?s=40&v=4"
-      ],
-      "description_zh": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy."
-    },
-    {
-      "rank": 9,
-      "name": "hacksider/Deep-Live-Cam",
-      "url": "https://github.com/hacksider/Deep-Live-Cam",
-      "description": "real time face swap and one-click video deepfake with only a single image",
-      "language": "Python",
-      "stars_total": 102264,
-      "stars_period": 450,
-      "forks": 14869,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/1267200?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/136873090?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/8604601?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/4339561?s=40&v=4"
-      ],
-      "description_zh": "real time face swap and one-click video deepfake with only a single image"
-    },
-    {
-      "rank": 10,
       "name": "alibaba/open-code-review",
       "url": "https://github.com/alibaba/open-code-review",
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
-      "stars_total": 61050,
-      "stars_period": 444,
-      "forks": 4720,
+      "stars_total": 61174,
+      "stars_period": 455,
+      "forks": 4734,
       "contributors": [
         "https://avatars.githubusercontent.com/u/254839944?s=40&v=4",
         "https://avatars.githubusercontent.com/u/149216116?s=40&v=4",
@@ -181,122 +54,104 @@
       "description_zh": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible."
     },
     {
-      "rank": 11,
-      "name": "BerriAI/litellm",
-      "url": "https://github.com/BerriAI/litellm",
-      "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+      "rank": 4,
+      "name": "mlflow/mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "language": "Python",
-      "stars_total": 65908,
-      "stars_period": 75,
-      "forks": 14397,
+      "stars_total": 30219,
+      "stars_period": 95,
+      "forks": 6839,
       "contributors": [
-        "https://avatars.githubusercontent.com/u/29436595?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/277851410?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/811515?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/264297931?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/231518212?s=40&v=4"
-      ],
-      "description_zh": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]"
-    },
-    {
-      "rank": 12,
-      "name": "fastrepl/anarlog",
-      "url": "https://github.com/fastrepl/anarlog",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "language": "Rust",
-      "stars_total": 14378,
-      "stars_period": 373,
-      "forks": 1057,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/61503739?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/63365510?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/811515?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/16167972?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/199161495?s=40&v=4"
-      ],
-      "description_zh": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
-    },
-    {
-      "rank": 13,
-      "name": "anthropics/skills",
-      "url": "https://github.com/anthropics/skills",
-      "description": "Public repository for Agent Skills",
-      "language": "Python",
-      "stars_total": 212107,
-      "stars_period": 414,
-      "forks": 24725,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/122662504?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/84525?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/17039389?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/286490957?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/27286675?s=40&v=4"
+        "https://avatars.githubusercontent.com/in/1143301?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/31463517?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/1088522?s=40&v=4"
       ],
-      "description_zh": "Public repository for Agent Skills"
+      "description_zh": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data."
     },
     {
-      "rank": 14,
-      "name": "DenisSergeevitch/ex-ussr-kinship-research",
-      "url": "https://github.com/DenisSergeevitch/ex-ussr-kinship-research",
-      "description": "Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language.",
+      "rank": 5,
+      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
-      "stars_total": 3453,
-      "stars_period": 73,
-      "forks": 363,
+      "stars_total": 171415,
+      "stars_period": 1963,
+      "forks": 17842,
       "contributors": [
-        "https://avatars.githubusercontent.com/u/2140110?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/20667257?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/3796512?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/712534?s=40&v=4"
+        "https://avatars.githubusercontent.com/u/3197896?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/6857382?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/127024890?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/45848842?s=40&v=4"
       ],
-      "description_zh": "Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language."
+      "description_zh": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
     },
     {
-      "rank": 15,
-      "name": "pingdotgg/t3code",
-      "url": "https://github.com/pingdotgg/t3code",
-      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "rank": 6,
+      "name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars_total": 11154,
+      "stars_period": 1522,
+      "forks": 1039,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/92564081?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/38157959?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/101206178?s=40&v=4"
+      ],
+      "description_zh": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
+    },
+    {
+      "rank": 7,
+      "name": "Gamer92000/echo-dot-assist",
+      "url": "https://github.com/Gamer92000/echo-dot-assist",
+      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+      "language": "C",
+      "stars_total": 3631,
+      "stars_period": 293,
+      "forks": 333,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/42619277?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/86508179?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/122494589?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/625787?s=40&v=4"
+      ],
+      "description_zh": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud."
+    },
+    {
+      "rank": 8,
+      "name": "ccch1mneyyy/dsh-TUI",
+      "url": "https://github.com/ccch1mneyyy/dsh-TUI",
+      "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
       "language": "TypeScript",
-      "stars_total": 111496,
-      "stars_period": 1051,
-      "forks": 18425,
+      "stars_total": 9594,
+      "stars_period": 55,
+      "forks": 465,
       "contributors": [
-        "https://avatars.githubusercontent.com/u/51714798?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/254055478?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/6751787?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/263261067?s=40&v=4"
+        "https://avatars.githubusercontent.com/u/268149062?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/78466962?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/183904010?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/101612750?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
       ],
-      "description_zh": "The best way to control Claude Code, Codex and more from any computer or phone"
+      "description_zh": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装"
     },
     {
-      "rank": 16,
-      "name": "anthropics/sandbox-runtime",
-      "url": "https://github.com/anthropics/sandbox-runtime",
-      "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
-      "language": "TypeScript",
-      "stars_total": 8551,
-      "stars_period": 435,
-      "forks": 764,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/278458262?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/19651160?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/272939801?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/227474143?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/159198875?s=40&v=4"
-      ],
-      "description_zh": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container."
-    },
-    {
-      "rank": 17,
+      "rank": 9,
       "name": "pydantic/monty",
       "url": "https://github.com/pydantic/monty",
       "description": "A secure Python sandbox, written in Rust, for code written by AI.",
       "language": "Rust",
-      "stars_total": 9998,
-      "stars_period": 118,
-      "forks": 589,
+      "stars_total": 10123,
+      "stars_period": 281,
+      "forks": 598,
       "contributors": [
         "https://avatars.githubusercontent.com/u/4039449?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -307,37 +162,92 @@
       "description_zh": "A secure Python sandbox, written in Rust, for code written by AI."
     },
     {
-      "rank": 18,
-      "name": "Thysrael/Horizon",
-      "url": "https://github.com/Thysrael/Horizon",
-      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
-      "language": "Python",
-      "stars_total": 17393,
-      "stars_period": 361,
-      "forks": 2501,
+      "rank": 10,
+      "name": "armanlife/arman-vpn-client",
+      "url": "https://github.com/armanlife/arman-vpn-client",
+      "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+      "language": "Go",
+      "stars_total": 2340,
+      "stars_period": 396,
+      "forks": 151,
       "contributors": [
-        "https://avatars.githubusercontent.com/u/72613958?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/47457359?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/23101420?s=40&v=4"
+        "https://avatars.githubusercontent.com/u/33343170?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81646149?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/47793698?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/213623030?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/230074674?s=40&v=4"
       ],
-      "description_zh": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达"
+      "description_zh": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account."
     },
     {
-      "rank": 19,
-      "name": "x119/OpenIHU",
-      "url": "https://github.com/x119/OpenIHU",
-      "description": "Take control of your Volvo.",
-      "language": "Python",
-      "stars_total": 287,
-      "stars_period": 37,
-      "forks": 54,
+      "rank": 11,
+      "name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars_total": 25745,
+      "stars_period": 301,
+      "forks": 1694,
       "contributors": [
-        "https://avatars.githubusercontent.com/u/102171370?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/55152006?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/173032156?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/173031316?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/27266434?s=40&v=4"
+      ],
+      "description_zh": "The Open Standard for Generative UI"
+    },
+    {
+      "rank": 12,
+      "name": "BerriAI/litellm",
+      "url": "https://github.com/BerriAI/litellm",
+      "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+      "language": "Python",
+      "stars_total": 65992,
+      "stars_period": 267,
+      "forks": 14414,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/29436595?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/277851410?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/811515?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/264297931?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/231518212?s=40&v=4"
+      ],
+      "description_zh": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]"
+    },
+    {
+      "rank": 13,
+      "name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "stars_total": 7304,
+      "stars_period": 127,
+      "forks": 727,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/148287731?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
       ],
-      "description_zh": "Take control of your Volvo."
+      "description_zh": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
+    },
+    {
+      "rank": 14,
+      "name": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "language": "TypeScript",
+      "stars_total": 111915,
+      "stars_period": 1283,
+      "forks": 18457,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/51714798?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/254055478?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/6751787?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/263261067?s=40&v=4"
+      ],
+      "description_zh": "The best way to control Claude Code, Codex and more from any computer or phone"
     }
   ],
-  "generated_at": 1798193635
+  "generated_at": 1798220115
 }
