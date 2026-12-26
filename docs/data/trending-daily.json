@@ -4,83 +4,45 @@
   "items": [
     {
       "rank": 1,
-      "name": "ccch1mneyyy/dsh-Go",
-      "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-      "language": "Dart",
-      "stars_total": 78762,
-      "stars_period": 2375,
-      "forks": 3279,
+      "name": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "stars_total": 19135,
+      "stars_period": 1295,
+      "forks": 2676,
       "contributors": [
-        "https://avatars.githubusercontent.com/u/268149062?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/72613958?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/47457359?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/58619976?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/94176676?s=40&v=4"
+        "https://avatars.githubusercontent.com/u/23101420?s=40&v=4"
       ],
-      "description_zh": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。"
+      "description_zh": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达"
     },
     {
       "rank": 2,
-      "name": "google-gemini/demolab",
-      "url": "https://github.com/google-gemini/demolab",
-      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-      "language": "JavaScript",
-      "stars_total": 10437,
-      "stars_period": 870,
-      "forks": 646,
+      "name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "stars_total": 7833,
+      "stars_period": 519,
+      "forks": 754,
       "contributors": [
-        "https://avatars.githubusercontent.com/u/32632186?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/352363009?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/19182598?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/191003133?s=40&v=4"
+        "https://avatars.githubusercontent.com/u/148287731?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
       ],
-      "description_zh": "Skills, prompts, and scripts used to build and reproduce Gemini model demos"
+      "description_zh": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
     },
     {
       "rank": 3,
-      "name": "alibaba/open-code-review",
-      "url": "https://github.com/alibaba/open-code-review",
-      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "language": "Go",
-      "stars_total": 61439,
-      "stars_period": 469,
-      "forks": 4753,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/254839944?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/149216116?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/16241795?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/267806965?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/61303077?s=40&v=4"
-      ],
-      "description_zh": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible."
-    },
-    {
-      "rank": 4,
-      "name": "mlflow/mlflow",
-      "url": "https://github.com/mlflow/mlflow",
-      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
-      "language": "Python",
-      "stars_total": 30438,
-      "stars_period": 69,
-      "forks": 6854,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/17039389?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/1143301?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/31463517?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/1088522?s=40&v=4"
-      ],
-      "description_zh": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data."
-    },
-    {
-      "rank": 5,
       "name": "nextlevelbuilder/ui-ux-pro-max-skill",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
-      "stars_total": 172196,
-      "stars_period": 1962,
-      "forks": 17909,
+      "stars_total": 172598,
+      "stars_period": 1280,
+      "forks": 17924,
       "contributors": [
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
         "https://avatars.githubusercontent.com/u/3197896?s=40&v=4",
@@ -91,14 +53,32 @@
       "description_zh": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
     },
     {
-      "rank": 6,
+      "rank": 4,
+      "name": "google/or-tools",
+      "url": "https://github.com/google/or-tools",
+      "description": "Google's Operations Research tools:",
+      "language": "C++",
+      "stars_total": 15100,
+      "stars_period": 247,
+      "forks": 2662,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/4030234?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/11073005?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/149665?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/1061569?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/11072082?s=40&v=4"
+      ],
+      "description_zh": "Google's Operations Research tools:"
+    },
+    {
+      "rank": 5,
       "name": "kalil0321/reverse-api-engineer",
       "url": "https://github.com/kalil0321/reverse-api-engineer",
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
-      "stars_total": 12017,
-      "stars_period": 1504,
-      "forks": 1110,
+      "stars_total": 12422,
+      "stars_period": 1377,
+      "forks": 1142,
       "contributors": [
         "https://avatars.githubusercontent.com/u/92564081?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -109,86 +89,32 @@
       "description_zh": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
     },
     {
-      "rank": 7,
-      "name": "Gamer92000/echo-dot-assist",
-      "url": "https://github.com/Gamer92000/echo-dot-assist",
-      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
-      "language": "C",
-      "stars_total": 3883,
-      "stars_period": 281,
-      "forks": 350,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/42619277?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/86508179?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/122494589?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/625787?s=40&v=4"
-      ],
-      "description_zh": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud."
-    },
-    {
-      "rank": 8,
-      "name": "ccch1mneyyy/dsh-TUI",
-      "url": "https://github.com/ccch1mneyyy/dsh-TUI",
-      "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+      "rank": 6,
+      "name": "anthropics/claude-code-action",
+      "url": "https://github.com/anthropics/claude-code-action",
+      "description": "",
       "language": "TypeScript",
-      "stars_total": 9769,
-      "stars_period": 83,
-      "forks": 480,
+      "stars_total": 10911,
+      "stars_period": 251,
+      "forks": 2413,
       "contributors": [
-        "https://avatars.githubusercontent.com/u/268149062?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/78466962?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/183904010?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/101612750?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
-      ],
-      "description_zh": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装"
-    },
-    {
-      "rank": 9,
-      "name": "pydantic/monty",
-      "url": "https://github.com/pydantic/monty",
-      "description": "A secure Python sandbox, written in Rust, for code written by AI.",
-      "language": "Rust",
-      "stars_total": 10346,
-      "stars_period": 294,
-      "forks": 616,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/4039449?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/65916846?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/1939362?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/33395399?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/133732?s=40&v=4"
+        "https://avatars.githubusercontent.com/u/178951676?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/8000722?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/11431944?s=40&v=4"
       ],
-      "description_zh": "A secure Python sandbox, written in Rust, for code written by AI."
+      "description_zh": ""
     },
     {
-      "rank": 10,
-      "name": "armanlife/arman-vpn-client",
-      "url": "https://github.com/armanlife/arman-vpn-client",
-      "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
-      "language": "Go",
-      "stars_total": 2671,
-      "stars_period": 340,
-      "forks": 166,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/33343170?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81646149?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/47793698?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/213623030?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/230074674?s=40&v=4"
-      ],
-      "description_zh": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account."
-    },
-    {
-      "rank": 11,
+      "rank": 7,
       "name": "thesysdev/openui",
       "url": "https://github.com/thesysdev/openui",
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
-      "stars_total": 26323,
-      "stars_period": 354,
-      "forks": 1731,
+      "stars_total": 26536,
+      "stars_period": 910,
+      "forks": 1742,
       "contributors": [
         "https://avatars.githubusercontent.com/u/55152006?s=40&v=4",
         "https://avatars.githubusercontent.com/u/173032156?s=40&v=4",
@@ -199,56 +125,129 @@
       "description_zh": "The Open Standard for Generative UI"
     },
     {
-      "rank": 12,
-      "name": "BerriAI/litellm",
-      "url": "https://github.com/BerriAI/litellm",
-      "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
-      "language": "Python",
-      "stars_total": 66140,
-      "stars_period": 271,
-      "forks": 14433,
+      "rank": 8,
+      "name": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "language": "Go",
+      "stars_total": 61682,
+      "stars_period": 437,
+      "forks": 4774,
       "contributors": [
-        "https://avatars.githubusercontent.com/u/29436595?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/277851410?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/811515?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/264297931?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/231518212?s=40&v=4"
+        "https://avatars.githubusercontent.com/u/254839944?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/149216116?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/16241795?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/267806965?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/61303077?s=40&v=4"
       ],
-      "description_zh": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]"
+      "description_zh": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible."
+    },
+    {
+      "rank": 9,
+      "name": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "language": "JavaScript",
+      "stars_total": 10621,
+      "stars_period": 736,
+      "forks": 657,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/32632186?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/352363009?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/19182598?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/191003133?s=40&v=4"
+      ],
+      "description_zh": "Skills, prompts, and scripts used to build and reproduce Gemini model demos"
+    },
+    {
+      "rank": 10,
+      "name": "future-agi/future-agi",
+      "url": "https://github.com/future-agi/future-agi",
+      "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+      "language": "Python",
+      "stars_total": 6273,
+      "stars_period": 698,
+      "forks": 794,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/8347993?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/237830762?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/114015823?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/72885226?s=40&v=4"
+      ],
+      "description_zh": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0."
+    },
+    {
+      "rank": 11,
+      "name": "sergebulaev/linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "language": "Python",
+      "stars_total": 7040,
+      "stars_period": 214,
+      "forks": 1109,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/241980?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/29110?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/183766227?s=40&v=4"
+      ],
+      "description_zh": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT."
+    },
+    {
+      "rank": 12,
+      "name": "meta/astryx",
+      "url": "https://github.com/meta/astryx",
+      "description": "An open source design system that's fully customizable and agent ready",
+      "language": "TypeScript",
+      "stars_total": 37705,
+      "stars_period": 230,
+      "forks": 2864,
+      "contributors": [
+        "https://avatars.githubusercontent.com/in/15368?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/2781099?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/17398284?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/254546175?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/197597?s=40&v=4"
+      ],
+      "description_zh": "An open source design system that's fully customizable and agent ready"
     },
     {
       "rank": 13,
-      "name": "0x0funky/agent-sprite-forge",
-      "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "language": "Python",
-      "stars_total": 7622,
-      "stars_period": 142,
-      "forks": 745,
+      "name": "RxinnotRstar/Rxinns-video-museum",
+      "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+      "description": "收录某些奇怪的视频。",
+      "language": "JavaScript",
+      "stars_total": 6208,
+      "stars_period": 1526,
+      "forks": 386,
       "contributors": [
-        "https://avatars.githubusercontent.com/u/148287731?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+        "https://avatars.githubusercontent.com/u/56676566?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/213371072?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/139828046?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/47934913?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/290745533?s=40&v=4"
       ],
-      "description_zh": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
+      "description_zh": "收录某些奇怪的视频。"
     },
     {
       "rank": 14,
-      "name": "pingdotgg/t3code",
-      "url": "https://github.com/pingdotgg/t3code",
-      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "language": "TypeScript",
-      "stars_total": 112697,
-      "stars_period": 1281,
-      "forks": 18548,
+      "name": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "language": "Python",
+      "stars_total": 86001,
+      "stars_period": 51,
+      "forks": 7054,
       "contributors": [
-        "https://avatars.githubusercontent.com/u/51714798?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/11393164?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/15368?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/254055478?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/6751787?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/263261067?s=40&v=4"
+        "https://avatars.githubusercontent.com/u/54933042?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/102640628?s=40&v=4"
       ],
-      "description_zh": "The best way to control Claude Code, Codex and more from any computer or phone"
+      "description_zh": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
     }
   ],
-  "generated_at": 1798278013
+  "generated_at": 1798301481
 }
