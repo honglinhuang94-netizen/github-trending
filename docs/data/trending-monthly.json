@@ -1,6 +1,6 @@
 {
   "period": "monthly",
-  "count": 21,
+  "count": 20,
   "items": [
     {
       "rank": 1,
@@ -8,9 +8,9 @@
       "url": "https://github.com/BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
-      "stars_total": 54545,
+      "stars_total": 54824,
       "stars_period": 32184,
-      "forks": 19536,
+      "forks": 19641,
       "contributors": [
         "https://avatars.githubusercontent.com/u/130491490?s=40&v=4",
         "https://avatars.githubusercontent.com/u/53844290?s=40&v=4",
@@ -26,9 +26,9 @@
       "url": "https://github.com/jesdga95/basalt",
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
-      "stars_total": 10374,
+      "stars_total": 10439,
       "stars_period": 8035,
-      "forks": 1793,
+      "forks": 1802,
       "contributors": [
         "https://avatars.githubusercontent.com/u/778141?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -44,9 +44,9 @@
       "url": "https://github.com/langbot-app/LangBot",
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
-      "stars_total": 27399,
+      "stars_total": 27433,
       "stars_period": 8146,
-      "forks": 2584,
+      "forks": 2587,
       "contributors": [
         "https://avatars.githubusercontent.com/u/45992437?s=40&v=4",
         "https://avatars.githubusercontent.com/u/60681390?s=40&v=4",
@@ -62,9 +62,9 @@
       "url": "https://github.com/p-e-w/heretic",
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
-      "stars_total": 50071,
+      "stars_total": 50096,
       "stars_period": 6959,
-      "forks": 11436,
+      "forks": 11450,
       "contributors": [
         "https://avatars.githubusercontent.com/u/2702526?s=40&v=4",
         "https://avatars.githubusercontent.com/in/29110?s=40&v=4",
@@ -80,9 +80,9 @@
       "url": "https://github.com/stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars_total": 216429,
+      "stars_total": 216834,
       "stars_period": 76151,
-      "forks": 14126,
+      "forks": 14160,
       "contributors": [
         "https://avatars.githubusercontent.com/u/4138956?s=40&v=4",
         "https://avatars.githubusercontent.com/u/79079362?s=40&v=4",
@@ -98,9 +98,9 @@
       "url": "https://github.com/openai/plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "stars_total": 13321,
+      "stars_total": 13339,
       "stars_period": 4980,
-      "forks": 1544,
+      "forks": 1547,
       "contributors": [
         "https://avatars.githubusercontent.com/u/239646192?s=40&v=4",
         "https://avatars.githubusercontent.com/u/264544061?s=40&v=4",
@@ -116,9 +116,9 @@
       "url": "https://github.com/VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": null,
-      "stars_total": 147094,
+      "stars_total": 147199,
       "stars_period": 17967,
-      "forks": 15661,
+      "forks": 15672,
       "contributors": [
         "https://avatars.githubusercontent.com/u/18739364?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -134,9 +134,9 @@
       "url": "https://github.com/google-gemini/gemini-skills",
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
-      "stars_total": 8371,
+      "stars_total": 8394,
       "stars_period": 3548,
-      "forks": 823,
+      "forks": 826,
       "contributors": [
         "https://avatars.githubusercontent.com/u/32632186?s=40&v=4",
         "https://avatars.githubusercontent.com/u/109308?s=40&v=4",
@@ -152,9 +152,9 @@
       "url": "https://github.com/mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars_total": 44801,
+      "stars_total": 44839,
       "stars_period": 10371,
-      "forks": 2948,
+      "forks": 2957,
       "contributors": [
         "https://avatars.githubusercontent.com/u/6067714?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -170,9 +170,9 @@
       "url": "https://github.com/MengTo/Skills",
       "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
       "language": "HTML",
-      "stars_total": 14303,
+      "stars_total": 14339,
       "stars_period": 5835,
-      "forks": 1474,
+      "forks": 1476,
       "contributors": [
         "https://avatars.githubusercontent.com/u/1065452?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -186,9 +186,9 @@
       "url": "https://github.com/ccch1mneyyy/dsh-Go",
       "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
       "language": "Dart",
-      "stars_total": 81250,
+      "stars_total": 81663,
       "stars_period": 48794,
-      "forks": 3384,
+      "forks": 3400,
       "contributors": [
         "https://avatars.githubusercontent.com/u/268149062?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -203,9 +203,9 @@
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars_total": 88022,
+      "stars_total": 88089,
       "stars_period": 12685,
-      "forks": 7820,
+      "forks": 7825,
       "contributors": [
         "https://avatars.githubusercontent.com/u/455140?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -221,9 +221,9 @@
       "url": "https://github.com/thesysdev/openui",
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
-      "stars_total": 27207,
+      "stars_total": 27294,
       "stars_period": 10996,
-      "forks": 1770,
+      "forks": 1775,
       "contributors": [
         "https://avatars.githubusercontent.com/u/55152006?s=40&v=4",
         "https://avatars.githubusercontent.com/u/173032156?s=40&v=4",
@@ -239,9 +239,9 @@
       "url": "https://github.com/wondelai/skills",
       "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
       "language": "Shell",
-      "stars_total": 4218,
+      "stars_total": 4252,
       "stars_period": 1270,
-      "forks": 408,
+      "forks": 413,
       "contributors": [
         "https://avatars.githubusercontent.com/u/8319586?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -257,9 +257,9 @@
       "url": "https://github.com/cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "stars_total": 28034,
+      "stars_total": 28063,
       "stars_period": 8366,
-      "forks": 3062,
+      "forks": 3072,
       "contributors": [
         "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
         "https://avatars.githubusercontent.com/u/1390709?s=40&v=4",
@@ -275,9 +275,9 @@
       "url": "https://github.com/unslothai/unsloth",
       "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
       "language": "Python",
-      "stars_total": 85416,
+      "stars_total": 85443,
       "stars_period": 5253,
-      "forks": 8022,
+      "forks": 8027,
       "contributors": [
         "https://avatars.githubusercontent.com/u/23090290?s=40&v=4",
         "https://avatars.githubusercontent.com/in/68672?s=40&v=4",
@@ -293,9 +293,9 @@
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
-      "stars_total": 76314,
+      "stars_total": 76378,
       "stars_period": 6823,
-      "forks": 7366,
+      "forks": 7368,
       "contributors": [
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
         "https://avatars.githubusercontent.com/u/11731897?s=40&v=4",
@@ -311,9 +311,9 @@
       "url": "https://github.com/jundot/omlx",
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "language": "Python",
-      "stars_total": 26398,
+      "stars_total": 26410,
       "stars_period": 2463,
-      "forks": 2550,
+      "forks": 2555,
       "contributors": [
         "https://avatars.githubusercontent.com/u/64250138?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -325,31 +325,13 @@
     },
     {
       "rank": 19,
-      "name": "sickn33/agentic-awesome-skills",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "description": "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "language": "Python",
-      "stars_total": 55347,
-      "stars_period": 4962,
-      "forks": 7932,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/184072420?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/15368?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/188885273?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/84014263?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
-      ],
-      "description_zh": "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins."
-    },
-    {
-      "rank": 20,
       "name": "Wan-Video/Wan2.2",
       "url": "https://github.com/Wan-Video/Wan2.2",
       "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
       "language": "Python",
-      "stars_total": 20987,
+      "stars_total": 21032,
       "stars_period": 2001,
-      "forks": 3026,
+      "forks": 3035,
       "contributors": [
         "https://avatars.githubusercontent.com/u/199940953?s=40&v=4",
         "https://avatars.githubusercontent.com/u/134917139?s=40&v=4",
@@ -360,14 +342,14 @@
       "description_zh": "Wan: Open and Advanced Large-Scale Video Generative Models"
     },
     {
-      "rank": 21,
+      "rank": 20,
       "name": "mrdoob/three.js",
       "url": "https://github.com/mrdoob/three.js",
       "description": "JavaScript 3D Library.",
       "language": "JavaScript",
-      "stars_total": 122927,
+      "stars_total": 122994,
       "stars_period": 3514,
-      "forks": 37552,
+      "forks": 37560,
       "contributors": [
         "https://avatars.githubusercontent.com/u/97088?s=40&v=4",
         "https://avatars.githubusercontent.com/u/12612165?s=40&v=4",
@@ -378,5 +360,5 @@
       "description_zh": "JavaScript 3D Library."
     }
   ],
-  "generated_at": 1798381579
+  "generated_at": 1798400038
 }
