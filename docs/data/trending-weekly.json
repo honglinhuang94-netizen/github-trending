@@ -8,9 +8,9 @@
       "url": "https://github.com/google/GNM",
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "language": "Python",
-      "stars_total": 10284,
+      "stars_total": 10402,
       "stars_period": 7764,
-      "forks": 950,
+      "forks": 963,
       "contributors": [
         "https://avatars.githubusercontent.com/u/1136795?s=40&v=4",
         "https://avatars.githubusercontent.com/u/5279482?s=40&v=4",
@@ -22,13 +22,30 @@
     },
     {
       "rank": 2,
+      "name": "openhackai/OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
+      "description": "The #1 Open Source Pentest Harness",
+      "language": "TypeScript",
+      "stars_total": 6096,
+      "stars_period": 3738,
+      "forks": 927,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/5569219?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/88406357?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/354512949?s=40&v=4"
+      ],
+      "description_zh": "The #1 Open Source Pentest Harness"
+    },
+    {
+      "rank": 3,
       "name": "Leonxlnx/cinetic",
       "url": "https://github.com/Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
-      "stars_total": 13879,
+      "stars_total": 14105,
       "stars_period": 8807,
-      "forks": 875,
+      "forks": 886,
       "contributors": [
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
         "https://avatars.githubusercontent.com/u/219127460?s=40&v=4",
@@ -38,32 +55,31 @@
       "description_zh": "Cinematic launch films and motion design from code, directed by your coding agent."
     },
     {
-      "rank": 3,
-      "name": "kalil0321/reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "rank": 4,
+      "name": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
-      "stars_total": 13260,
-      "stars_period": 6164,
-      "forks": 1212,
+      "stars_total": 20487,
+      "stars_period": 2691,
+      "forks": 2792,
       "contributors": [
-        "https://avatars.githubusercontent.com/u/92564081?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/72613958?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/38157959?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/101206178?s=40&v=4"
+        "https://avatars.githubusercontent.com/u/47457359?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/23101420?s=40&v=4"
       ],
-      "description_zh": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
+      "description_zh": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "name": "deepseek-ai/3FS",
       "url": "https://github.com/deepseek-ai/3FS",
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
-      "stars_total": 12910,
+      "stars_total": 12933,
       "stars_period": 2021,
-      "forks": 1352,
+      "forks": 1356,
       "contributors": [
         "https://avatars.githubusercontent.com/u/7477599?s=40&v=4",
         "https://avatars.githubusercontent.com/u/5056899?s=40&v=4",
@@ -74,14 +90,32 @@
       "description_zh": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads."
     },
     {
-      "rank": 5,
+      "rank": 6,
+      "name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars_total": 13582,
+      "stars_period": 6164,
+      "forks": 1251,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/92564081?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/38157959?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/101206178?s=40&v=4"
+      ],
+      "description_zh": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
+    },
+    {
+      "rank": 7,
       "name": "fastrepl/anarlog",
       "url": "https://github.com/fastrepl/anarlog",
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
-      "stars_total": 14724,
+      "stars_total": 14803,
       "stars_period": 3827,
-      "forks": 1079,
+      "forks": 1081,
       "contributors": [
         "https://avatars.githubusercontent.com/u/61503739?s=40&v=4",
         "https://avatars.githubusercontent.com/u/63365510?s=40&v=4",
@@ -92,49 +126,14 @@
       "description_zh": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
     },
     {
-      "rank": 6,
-      "name": "NVIDIA/garak",
-      "url": "https://github.com/NVIDIA/garak",
-      "description": "the LLM vulnerability scanner",
-      "language": "Python",
-      "stars_total": 13400,
-      "stars_period": 2811,
-      "forks": 1962,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/121934?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/7873740?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/15368?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/38949950?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/43585941?s=40&v=4"
-      ],
-      "description_zh": "the LLM vulnerability scanner"
-    },
-    {
-      "rank": 7,
-      "name": "HKUDS/Vibe-Trading",
-      "url": "https://github.com/HKUDS/Vibe-Trading",
-      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "language": "Python",
-      "stars_total": 44037,
-      "stars_period": 3586,
-      "forks": 6916,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/127300695?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/2840631?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/40085740?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
-      ],
-      "description_zh": "\"Vibe-Trading: Your Personal Trading Agent\""
-    },
-    {
       "rank": 8,
       "name": "sickn33/agentic-awesome-skills",
       "url": "https://github.com/sickn33/agentic-awesome-skills",
       "description": "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
-      "stars_total": 55266,
+      "stars_total": 55347,
       "stars_period": 3392,
-      "forks": 7916,
+      "forks": 7932,
       "contributors": [
         "https://avatars.githubusercontent.com/u/184072420?s=40&v=4",
         "https://avatars.githubusercontent.com/in/15368?s=40&v=4",
@@ -146,102 +145,30 @@
     },
     {
       "rank": 9,
-      "name": "Thysrael/Horizon",
-      "url": "https://github.com/Thysrael/Horizon",
-      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "name": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
-      "stars_total": 19967,
-      "stars_period": 2691,
-      "forks": 2747,
+      "stars_total": 44167,
+      "stars_period": 3586,
+      "forks": 6930,
       "contributors": [
-        "https://avatars.githubusercontent.com/u/72613958?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/47457359?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/23101420?s=40&v=4"
+        "https://avatars.githubusercontent.com/u/127300695?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/2840631?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/40085740?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
       ],
-      "description_zh": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达"
+      "description_zh": "\"Vibe-Trading: Your Personal Trading Agent\""
     },
     {
       "rank": 10,
-      "name": "immich-app/immich",
-      "url": "https://github.com/immich-app/immich",
-      "description": "High performance self-hosted photo and video management solution.",
-      "language": "TypeScript",
-      "stars_total": 124347,
-      "stars_period": 2331,
-      "forks": 8111,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/27055614?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/4334196?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/2740?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/36593685?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/101130780?s=40&v=4"
-      ],
-      "description_zh": "High performance self-hosted photo and video management solution."
-    },
-    {
-      "rank": 11,
-      "name": "shanraisshan/claude-code-best-practice",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "language": "HTML",
-      "stars_total": 76230,
-      "stars_period": 2180,
-      "forks": 7358,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/11731897?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/1236702?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/1303131?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/192189596?s=40&v=4"
-      ],
-      "description_zh": "from vibe coding to agentic engineering - practice makes claude perfect"
-    },
-    {
-      "rank": 12,
-      "name": "Ray-lea/Argus",
-      "url": "https://github.com/Ray-lea/Argus",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "language": "Rust",
-      "stars_total": 39025,
-      "stars_period": 11333,
-      "forks": 1265,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/101520596?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/264752859?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/133905554?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/225719517?s=40&v=4"
-      ],
-      "description_zh": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit."
-    },
-    {
-      "rank": 13,
-      "name": "hacksider/Deep-Live-Cam",
-      "url": "https://github.com/hacksider/Deep-Live-Cam",
-      "description": "real time face swap and one-click video deepfake with only a single image",
-      "language": "Python",
-      "stars_total": 102514,
-      "stars_period": 2782,
-      "forks": 14891,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/1267200?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/136873090?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/8604601?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/4339561?s=40&v=4"
-      ],
-      "description_zh": "real time face swap and one-click video deepfake with only a single image"
-    },
-    {
-      "rank": 14,
       "name": "mlflow/mlflow",
       "url": "https://github.com/mlflow/mlflow",
       "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "language": "Python",
-      "stars_total": 30561,
+      "stars_total": 30590,
       "stars_period": 1207,
-      "forks": 6863,
+      "forks": 6865,
       "contributors": [
         "https://avatars.githubusercontent.com/u/17039389?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -252,21 +179,93 @@
       "description_zh": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data."
     },
     {
+      "rank": 11,
+      "name": "hacksider/Deep-Live-Cam",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "language": "Python",
+      "stars_total": 102575,
+      "stars_period": 2782,
+      "forks": 14898,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/1267200?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/136873090?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/8604601?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/4339561?s=40&v=4"
+      ],
+      "description_zh": "real time face swap and one-click video deepfake with only a single image"
+    },
+    {
+      "rank": 12,
+      "name": "NVIDIA/garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "description": "the LLM vulnerability scanner",
+      "language": "Python",
+      "stars_total": 13441,
+      "stars_period": 2811,
+      "forks": 1967,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/121934?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/7873740?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/15368?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/38949950?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/43585941?s=40&v=4"
+      ],
+      "description_zh": "the LLM vulnerability scanner"
+    },
+    {
+      "rank": 13,
+      "name": "immich-app/immich",
+      "url": "https://github.com/immich-app/immich",
+      "description": "High performance self-hosted photo and video management solution.",
+      "language": "TypeScript",
+      "stars_total": 124406,
+      "stars_period": 2331,
+      "forks": 8115,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/27055614?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/4334196?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/2740?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/36593685?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/101130780?s=40&v=4"
+      ],
+      "description_zh": "High performance self-hosted photo and video management solution."
+    },
+    {
+      "rank": 14,
+      "name": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "language": "Rust",
+      "stars_total": 39508,
+      "stars_period": 11333,
+      "forks": 1284,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/101520596?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/264752859?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/133905554?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/225719517?s=40&v=4"
+      ],
+      "description_zh": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit."
+    },
+    {
       "rank": 15,
       "name": "Jakubantalik/transitions.dev",
       "url": "https://github.com/Jakubantalik/transitions.dev",
-      "description": "UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.",
+      "description": "UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.",
       "language": "HTML",
-      "stars_total": 8229,
+      "stars_total": 8295,
       "stars_period": 1165,
-      "forks": 385,
+      "forks": 393,
       "contributors": [
         "https://avatars.githubusercontent.com/u/14873517?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
         "https://avatars.githubusercontent.com/u/199161495?s=40&v=4"
       ],
-      "description_zh": "UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow."
+      "description_zh": "UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow."
     }
   ],
-  "generated_at": 1798354749
+  "generated_at": 1798381575
 }
