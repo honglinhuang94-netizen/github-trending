@@ -1,6 +1,6 @@
 {
   "period": "monthly",
-  "count": 21,
+  "count": 23,
   "items": [
     {
       "rank": 1,
@@ -8,9 +8,9 @@
       "url": "https://github.com/BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars_total": 28873,
+      "stars_total": 29801,
       "stars_period": 20027,
-      "forks": 5078,
+      "forks": 5258,
       "contributors": [
         "https://avatars.githubusercontent.com/u/31537001?s=40&v=4",
         "https://avatars.githubusercontent.com/u/89574102?s=40&v=4",
@@ -22,13 +22,30 @@
     },
     {
       "rank": 2,
+      "name": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "language": "JavaScript",
+      "stars_total": 11840,
+      "stars_period": 9950,
+      "forks": 737,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/32632186?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/352363009?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/19182598?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/191003133?s=40&v=4"
+      ],
+      "description_zh": "Skills, prompts, and scripts used to build and reproduce Gemini model demos"
+    },
+    {
+      "rank": 3,
       "name": "jesdga95/basalt",
       "url": "https://github.com/jesdga95/basalt",
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
-      "stars_total": 10855,
+      "stars_total": 10942,
       "stars_period": 8430,
-      "forks": 1884,
+      "forks": 1906,
       "contributors": [
         "https://avatars.githubusercontent.com/u/778141?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -39,14 +56,14 @@
       "description_zh": "Local inference engine optimized for NVIDIA Blackwell"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "name": "BaaRai/ARTEX",
       "url": "https://github.com/BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
-      "stars_total": 56959,
+      "stars_total": 57747,
       "stars_period": 32080,
-      "forks": 20402,
+      "forks": 20689,
       "contributors": [
         "https://avatars.githubusercontent.com/u/130491490?s=40&v=4",
         "https://avatars.githubusercontent.com/u/53844290?s=40&v=4",
@@ -57,32 +74,14 @@
       "description_zh": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0."
     },
     {
-      "rank": 4,
-      "name": "langbot-app/LangBot",
-      "url": "https://github.com/langbot-app/LangBot",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "language": "Python",
-      "stars_total": 27776,
-      "stars_period": 8515,
-      "forks": 2618,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/45992437?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/60681390?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/280515704?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/185672915?s=40&v=4"
-      ],
-      "description_zh": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica"
-    },
-    {
       "rank": 5,
       "name": "stablyai/orca",
       "url": "https://github.com/stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars_total": 221255,
+      "stars_total": 222556,
       "stars_period": 76969,
-      "forks": 14422,
+      "forks": 14534,
       "contributors": [
         "https://avatars.githubusercontent.com/u/4138956?s=40&v=4",
         "https://avatars.githubusercontent.com/u/79079362?s=40&v=4",
@@ -94,13 +93,31 @@
     },
     {
       "rank": 6,
+      "name": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "language": "Python",
+      "stars_total": 27861,
+      "stars_period": 8515,
+      "forks": 2625,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/45992437?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/60681390?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/280515704?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/185672915?s=40&v=4"
+      ],
+      "description_zh": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica"
+    },
+    {
+      "rank": 7,
       "name": "openai/plugins",
       "url": "https://github.com/openai/plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "stars_total": 13493,
+      "stars_total": 13531,
       "stars_period": 5116,
-      "forks": 1568,
+      "forks": 1569,
       "contributors": [
         "https://avatars.githubusercontent.com/u/239646192?s=40&v=4",
         "https://avatars.githubusercontent.com/u/264544061?s=40&v=4",
@@ -111,32 +128,14 @@
       "description_zh": "OpenAI Plugins"
     },
     {
-      "rank": 7,
-      "name": "p-e-w/heretic",
-      "url": "https://github.com/p-e-w/heretic",
-      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-      "language": "Python",
-      "stars_total": 50266,
-      "stars_period": 6892,
-      "forks": 11542,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/2702526?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/29110?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/175500353?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/1325515?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/133602907?s=40&v=4"
-      ],
-      "description_zh": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more"
-    },
-    {
       "rank": 8,
       "name": "VoltAgent/awesome-design-md",
       "url": "https://github.com/VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": null,
-      "stars_total": 148209,
+      "stars_total": 148622,
       "stars_period": 18612,
-      "forks": 15731,
+      "forks": 15754,
       "contributors": [
         "https://avatars.githubusercontent.com/u/18739364?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -152,9 +151,9 @@
       "url": "https://github.com/google-gemini/gemini-skills",
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
-      "stars_total": 8593,
+      "stars_total": 8639,
       "stars_period": 3743,
-      "forks": 838,
+      "forks": 842,
       "contributors": [
         "https://avatars.githubusercontent.com/u/32632186?s=40&v=4",
         "https://avatars.githubusercontent.com/u/109308?s=40&v=4",
@@ -170,9 +169,9 @@
       "url": "https://github.com/mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars_total": 45086,
+      "stars_total": 45160,
       "stars_period": 10685,
-      "forks": 2966,
+      "forks": 2970,
       "contributors": [
         "https://avatars.githubusercontent.com/u/6067714?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -184,13 +183,31 @@
     },
     {
       "rank": 11,
+      "name": "p-e-w/heretic",
+      "url": "https://github.com/p-e-w/heretic",
+      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "language": "Python",
+      "stars_total": 50324,
+      "stars_period": 6892,
+      "forks": 11569,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/2702526?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/29110?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/175500353?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/1325515?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/133602907?s=40&v=4"
+      ],
+      "description_zh": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more"
+    },
+    {
+      "rank": 12,
       "name": "ccch1mneyyy/dsh-Go",
       "url": "https://github.com/ccch1mneyyy/dsh-Go",
       "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
       "language": "Dart",
-      "stars_total": 83916,
+      "stars_total": 84562,
       "stars_period": 51425,
-      "forks": 3487,
+      "forks": 3499,
       "contributors": [
         "https://avatars.githubusercontent.com/u/268149062?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -200,12 +217,12 @@
       "description_zh": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "name": "MengTo/Skills",
       "url": "https://github.com/MengTo/Skills",
       "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
       "language": "HTML",
-      "stars_total": 14538,
+      "stars_total": 14588,
       "stars_period": 5983,
       "forks": 1487,
       "contributors": [
@@ -216,14 +233,32 @@
       "description_zh": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games."
     },
     {
-      "rank": 13,
+      "rank": 14,
+      "name": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "stars_total": 23519,
+      "stars_period": 7322,
+      "forks": 3046,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/72613958?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/47457359?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/224833376?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/294200613?s=40&v=4"
+      ],
+      "description_zh": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达"
+    },
+    {
+      "rank": 15,
       "name": "thesysdev/openui",
       "url": "https://github.com/thesysdev/openui",
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
-      "stars_total": 28244,
+      "stars_total": 28379,
       "stars_period": 12373,
-      "forks": 1828,
+      "forks": 1836,
       "contributors": [
         "https://avatars.githubusercontent.com/u/55152006?s=40&v=4",
         "https://avatars.githubusercontent.com/u/173032156?s=40&v=4",
@@ -234,14 +269,14 @@
       "description_zh": "The Open Standard for Generative UI"
     },
     {
-      "rank": 14,
+      "rank": 16,
       "name": "wondelai/skills",
       "url": "https://github.com/wondelai/skills",
       "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
       "language": "Shell",
-      "stars_total": 4548,
+      "stars_total": 4610,
       "stars_period": 1585,
-      "forks": 425,
+      "forks": 427,
       "contributors": [
         "https://avatars.githubusercontent.com/u/8319586?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -252,50 +287,14 @@
       "description_zh": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents."
     },
     {
-      "rank": 15,
-      "name": "mvanhorn/last30days-skill",
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "language": "Python",
-      "stars_total": 88558,
-      "stars_period": 12086,
-      "forks": 7864,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/455140?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/517103?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/158724?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/29110?s=40&v=4"
-      ],
-      "description_zh": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources."
-    },
-    {
-      "rank": 16,
-      "name": "cursor/plugins",
-      "url": "https://github.com/cursor/plugins",
-      "description": "Cursor plugin specification and official plugins",
-      "language": "TypeScript",
-      "stars_total": 28534,
-      "stars_period": 8325,
-      "forks": 3124,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/1390709?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/356023918?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/257394719?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/2145689?s=40&v=4"
-      ],
-      "description_zh": "Cursor plugin specification and official plugins"
-    },
-    {
       "rank": 17,
       "name": "shanraisshan/claude-code-best-practice",
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
-      "stars_total": 76776,
+      "stars_total": 76863,
       "stars_period": 7323,
-      "forks": 7389,
+      "forks": 7393,
       "contributors": [
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
         "https://avatars.githubusercontent.com/u/11731897?s=40&v=4",
@@ -307,13 +306,67 @@
     },
     {
       "rank": 18,
+      "name": "EL4CTEO/blender-skills",
+      "url": "https://github.com/EL4CTEO/blender-skills",
+      "description": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
+      "language": "Python",
+      "stars_total": 8202,
+      "stars_period": 5075,
+      "forks": 697,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/215285446?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/33443311?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/164230068?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/105694977?s=40&v=4"
+      ],
+      "description_zh": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA."
+    },
+    {
+      "rank": 19,
+      "name": "Wan-Video/Wan2.2",
+      "url": "https://github.com/Wan-Video/Wan2.2",
+      "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
+      "language": "Python",
+      "stars_total": 21413,
+      "stars_period": 2261,
+      "forks": 3084,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/199940953?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/134917139?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/182334647?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/7591860?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/37302878?s=40&v=4"
+      ],
+      "description_zh": "Wan: Open and Advanced Large-Scale Video Generative Models"
+    },
+    {
+      "rank": 20,
+      "name": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "stars_total": 29903,
+      "stars_period": 8325,
+      "forks": 3212,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/1390709?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/356023918?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/257394719?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/2145689?s=40&v=4"
+      ],
+      "description_zh": "Cursor plugin specification and official plugins"
+    },
+    {
+      "rank": 21,
       "name": "unslothai/unsloth",
       "url": "https://github.com/unslothai/unsloth",
       "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
       "language": "Python",
-      "stars_total": 85654,
+      "stars_total": 85713,
       "stars_period": 5373,
-      "forks": 8037,
+      "forks": 8049,
       "contributors": [
         "https://avatars.githubusercontent.com/u/23090290?s=40&v=4",
         "https://avatars.githubusercontent.com/in/68672?s=40&v=4",
@@ -324,59 +377,38 @@
       "description_zh": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more."
     },
     {
-      "rank": 19,
-      "name": "sickn33/agentic-awesome-skills",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "description": "4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "rank": 22,
+      "name": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars_total": 55843,
-      "stars_period": 5319,
-      "forks": 7987,
+      "stars_total": 88665,
+      "stars_period": 12086,
+      "forks": 7876,
       "contributors": [
-        "https://avatars.githubusercontent.com/u/184072420?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/15368?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/188885273?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/84014263?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/455140?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/517103?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/158724?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/29110?s=40&v=4"
+      ],
+      "description_zh": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources."
+    },
+    {
+      "rank": 23,
+      "name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "stars_total": 12579,
+      "stars_period": 4310,
+      "forks": 1043,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/148287731?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
       ],
-      "description_zh": "4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins."
-    },
-    {
-      "rank": 20,
-      "name": "jundot/omlx",
-      "url": "https://github.com/jundot/omlx",
-      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-      "language": "Python",
-      "stars_total": 26527,
-      "stars_period": 2503,
-      "forks": 2567,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/64250138?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/6842433?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/308763019?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/64406210?s=40&v=4"
-      ],
-      "description_zh": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar"
-    },
-    {
-      "rank": 21,
-      "name": "Wan-Video/Wan2.2",
-      "url": "https://github.com/Wan-Video/Wan2.2",
-      "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
-      "language": "Python",
-      "stars_total": 21354,
-      "stars_period": 2261,
-      "forks": 3071,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/199940953?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/134917139?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/182334647?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/7591860?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/37302878?s=40&v=4"
-      ],
-      "description_zh": "Wan: Open and Advanced Large-Scale Video Generative Models"
+      "description_zh": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
     }
   ],
-  "generated_at": 1798531297
+  "generated_at": 1798563872
 }
