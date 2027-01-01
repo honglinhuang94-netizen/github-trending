@@ -8,9 +8,9 @@
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
-      "stars_total": 15907,
-      "stars_period": 1251,
-      "forks": 1288,
+      "stars_total": 16157,
+      "stars_period": 1260,
+      "forks": 1311,
       "contributors": [
         "https://avatars.githubusercontent.com/u/148287731?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -26,9 +26,9 @@
       "url": "https://github.com/mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "stars_total": 363566,
-      "stars_period": 1482,
-      "forks": 30738,
+      "stars_total": 363803,
+      "stars_period": 1489,
+      "forks": 30764,
       "contributors": [
         "https://avatars.githubusercontent.com/u/28293365?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -44,9 +44,9 @@
       "url": "https://github.com/KeygraphHQ/shannon",
       "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "language": "TypeScript",
-      "stars_total": 55982,
-      "stars_period": 178,
-      "forks": 6607,
+      "stars_total": 56093,
+      "stars_period": 207,
+      "forks": 6623,
       "contributors": [
         "https://avatars.githubusercontent.com/u/178829317?s=40&v=4",
         "https://avatars.githubusercontent.com/u/252853768?s=40&v=4",
@@ -62,9 +62,9 @@
       "url": "https://github.com/opendatalab/MinerU",
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
-      "stars_total": 90544,
-      "stars_period": 971,
-      "forks": 7270,
+      "stars_total": 90737,
+      "stars_period": 968,
+      "forks": 7283,
       "contributors": [
         "https://avatars.githubusercontent.com/u/11393164?s=40&v=4",
         "https://avatars.githubusercontent.com/in/15368?s=40&v=4",
@@ -80,9 +80,9 @@
       "url": "https://github.com/soxoj/maigret",
       "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
       "language": "Python",
-      "stars_total": 42894,
-      "stars_period": 134,
-      "forks": 3573,
+      "stars_total": 43105,
+      "stars_period": 152,
+      "forks": 3585,
       "contributors": [
         "https://avatars.githubusercontent.com/u/31013580?s=40&v=4",
         "https://avatars.githubusercontent.com/in/29110?s=40&v=4",
@@ -97,9 +97,9 @@
       "url": "https://github.com/firecrawl/firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
-      "stars_total": 227322,
-      "stars_period": 1192,
-      "forks": 11851,
+      "stars_total": 227559,
+      "stars_period": 1189,
+      "forks": 11870,
       "contributors": [
         "https://avatars.githubusercontent.com/u/66118807?s=40&v=4",
         "https://avatars.githubusercontent.com/u/20311743?s=40&v=4",
@@ -115,9 +115,9 @@
       "url": "https://github.com/shinyobjectz/raea",
       "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
       "language": "TypeScript",
-      "stars_total": 9515,
-      "stars_period": 430,
-      "forks": 684,
+      "stars_total": 9806,
+      "stars_period": 318,
+      "forks": 700,
       "contributors": [
         "https://avatars.githubusercontent.com/u/198368214?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -133,9 +133,9 @@
       "url": "https://github.com/hatchet-dev/hatchet",
       "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
       "language": "Go",
-      "stars_total": 8740,
-      "stars_period": 22,
-      "forks": 597,
+      "stars_total": 8835,
+      "stars_period": 35,
+      "forks": 603,
       "contributors": [
         "https://avatars.githubusercontent.com/in/29110?s=40&v=4",
         "https://avatars.githubusercontent.com/u/25448214?s=40&v=4",
@@ -151,9 +151,9 @@
       "url": "https://github.com/bytedance/deer-flow",
       "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
       "language": "Python",
-      "stars_total": 88246,
-      "stars_period": 403,
-      "forks": 12642,
+      "stars_total": 88398,
+      "stars_period": 376,
+      "forks": 12665,
       "contributors": [
         "https://avatars.githubusercontent.com/u/219644?s=40&v=4",
         "https://avatars.githubusercontent.com/u/1003147?s=40&v=4",
@@ -169,15 +169,15 @@
       "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
       "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
       "language": "Rust",
-      "stars_total": 7716,
-      "stars_period": 1777,
-      "forks": 552,
+      "stars_total": 8066,
+      "stars_period": 1774,
+      "forks": 566,
       "contributors": [
         "https://avatars.githubusercontent.com/u/93106514?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
         "https://avatars.githubusercontent.com/u/35616917?s=40&v=4",
         "https://avatars.githubusercontent.com/u/182636351?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/185898027?s=40&v=4"
+        "https://avatars.githubusercontent.com/u/112902220?s=40&v=4"
       ],
       "description_zh": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series."
     },
@@ -187,9 +187,9 @@
       "url": "https://github.com/OpenBMB/MiniCPM-o",
       "description": "See, listen, and speak while thinking and acting.",
       "language": "Python",
-      "stars_total": 28026,
-      "stars_period": 208,
-      "forks": 2207,
+      "stars_total": 28127,
+      "stars_period": 213,
+      "forks": 2214,
       "contributors": [
         "https://avatars.githubusercontent.com/u/28106858?s=40&v=4",
         "https://avatars.githubusercontent.com/u/157115220?s=40&v=4",
@@ -200,5 +200,5 @@
       "description_zh": "See, listen, and speak while thinking and acting."
     }
   ],
-  "generated_at": 1798759392
+  "generated_at": 1798784648
 }
