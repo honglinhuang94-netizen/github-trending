@@ -1,6 +1,6 @@
 {
   "period": "monthly",
-  "count": 25,
+  "count": 24,
   "items": [
     {
       "rank": 1,
@@ -8,9 +8,9 @@
       "url": "https://github.com/BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars_total": 33729,
+      "stars_total": 34085,
       "stars_period": 26025,
-      "forks": 5972,
+      "forks": 6038,
       "contributors": [
         "https://avatars.githubusercontent.com/u/31537001?s=40&v=4",
         "https://avatars.githubusercontent.com/u/89574102?s=40&v=4",
@@ -26,9 +26,9 @@
       "url": "https://github.com/Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
-      "stars_total": 17217,
+      "stars_total": 17327,
       "stars_period": 15206,
-      "forks": 1115,
+      "forks": 1119,
       "contributors": [
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
         "https://avatars.githubusercontent.com/u/219127460?s=40&v=4",
@@ -43,9 +43,9 @@
       "url": "https://github.com/jesdga95/basalt",
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
-      "stars_total": 11581,
+      "stars_total": 11639,
       "stars_period": 8937,
-      "forks": 2049,
+      "forks": 2065,
       "contributors": [
         "https://avatars.githubusercontent.com/u/778141?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -59,11 +59,11 @@
       "rank": 4,
       "name": "0x0funky/agent-sprite-forge",
       "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
       "language": "Python",
-      "stars_total": 16497,
+      "stars_total": 16658,
       "stars_period": 9413,
-      "forks": 1341,
+      "forks": 1347,
       "contributors": [
         "https://avatars.githubusercontent.com/u/148287731?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -71,7 +71,7 @@
         "https://avatars.githubusercontent.com/u/4084411?s=40&v=4",
         "https://avatars.githubusercontent.com/u/47457359?s=40&v=4"
       ],
-      "description_zh": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
+      "description_zh": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled."
     },
     {
       "rank": 5,
@@ -79,9 +79,9 @@
       "url": "https://github.com/langbot-app/LangBot",
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
-      "stars_total": 28398,
+      "stars_total": 28438,
       "stars_period": 9119,
-      "forks": 2659,
+      "forks": 2662,
       "contributors": [
         "https://avatars.githubusercontent.com/u/45992437?s=40&v=4",
         "https://avatars.githubusercontent.com/u/60681390?s=40&v=4",
@@ -97,9 +97,9 @@
       "url": "https://github.com/stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars_total": 229400,
+      "stars_total": 229774,
       "stars_period": 82420,
-      "forks": 15024,
+      "forks": 15049,
       "contributors": [
         "https://avatars.githubusercontent.com/u/4138956?s=40&v=4",
         "https://avatars.githubusercontent.com/u/79079362?s=40&v=4",
@@ -115,9 +115,9 @@
       "url": "https://github.com/BaaRai/ARTEX",
       "description": "Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.",
       "language": "Go",
-      "stars_total": 61518,
+      "stars_total": 61789,
       "stars_period": 34539,
-      "forks": 22223,
+      "forks": 22322,
       "contributors": [
         "https://avatars.githubusercontent.com/u/130491490?s=40&v=4",
         "https://avatars.githubusercontent.com/u/53844290?s=40&v=4",
@@ -133,9 +133,9 @@
       "url": "https://github.com/Thysrael/Horizon",
       "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
-      "stars_total": 25179,
+      "stars_total": 25258,
       "stars_period": 9553,
-      "forks": 3229,
+      "forks": 3238,
       "contributors": [
         "https://avatars.githubusercontent.com/u/72613958?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -151,7 +151,7 @@
       "url": "https://github.com/google-gemini/demolab",
       "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "language": "JavaScript",
-      "stars_total": 12392,
+      "stars_total": 12429,
       "stars_period": 8854,
       "forks": 762,
       "contributors": [
@@ -168,9 +168,9 @@
       "url": "https://github.com/openai/plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "stars_total": 13797,
+      "stars_total": 13824,
       "stars_period": 5392,
-      "forks": 1593,
+      "forks": 1597,
       "contributors": [
         "https://avatars.githubusercontent.com/u/239646192?s=40&v=4",
         "https://avatars.githubusercontent.com/u/264544061?s=40&v=4",
@@ -186,9 +186,9 @@
       "url": "https://github.com/artemnovitckii/claude-animation-skills",
       "description": "Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea.",
       "language": "HTML",
-      "stars_total": 4919,
+      "stars_total": 5009,
       "stars_period": 3224,
-      "forks": 767,
+      "forks": 776,
       "contributors": [
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
         "https://avatars.githubusercontent.com/u/52527600?s=40&v=4",
@@ -204,9 +204,9 @@
       "url": "https://github.com/kalil0321/reverse-api-engineer",
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
-      "stars_total": 17952,
+      "stars_total": 18261,
       "stars_period": 12054,
-      "forks": 1651,
+      "forks": 1676,
       "contributors": [
         "https://avatars.githubusercontent.com/u/92564081?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -222,9 +222,9 @@
       "url": "https://github.com/google-gemini/gemini-skills",
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
-      "stars_total": 8945,
+      "stars_total": 8976,
       "stars_period": 3932,
-      "forks": 863,
+      "forks": 865,
       "contributors": [
         "https://avatars.githubusercontent.com/u/32632186?s=40&v=4",
         "https://avatars.githubusercontent.com/u/109308?s=40&v=4",
@@ -240,9 +240,9 @@
       "url": "https://github.com/fastrepl/anarlog",
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
-      "stars_total": 15536,
+      "stars_total": 15561,
       "stars_period": 5549,
-      "forks": 1129,
+      "forks": 1131,
       "contributors": [
         "https://avatars.githubusercontent.com/u/61503739?s=40&v=4",
         "https://avatars.githubusercontent.com/u/63365510?s=40&v=4",
@@ -258,9 +258,9 @@
       "url": "https://github.com/ccch1mneyyy/dsh-Go",
       "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
       "language": "Dart",
-      "stars_total": 88408,
+      "stars_total": 88725,
       "stars_period": 54433,
-      "forks": 3626,
+      "forks": 3633,
       "contributors": [
         "https://avatars.githubusercontent.com/u/268149062?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -275,9 +275,9 @@
       "url": "https://github.com/cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "stars_total": 34261,
+      "stars_total": 34366,
       "stars_period": 13327,
-      "forks": 3647,
+      "forks": 3662,
       "contributors": [
         "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
         "https://avatars.githubusercontent.com/u/1390709?s=40&v=4",
@@ -293,9 +293,9 @@
       "url": "https://github.com/VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": null,
-      "stars_total": 150163,
+      "stars_total": 150302,
       "stars_period": 20367,
-      "forks": 15861,
+      "forks": 15868,
       "contributors": [
         "https://avatars.githubusercontent.com/u/18739364?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -311,9 +311,9 @@
       "url": "https://github.com/wondelai/skills",
       "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
       "language": "Shell",
-      "stars_total": 5046,
+      "stars_total": 5084,
       "stars_period": 2060,
-      "forks": 452,
+      "forks": 454,
       "contributors": [
         "https://avatars.githubusercontent.com/u/8319586?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -329,9 +329,9 @@
       "url": "https://github.com/mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars_total": 45540,
+      "stars_total": 45616,
       "stars_period": 11107,
-      "forks": 2996,
+      "forks": 3001,
       "contributors": [
         "https://avatars.githubusercontent.com/u/6067714?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -347,9 +347,9 @@
       "url": "https://github.com/MengTo/Skills",
       "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
       "language": "HTML",
-      "stars_total": 14921,
+      "stars_total": 14984,
       "stars_period": 6148,
-      "forks": 1509,
+      "forks": 1516,
       "contributors": [
         "https://avatars.githubusercontent.com/u/1065452?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -363,9 +363,9 @@
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
-      "stars_total": 77488,
+      "stars_total": 77552,
       "stars_period": 8042,
-      "forks": 7434,
+      "forks": 7437,
       "contributors": [
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
         "https://avatars.githubusercontent.com/u/11731897?s=40&v=4",
@@ -381,9 +381,9 @@
       "url": "https://github.com/thesysdev/openui",
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
-      "stars_total": 29344,
+      "stars_total": 29404,
       "stars_period": 13544,
-      "forks": 1889,
+      "forks": 1894,
       "contributors": [
         "https://avatars.githubusercontent.com/u/55152006?s=40&v=4",
         "https://avatars.githubusercontent.com/u/173032156?s=40&v=4",
@@ -399,9 +399,9 @@
       "url": "https://github.com/unslothai/unsloth",
       "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
       "language": "Python",
-      "stars_total": 86424,
+      "stars_total": 86556,
       "stars_period": 5869,
-      "forks": 8116,
+      "forks": 8125,
       "contributors": [
         "https://avatars.githubusercontent.com/u/23090290?s=40&v=4",
         "https://avatars.githubusercontent.com/in/68672?s=40&v=4",
@@ -417,9 +417,9 @@
       "url": "https://github.com/Wan-Video/Wan2.2",
       "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
       "language": "Python",
-      "stars_total": 21882,
+      "stars_total": 21923,
       "stars_period": 2760,
-      "forks": 3125,
+      "forks": 3131,
       "contributors": [
         "https://avatars.githubusercontent.com/u/199940953?s=40&v=4",
         "https://avatars.githubusercontent.com/u/134917139?s=40&v=4",
@@ -428,25 +428,7 @@
         "https://avatars.githubusercontent.com/u/37302878?s=40&v=4"
       ],
       "description_zh": "Wan: Open and Advanced Large-Scale Video Generative Models"
-    },
-    {
-      "rank": 25,
-      "name": "sickn33/agentic-awesome-skills",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "description": "4,077+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "language": "Python",
-      "stars_total": 56228,
-      "stars_period": 5710,
-      "forks": 8073,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/184072420?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/15368?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/188885273?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/84014263?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
-      ],
-      "description_zh": "4,077+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins."
     }
   ],
-  "generated_at": 1798818154
+  "generated_at": 1798841047
 }
