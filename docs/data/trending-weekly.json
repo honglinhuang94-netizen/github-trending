@@ -1,6 +1,6 @@
 {
   "period": "weekly",
-  "count": 14,
+  "count": 13,
   "items": [
     {
       "rank": 1,
@@ -8,9 +8,9 @@
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
       "language": "Python",
-      "stars_total": 16761,
+      "stars_total": 16927,
       "stars_period": 9273,
-      "forks": 1352,
+      "forks": 1366,
       "contributors": [
         "https://avatars.githubusercontent.com/u/148287731?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -26,9 +26,9 @@
       "url": "https://github.com/Thysrael/Horizon",
       "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
-      "stars_total": 25305,
+      "stars_total": 25392,
       "stars_period": 7767,
-      "forks": 3241,
+      "forks": 3252,
       "contributors": [
         "https://avatars.githubusercontent.com/u/72613958?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -44,9 +44,9 @@
       "url": "https://github.com/opendatalab/MinerU",
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
-      "stars_total": 91041,
+      "stars_total": 91142,
       "stars_period": 5320,
-      "forks": 7311,
+      "forks": 7312,
       "contributors": [
         "https://avatars.githubusercontent.com/u/11393164?s=40&v=4",
         "https://avatars.githubusercontent.com/in/15368?s=40&v=4",
@@ -58,31 +58,13 @@
     },
     {
       "rank": 4,
-      "name": "kalil0321/reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "language": "Python",
-      "stars_total": 18464,
-      "stars_period": 7012,
-      "forks": 1699,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/92564081?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/38157959?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/405711?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/199161495?s=40&v=4"
-      ],
-      "description_zh": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
-    },
-    {
-      "rank": 5,
       "name": "BitterSecurity/Decepticon",
       "url": "https://github.com/BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars_total": 34354,
+      "stars_total": 34689,
       "stars_period": 9949,
-      "forks": 6075,
+      "forks": 6133,
       "contributors": [
         "https://avatars.githubusercontent.com/u/31537001?s=40&v=4",
         "https://avatars.githubusercontent.com/u/89574102?s=40&v=4",
@@ -93,68 +75,32 @@
       "description_zh": "Autonomous Hacking Agent for Red Team"
     },
     {
+      "rank": 5,
+      "name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars_total": 18707,
+      "stars_period": 7012,
+      "forks": 1713,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/92564081?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/38157959?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/405711?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/199161495?s=40&v=4"
+      ],
+      "description_zh": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
+    },
+    {
       "rank": 6,
-      "name": "Panniantong/Agent-Reach",
-      "url": "https://github.com/Panniantong/Agent-Reach",
-      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "language": "Python",
-      "stars_total": 132249,
-      "stars_period": 8655,
-      "forks": 11877,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/73925474?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/116092574?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/134844631?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/289980115?s=40&v=4"
-      ],
-      "description_zh": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees."
-    },
-    {
-      "rank": 7,
-      "name": "anhao/ai-pose-gallery-zh",
-      "url": "https://github.com/anhao/ai-pose-gallery-zh",
-      "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
-      "language": "TypeScript",
-      "stars_total": 14031,
-      "stars_period": 2851,
-      "forks": 3502,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/9844218?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/102267145?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/120086134?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/145816002?s=40&v=4"
-      ],
-      "description_zh": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)"
-    },
-    {
-      "rank": 8,
-      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "language": "Python",
-      "stars_total": 178035,
-      "stars_period": 6816,
-      "forks": 18379,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/3197896?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/6857382?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/127024890?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/99131573?s=40&v=4"
-      ],
-      "description_zh": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
-    },
-    {
-      "rank": 9,
       "name": "shinyobjectz/raea",
       "url": "https://github.com/shinyobjectz/raea",
       "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
       "language": "TypeScript",
-      "stars_total": 10355,
+      "stars_total": 10489,
       "stars_period": 3557,
-      "forks": 734,
+      "forks": 745,
       "contributors": [
         "https://avatars.githubusercontent.com/u/198368214?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -165,14 +111,50 @@
       "description_zh": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows."
     },
     {
-      "rank": 10,
+      "rank": 7,
+      "name": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "language": "Python",
+      "stars_total": 132427,
+      "stars_period": 8655,
+      "forks": 11895,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/73925474?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/116092574?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/134844631?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/289980115?s=40&v=4"
+      ],
+      "description_zh": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees."
+    },
+    {
+      "rank": 8,
+      "name": "anhao/ai-pose-gallery-zh",
+      "url": "https://github.com/anhao/ai-pose-gallery-zh",
+      "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+      "language": "TypeScript",
+      "stars_total": 14110,
+      "stars_period": 2851,
+      "forks": 3517,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/9844218?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/102267145?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/120086134?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/145816002?s=40&v=4"
+      ],
+      "description_zh": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)"
+    },
+    {
+      "rank": 9,
       "name": "sergebulaev/linkedin-skills",
       "url": "https://github.com/sergebulaev/linkedin-skills",
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
       "language": "Python",
-      "stars_total": 9976,
+      "stars_total": 10027,
       "stars_period": 3072,
-      "forks": 1247,
+      "forks": 1251,
       "contributors": [
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
         "https://avatars.githubusercontent.com/u/241980?s=40&v=4",
@@ -182,14 +164,14 @@
       "description_zh": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT."
     },
     {
-      "rank": 11,
+      "rank": 10,
       "name": "OpenBMB/VoxCPM",
       "url": "https://github.com/OpenBMB/VoxCPM",
       "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
       "language": "Python",
-      "stars_total": 47290,
+      "stars_total": 47351,
       "stars_period": 2621,
-      "forks": 5336,
+      "forks": 5343,
       "contributors": [
         "https://avatars.githubusercontent.com/u/63361337?s=40&v=4",
         "https://avatars.githubusercontent.com/u/8132992?s=40&v=4",
@@ -200,14 +182,14 @@
       "description_zh": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "name": "bytedance/deer-flow",
       "url": "https://github.com/bytedance/deer-flow",
       "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
       "language": "Python",
-      "stars_total": 88642,
+      "stars_total": 88710,
       "stars_period": 1784,
-      "forks": 12701,
+      "forks": 12724,
       "contributors": [
         "https://avatars.githubusercontent.com/u/219644?s=40&v=4",
         "https://avatars.githubusercontent.com/u/1003147?s=40&v=4",
@@ -218,32 +200,14 @@
       "description_zh": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours."
     },
     {
-      "rank": 13,
-      "name": "Gamer92000/echo-dot-assist",
-      "url": "https://github.com/Gamer92000/echo-dot-assist",
-      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
-      "language": "C",
-      "stars_total": 4962,
-      "stars_period": 1356,
-      "forks": 440,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/42619277?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/68986198?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/122494589?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/86508179?s=40&v=4"
-      ],
-      "description_zh": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud."
-    },
-    {
-      "rank": 14,
+      "rank": 12,
       "name": "NVIDIA/warp",
       "url": "https://github.com/NVIDIA/warp",
       "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
       "language": "Python",
-      "stars_total": 9096,
+      "stars_total": 9124,
       "stars_period": 1550,
-      "forks": 902,
+      "forks": 906,
       "contributors": [
         "https://avatars.githubusercontent.com/u/97630937?s=40&v=4",
         "https://avatars.githubusercontent.com/u/1754088?s=40&v=4",
@@ -252,7 +216,24 @@
         "https://avatars.githubusercontent.com/u/1659707?s=40&v=4"
       ],
       "description_zh": "A Python framework for GPU-accelerated simulation, robotics, and machine learning."
+    },
+    {
+      "rank": 13,
+      "name": "soxoj/maigret",
+      "url": "https://github.com/soxoj/maigret",
+      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "language": "Python",
+      "stars_total": 44069,
+      "stars_period": 1849,
+      "forks": 3649,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/31013580?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/29110?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/99247491?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/144252170?s=40&v=4"
+      ],
+      "description_zh": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites"
     }
   ],
-  "generated_at": 1798859749
+  "generated_at": 1798888552
 }

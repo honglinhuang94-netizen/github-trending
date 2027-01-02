@@ -6,11 +6,11 @@
       "rank": 1,
       "name": "physicsdolphin/nv-uefi-unlocker",
       "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
-      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 10 Series.",
       "language": "Rust",
-      "stars_total": 9765,
+      "stars_total": 10319,
       "stars_period": 1564,
-      "forks": 656,
+      "forks": 685,
       "contributors": [
         "https://avatars.githubusercontent.com/u/93106514?s=40&v=4",
         "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -18,125 +18,17 @@
         "https://avatars.githubusercontent.com/u/182636351?s=40&v=4",
         "https://avatars.githubusercontent.com/u/112902220?s=40&v=4"
       ],
-      "description_zh": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series."
+      "description_zh": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 10 Series."
     },
     {
       "rank": 2,
-      "name": "mattpocock/skills",
-      "url": "https://github.com/mattpocock/skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "language": "Shell",
-      "stars_total": 364983,
-      "stars_period": 1051,
-      "forks": 30858,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/28293365?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/15368?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/86834?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/3782744?s=40&v=4"
-      ],
-      "description_zh": "Skills for Real Engineers. Straight from my .agents directory."
-    },
-    {
-      "rank": 3,
-      "name": "firecrawl/firecrawl",
-      "url": "https://github.com/firecrawl/firecrawl",
-      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "language": "TypeScript",
-      "stars_total": 228438,
-      "stars_period": 909,
-      "forks": 11928,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/66118807?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/20311743?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/150964962?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/1450169?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/1915919?s=40&v=4"
-      ],
-      "description_zh": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
-    },
-    {
-      "rank": 4,
-      "name": "t8y2/motty",
-      "url": "https://github.com/t8y2/motty",
-      "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
-      "language": "Go",
-      "stars_total": 6985,
-      "stars_period": 124,
-      "forks": 632,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/77960507?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/241120292?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/71426102?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/3860625?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/37362567?s=40&v=4"
-      ],
-      "description_zh": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker."
-    },
-    {
-      "rank": 5,
-      "name": "AlexsJones/llmfit",
-      "url": "https://github.com/AlexsJones/llmfit",
-      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
-      "language": "Rust",
-      "stars_total": 42514,
-      "stars_period": 45,
-      "forks": 2816,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/1235925?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/29110?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/15368?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/261414774?s=40&v=4"
-      ],
-      "description_zh": "Hundreds of models & providers. One command to find what runs on your hardware."
-    },
-    {
-      "rank": 6,
-      "name": "OpenBMB/MiniCPM-o",
-      "url": "https://github.com/OpenBMB/MiniCPM-o",
-      "description": "See, listen, and speak while thinking and acting.",
-      "language": "Python",
-      "stars_total": 28405,
-      "stars_period": 362,
-      "forks": 2229,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/28106858?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/157115220?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/5380770?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/19372848?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/18023954?s=40&v=4"
-      ],
-      "description_zh": "See, listen, and speak while thinking and acting."
-    },
-    {
-      "rank": 7,
-      "name": "KeygraphHQ/shannon",
-      "url": "https://github.com/KeygraphHQ/shannon",
-      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "language": "TypeScript",
-      "stars_total": 56512,
-      "stars_period": 444,
-      "forks": 6657,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/178829317?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/252853768?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/182007681?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/244620289?s=40&v=4"
-      ],
-      "description_zh": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production."
-    },
-    {
-      "rank": 8,
       "name": "soxoj/maigret",
       "url": "https://github.com/soxoj/maigret",
       "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
       "language": "Python",
-      "stars_total": 43834,
+      "stars_total": 44069,
       "stars_period": 684,
-      "forks": 3632,
+      "forks": 3649,
       "contributors": [
         "https://avatars.githubusercontent.com/u/31013580?s=40&v=4",
         "https://avatars.githubusercontent.com/in/29110?s=40&v=4",
@@ -146,104 +38,14 @@
       "description_zh": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites"
     },
     {
-      "rank": 9,
-      "name": "google/osv-scanner",
-      "url": "https://github.com/google/osv-scanner",
-      "description": "Vulnerability scanner written in Go which uses the data provided byhttps://osv.dev",
-      "language": "Go",
-      "stars_total": 12685,
-      "stars_period": 144,
-      "forks": 983,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/3151613?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/106129829?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/25180681?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/80022306?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/72771658?s=40&v=4"
-      ],
-      "description_zh": "Vulnerability scanner written in Go which uses the data provided byhttps://osv.dev"
-    },
-    {
-      "rank": 10,
-      "name": "LadybirdBrowser/ladybird",
-      "url": "https://github.com/LadybirdBrowser/ladybird",
-      "description": "Truly independent web browser",
-      "language": "Rust",
-      "stars_total": 73655,
-      "stars_period": 161,
-      "forks": 3563,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/5954907?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/5600524?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/45686940?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/35911232?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/222642?s=40&v=4"
-      ],
-      "description_zh": "Truly independent web browser"
-    },
-    {
-      "rank": 11,
-      "name": "unslothai/unsloth",
-      "url": "https://github.com/unslothai/unsloth",
-      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
-      "language": "Python",
-      "stars_total": 86639,
-      "stars_period": 200,
-      "forks": 8134,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/23090290?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/68672?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/107991372?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/118994073?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/112222186?s=40&v=4"
-      ],
-      "description_zh": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more."
-    },
-    {
-      "rank": 12,
-      "name": "huggingface/speech-to-speech",
-      "url": "https://github.com/huggingface/speech-to-speech",
-      "description": "Build voice agents with open-source models",
-      "language": "Python",
-      "stars_total": 14804,
-      "stars_period": 195,
-      "forks": 1814,
-      "contributors": [
-        "https://avatars.githubusercontent.com/u/9143109?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/70636379?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/94853470?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/89754740?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/127528818?s=40&v=4"
-      ],
-      "description_zh": "Build voice agents with open-source models"
-    },
-    {
-      "rank": 13,
-      "name": "hatchet-dev/hatchet",
-      "url": "https://github.com/hatchet-dev/hatchet",
-      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
-      "language": "Go",
-      "stars_total": 9176,
-      "stars_period": 309,
-      "forks": 621,
-      "contributors": [
-        "https://avatars.githubusercontent.com/in/29110?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/25448214?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/44219491?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/17765478?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/1763885?s=40&v=4"
-      ],
-      "description_zh": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows"
-    },
-    {
-      "rank": 14,
+      "rank": 3,
       "name": "NVIDIA/SkillEvaluator",
       "url": "https://github.com/NVIDIA/SkillEvaluator",
       "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
       "language": "Python",
-      "stars_total": 5953,
+      "stars_total": 6170,
       "stars_period": 177,
-      "forks": 526,
+      "forks": 535,
       "contributors": [
         "https://avatars.githubusercontent.com/u/32655573?s=40&v=4",
         "https://avatars.githubusercontent.com/u/256191862?s=40&v=4",
@@ -254,23 +56,221 @@
       "description_zh": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository."
     },
     {
-      "rank": 15,
-      "name": "DavidHDev/react-bits",
-      "url": "https://github.com/DavidHDev/react-bits",
-      "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
-      "language": "JavaScript",
-      "stars_total": 56788,
-      "stars_period": 397,
-      "forks": 2965,
+      "rank": 4,
+      "name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "language": "TypeScript",
+      "stars_total": 228814,
+      "stars_period": 909,
+      "forks": 11951,
       "contributors": [
-        "https://avatars.githubusercontent.com/u/48634587?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/176131572?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/59484474?s=40&v=4",
-        "https://avatars.githubusercontent.com/in/1143301?s=40&v=4",
-        "https://avatars.githubusercontent.com/u/144530321?s=40&v=4"
+        "https://avatars.githubusercontent.com/u/66118807?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/20311743?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/150964962?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/1450169?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/1915919?s=40&v=4"
       ],
-      "description_zh": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents."
+      "description_zh": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
+    },
+    {
+      "rank": 5,
+      "name": "hatchet-dev/hatchet",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "language": "Go",
+      "stars_total": 9284,
+      "stars_period": 309,
+      "forks": 630,
+      "contributors": [
+        "https://avatars.githubusercontent.com/in/29110?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/25448214?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/44219491?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/17765478?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/1763885?s=40&v=4"
+      ],
+      "description_zh": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows"
+    },
+    {
+      "rank": 6,
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars_total": 365498,
+      "stars_period": 1051,
+      "forks": 30893,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/28293365?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/15368?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/86834?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/3782744?s=40&v=4"
+      ],
+      "description_zh": "Skills for Real Engineers. Straight from my .agents directory."
+    },
+    {
+      "rank": 7,
+      "name": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "language": "TypeScript",
+      "stars_total": 10489,
+      "stars_period": 1014,
+      "forks": 745,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/198368214?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/29676193?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/292991971?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/69670970?s=40&v=4"
+      ],
+      "description_zh": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows."
+    },
+    {
+      "rank": 8,
+      "name": "LadybirdBrowser/ladybird",
+      "url": "https://github.com/LadybirdBrowser/ladybird",
+      "description": "Truly independent web browser",
+      "language": "Rust",
+      "stars_total": 73771,
+      "stars_period": 161,
+      "forks": 3565,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/5954907?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/5600524?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/45686940?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/35911232?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/222642?s=40&v=4"
+      ],
+      "description_zh": "Truly independent web browser"
+    },
+    {
+      "rank": 9,
+      "name": "AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "language": "Rust",
+      "stars_total": 42637,
+      "stars_period": 45,
+      "forks": 2819,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/1235925?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/29110?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/15368?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/261414774?s=40&v=4"
+      ],
+      "description_zh": "Hundreds of models & providers. One command to find what runs on your hardware."
+    },
+    {
+      "rank": 10,
+      "name": "anefzaoui/misterdownloadmanager",
+      "url": "https://github.com/anefzaoui/misterdownloadmanager",
+      "description": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
+      "language": "Rust",
+      "stars_total": 29208,
+      "stars_period": 383,
+      "forks": 2361,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/1832078?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/6155757?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/25359942?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/23631005?s=40&v=4"
+      ],
+      "description_zh": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux"
+    },
+    {
+      "rank": 11,
+      "name": "storytold/craft-anything",
+      "url": "https://github.com/storytold/craft-anything",
+      "description": "Craft Anything: understand how any software works, and craft your own.",
+      "language": "Rust",
+      "stars_total": 58800,
+      "stars_period": 848,
+      "forks": 11367,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/46063141?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/247457381?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/132809511?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/153173854?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+      ],
+      "description_zh": "Craft Anything: understand how any software works, and craft your own."
+    },
+    {
+      "rank": 12,
+      "name": "stanfordnlp/dspy",
+      "url": "https://github.com/stanfordnlp/dspy",
+      "description": "DSPy: The framework for programming—not prompting—language models",
+      "language": "Python",
+      "stars_total": 40209,
+      "stars_period": 50,
+      "forks": 3730,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/963532?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/17116851?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/54859892?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/289058786?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/43719685?s=40&v=4"
+      ],
+      "description_zh": "DSPy: The framework for programming—not prompting—language models"
+    },
+    {
+      "rank": 13,
+      "name": "monicahq/monica",
+      "url": "https://github.com/monicahq/monica",
+      "description": "Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.",
+      "language": "PHP",
+      "stars_total": 26591,
+      "stars_period": 149,
+      "forks": 2728,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/61099?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/25419741?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/8873695?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/30158500?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/81847?s=40&v=4"
+      ],
+      "description_zh": "Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships."
+    },
+    {
+      "rank": 14,
+      "name": "t8y2/motty",
+      "url": "https://github.com/t8y2/motty",
+      "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "language": "Go",
+      "stars_total": 7199,
+      "stars_period": 124,
+      "forks": 649,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/77960507?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/241120292?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/71426102?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/3860625?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/37362567?s=40&v=4"
+      ],
+      "description_zh": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker."
+    },
+    {
+      "rank": 15,
+      "name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "stars_total": 86765,
+      "stars_period": 200,
+      "forks": 8145,
+      "contributors": [
+        "https://avatars.githubusercontent.com/u/23090290?s=40&v=4",
+        "https://avatars.githubusercontent.com/in/68672?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/107991372?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/118994073?s=40&v=4",
+        "https://avatars.githubusercontent.com/u/112222186?s=40&v=4"
+      ],
+      "description_zh": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more."
     }
   ],
-  "generated_at": 1798859747
+  "generated_at": 1798888550
 }
